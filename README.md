@@ -4,12 +4,6 @@ Independent data systems and scientific observatories based in Switzerland.
 
 I build source-linked research interfaces that make complex environmental, humanitarian and infrastructure evidence explorable without hiding uncertainty. Observations, model projections and contextual indicators remain explicitly separated.
 
-## Flagship: Agent Governance Lab
-
-**[Give an agent a job. See what can escape.](https://sebastienspiess.ch/agent-governance/?utm_source=github&utm_medium=profile&utm_campaign=agent_governance)**
-
-An original interactive AI-security architecture instrument for permissions, control assurance, agentic threat replay and CISO-ready assessment exports. It distinguishes controls that are claimed, configured, tested or continuously evidenced.
-
 ## Scientific observatories
 
 - [The Machine Room](https://sebastienspiess.ch/machine-room/?utm_source=github&utm_medium=profile) — AI proliferation, infrastructure, incidents and conditional control-loss scenarios
