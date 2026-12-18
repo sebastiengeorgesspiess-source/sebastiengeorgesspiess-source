@@ -37,6 +37,30 @@ class EnergyTests(unittest.TestCase):
     def test_fall_dst(self):
         self.assertEqual(monthly(self.month(2025,10),'ch')[0]['expected_hours'],745)
 
+    def check_attribution(self, section):
+        # Metadata checks only. Consult each provider before reusing data.
+        provider = section.get("provider")
+        notice = section["license"]
+        if provider == "ENTSO-E":
+            self.assertIn("ENTSO-E", notice)
+            self.assertIn("attribution required", notice)
+        elif provider == "RTE eco2mix":
+            self.assertIn("Licence Ouverte v2.0", notice)
+            self.assertIn("RTE", notice)
+        elif provider == "ENTSO-E / Bundesnetzagentur | SMARD.de":
+            for expected in ("CC BY 4.0", "ENTSO-E", "SMARD.de"):
+                self.assertIn(expected, notice)
+        else:
+            self.assertIn(provider, (None, "Energy-Charts", "Bundesnetzagentur | SMARD.de"))
+            self.assertIn("CC BY 4.0", notice)
+
+    def test_missing_or_incorrect_attribution(self):
+        for provider in (None, "RTE eco2mix", "ENTSO-E", "other"):
+            with self.subTest(provider=provider), self.assertRaises(AssertionError):
+                self.check_attribution({"provider": provider, "license": ""})
+        with self.assertRaises(AssertionError):
+            self.check_attribution({"provider": "RTE eco2mix", "license": "CC BY 4.0"})
+
     def test_published_snapshots(self):
         if not all((Path(__file__).parent/'energy/data'/f'{c}.json').exists() for c in ['ch','de','fr']):
             self.skipTest('Download the three public JSON snapshots to energy/data for integration validation.')
@@ -50,7 +74,7 @@ class EnergyTests(unittest.TestCase):
                 self.assertLess(row['period'],dt.date.today().strftime('%Y-%m'))
             for key in ['power','flows','price']:
                 if not data[key].get('data'): continue
-                self.assertIn('CC BY 4.0',data[key]['license'])
+                self.check_attribution(data[key])
                 stamps=[epoch(r['timestamp']) for r in data[key]['data']]
                 self.assertEqual(stamps,sorted(set(stamps)))
 

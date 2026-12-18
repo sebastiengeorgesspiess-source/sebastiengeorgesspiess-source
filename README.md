@@ -1,28 +1,39 @@
 # Sebastien Spiess
 
-Independent data systems and scientific observatories based in Switzerland.
+I build data observatories and practical tools for research teams in Switzerland. My work starts with a question about the evidence. What was measured, what is missing, and which conclusions can the data support?
 
-I build source-linked research interfaces that make complex environmental, humanitarian and infrastructure evidence explorable without hiding uncertainty. Observations, model projections and contextual indicators remain explicitly separated.
+[Website](https://sebastienspiess.ch/) · [Research index](https://sebastienspiess.ch/research/) · [Methods & tools](https://sebastienspiess.ch/collections/methods/) · [Contact](https://sebastienspiess.ch/contact/)
 
-## Scientific observatories
+## Observatories
 
-- [The Machine Room](https://sebastienspiess.ch/machine-room/?utm_source=github&utm_medium=profile) — AI proliferation, infrastructure, incidents and conditional control-loss scenarios
-- [Global Command & Disaster Monitor](https://sebastienspiess.ch/monitor/?utm_source=github&utm_medium=profile) — near-real-time hazard and disaster evidence
-- [Global Conflict Nexus](https://sebastienspiess.ch/nexus/?utm_source=github&utm_medium=profile) — descriptive conflict-event analysis
-- [Humanity Futures Observatory](https://sebastienspiess.ch/hfo/?utm_source=github&utm_medium=profile) — population, heat, water and food futures
-- [Climate Extremes & Earth System Observatory](https://sebastienspiess.ch/climate/?utm_source=github&utm_medium=profile) — physical climate change, extremes and projections
-- [Global Pathogen & Health Security Observatory](https://sebastienspiess.ch/health/?utm_source=github&utm_medium=profile) — outbreak, prevention and health-system evidence
-- [Fragile Internet Earth](https://sebastienspiess.ch/internet/?utm_source=github&utm_medium=profile) — physical connectivity, routing visibility and disruption history
-- [Mauritius Island Systems Observatory](https://sebastienspiess.ch/regions/mauritius/?lang=en&utm_source=github&utm_medium=profile) — land, water, climate and development evidence
+| Live project | What to explore | Source |
+| --- | --- | --- |
+| [Global Command & Disaster Monitor](https://sebastienspiess.ch/monitor/) | Earthquakes, satellite detections and official alerts | [Repository](https://github.com/sebastiengeorgesspiess-source/global-command-disaster-monitor) |
+| [Global Conflict Nexus](https://sebastienspiess.ch/nexus/) | Reported conflict events by region and week | [Repository](https://github.com/sebastiengeorgesspiess-source/global-conflict-nexus) |
+| [Global Health Security](https://sebastienspiess.ch/health/) | Surveillance notices, health indicators and capacity | [Repository](https://github.com/sebastiengeorgesspiess-source/global-health-security-observatory) |
+| [Humanity Futures](https://sebastienspiess.ch/hfo/) | Population, heat, water and food scenarios | [Repository](https://github.com/sebastiengeorgesspiess-source/humanity-futures-observatory) |
+| [Climate Extremes](https://sebastienspiess.ch/climate/) | Climate records, baselines and projections | [Repository](https://github.com/sebastiengeorgesspiess-source/climate-extremes-observatory) |
+| [Bristol Climate & Ground Conditions](https://sebastienspiess.ch/commissions/bristol-climate/) | Local observations and reproducible analyses | [Repository](https://github.com/sebastiengeorgesspiess-source/bristol-climate-ground-conditions) |
+| [Fragile Internet Earth](https://sebastienspiess.ch/internet/) | Cable geography, routing and connectivity measurements | [Repository](https://github.com/sebastiengeorgesspiess-source/fragile-internet-earth) |
+| [The Machine Room](https://sebastienspiess.ch/machine-room/) | AI models, infrastructure and provider observations | [Repository](https://github.com/sebastiengeorgesspiess-source/machine-room) |
 
-## Research principles
+[Power & Energy](https://sebastienspiess.ch/energy/) compares power generation, grid flows and prices in Switzerland, France and Germany. The [source snapshot and tests](projects/power-energy/) are in this repository.
 
-- source and version traceability
-- explicit evidence classes and limitations
-- uncertainty shown where the source permits it
-- reproducible exports and citation metadata
-- no causal claims from spatial overlap alone
+## Research and field work
 
-[Explore all systems](https://sebastienspiess.ch/?utm_source=github&utm_medium=profile) · [Research index](https://sebastienspiess.ch/research/) · [Methods and data ethics](https://sebastienspiess.ch/about/) · [Contact](mailto:admin@sebastienspiess.ch)
+- [REDCap Studio](https://sebastienspiess.ch/redcap-studio/) helps teams assemble forms and review data dictionaries before a test import.
+- [Mobile Follow-up](https://sebastienspiess.ch/mobile-follow-up/) explores how small teams can plan visits and follow up on calls with intermittent connectivity. The trials use fictional cases.
+- [Research Compass](https://sebastienspiess.ch/recherche/) helps identify relevant sources. [Denkwerkstatt](https://sebastienspiess.ch/denkwerkstatt/) offers reasoning exercises in German.
 
-Selected software releases and research artifacts are archived through [Zenodo](https://zenodo.org/records/22197428).
+## Infrastructure and regional projects
+
+- [Cyber Observatory](https://sebastienspiess.ch/cyber-observatory/) follows public cyber advisories. [Bot Observatory](https://sebastienspiess.ch/bot-observatory/) shows aggregate observations from this site. A request alone cannot establish a person's intent.
+- [Mauritius](https://sebastienspiess.ch/regions/mauritius/?lang=en) and [Riehen](https://sebastienspiess.ch/regions/riehen/) bring regional evidence into a local context.
+
+## XREAL experiments
+
+[Raumfenster](https://github.com/sebastiengeorgesspiess-source/raumfenster) explores spatial scenes. [Eye Lab](https://github.com/sebastiengeorgesspiess-source/raumfenster/tree/main/EyeLab) is a separate Unity prototype for a movable display and an optional camera preview. Both projects include setup notes in German.
+
+## Using the evidence
+
+Check observation dates, geographic coverage and methodology before comparing results. I distinguish observations from model projections and report missing coverage where possible. Live services can change after a source snapshot. When citing archived work, use the version and date of the [archived release](https://zenodo.org/records/22197428).

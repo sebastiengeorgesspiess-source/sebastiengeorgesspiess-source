@@ -4,9 +4,15 @@ Source snapshot of [the live dashboard](https://sebastienspiess.ch/energy/), pub
 
 The dashboard compares reported electricity generation, grid load, physical cross-border flows and wholesale prices for Switzerland, Germany and France. Global outlook figures are kept separate from observations.
 
-## Data and limitations
+## Reading the public files · 18 December 2026
 
-Energy-Charts v2 is checked every 30 minutes by the production scheduler; monthly history is refreshed weekly. Failed sections retain previous valid values with their original retrieval date and a visible warning. Source licensing is checked before reuse. Power in MW and energy in GWh are different quantities. Storage discharge is not primary generation; physical flows are not commercial trade; wholesale prices are not household bills.
+The September importer here documents the original Energy-Charts pipeline. The live site also publishes sections from ENTSO-E, SMARD and RTE. Check the provider, observation time and licence on each section before comparing countries. Refresh time and observation time answer different questions.
+
+The integration test checks attribution by source, including mixed border-flow sources and older files without a provider field. These checks concern labels in the files. Refer to each provider for reuse conditions.
+
+## September snapshot and limitations
+
+Energy-Charts v2 was checked every 30 minutes by the September scheduler; monthly history is refreshed weekly. Failed sections retain previous valid values with their original retrieval date and a visible warning. Source licensing is checked before reuse. Power in MW and energy in GWh are different quantities. Storage discharge is not primary generation; physical flows are not commercial trade; wholesale prices are not household bills.
 
 Monthly totals use local calendar boundaries, account for daylight saving time and require at least 99% coverage. Missing intervals are not scaled up. Incomplete totals remain missing. Country data coverage differs. IEA outlooks are published scenarios, not measured future outcomes.
 
