@@ -24,7 +24,7 @@ I build data observatories and practical tools for research teams in Switzerland
 
 ## Research and field work
 
-- [REDCap Studio](https://sebastienspiess.ch/redcap-studio/) helps teams assemble forms and review data dictionaries before a test import. [Browser edition 0.3.2 and release checks](projects/redcap-studio/).
+- [REDCap Studio](https://sebastienspiess.ch/redcap-studio/) helps teams assemble forms and review data dictionaries before a test import. [Browser edition and release checks](projects/redcap-studio/) · [Standalone source 0.3.2](projects/redcap-studio/source/).
 - [Mobile Follow-up](https://sebastienspiess.ch/mobile-follow-up/) explores how small teams can plan visits and follow up on calls with intermittent connectivity. The trials use fictional cases.
 - [Research Compass](https://sebastienspiess.ch/recherche/) helps identify relevant sources. [Denkwerkstatt](https://sebastienspiess.ch/denkwerkstatt/) offers reasoning exercises in German.
 

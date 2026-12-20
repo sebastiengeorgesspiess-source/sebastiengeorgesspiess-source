@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="pilot-token" content="__SESSION_TOKEN__"><title>REDCap Studio · Formularwerkstatt · REDCap Studienaufbau</title><link rel="stylesheet" href="/style.css"><script src="/language.js" defer></script><script src="/model.js" defer></script><script src="/study.js" defer></script><script src="/study-example.js" defer></script><script src="/plan.js" defer></script><script src="/app.js" defer></script><script src="/builder.js" defer></script><script src="/study-ui.js" defer></script><script src="/visits.js" defer></script><script src="/planner.js" defer></script><script src="/guide.js" defer></script><script src="/quality.js" defer></script><script src="/workflow.js" defer></script></head>
+<body data-screen="start" data-entry="home" data-source-mode="study" data-mode="__MODE__">
+<header><a class="brand" href="/">REDCap Studio <span>FORMULARWERKSTATT</span></a><button id="help-open" aria-haspopup="dialog">Hilfe</button></header>
+<dialog id="manual" aria-labelledby="manual-title">
+<button id="help-close" aria-label="Hilfe schliessen">Schliessen ×</button>
+<p class="eyebrow">FORMULARWERKSTATT</p><h2 id="manual-title">Kurzanleitung</h2>
+<details open><summary>01 · Vorlagen übernehmen</summary>
+<p>Wähle eine oder mehrere leere Vorlagen. Ziehe sie ins Uploadfeld oder nutze die Dateiauswahl. Ein bestehendes REDCap-Dictionary öffnest du einzeln über «Dictionary (CSV)».</p>
+<p>Nummeriere Textfragen und setze Antworten direkt darunter. Für Excel nutze die Vorlage mit einer Frage je Zeile. Geschützte PDFs benötigen ein freigegebenes Original.</p>
+<p>PDF-Scans werden auf dem internen Server gelesen. Bis 8 MB je Datei, 80 PDF-Seiten, davon höchstens 12 Scan-Seiten. Bei Zeitüberschreitung kleinere Abschnitte verwenden. Maximal 500 Felder pro Projekt.</p></details>
+<details><summary>02 · Felder mit dem Original vergleichen</summary>
+<p>Kontrolliere zuerst die Datensatz-ID. Vergleiche dann Text, Feldtyp, Codes und Reihenfolge. Korrigiere direkt im Feld. «Bestätigen und weiter» springt zur nächsten offenen Frage.</p>
+<p>Bei Scans jede Zeile im Seitenbild prüfen. Ergänze übersehene Fragen manuell. Kontrolliere Sprungregeln und Mehrfachantworten besonders. Visiten sind bei einer einmaligen Erhebung optional.</p></details>
+<details><summary>03 · Freigeben und exportieren</summary><p>Unter «Prüfung» die erwartete Feldzahl ohne ID aus dem Original eintragen. Alle Seiten prüfen, offene Textstellen zuordnen und Herkunft bestätigen. Unter «Export» Kürzel eingeben und Schlussprüfung bestätigen. Die Liste führt zu fehlenden Schritten.</p>
+<p>Lade dictionary.csv und prüfe den Import zuerst in einem leeren REDCap-Testprojekt. Vorhandene Felder können sonst verloren gehen.</p></details>
+<details><summary>REDCap Shared Library</summary><p>Suche das Instrument in der eigenen REDCap-Installation. Kataloge können archivierte oder institutionsgebundene Einträge enthalten. Prüfe Nutzungsrechte, Sprache, Version und Scoring separat. Dokumentiere die Freigabe unter «Prüfung». Die lokalen Vorlagen sind keine Kopie der Shared Library.</p></details>
+<details><summary>Arbeit fortsetzen</summary><p>Wähle «Arbeitsstand sichern». Öffne die JSON-Datei später über «Weiterarbeiten». Halte das Original separat bereit. Die PDF-Bilder werden nicht im Arbeitsstand gespeichert.</p></details></dialog>
+<main>
+
+<div class="locale-bar"><div><span id="mode-label">__BADGE__</span><span class="version"> · REDCap Studio</span></div><div class="languages" role="group" aria-label="Deutsch / English"><button id="lang-de" lang="de" aria-pressed="true">Deutsch</button><button id="lang-en" lang="en" aria-pressed="false">English</button></div></div>
+<section class="welcome" id="welcome">
+<p class="eyebrow">STUDIENVORBEREITUNG</p>
+<h1>Fragebogen für REDCap vorbereiten</h1>
+<p>Vorlage hochladen, Felder prüfen und Dictionary exportieren.</p>
+</section>
+<div id="workflow-start"></div>
+<div id="flow" hidden>
+ <nav class="steps" aria-label="Arbeitsschritte">
+ <button data-step="source"><span>01</span>Aufbau</button>
+ <button data-step="fields"><span>02</span>Felder</button>
+ <button data-step="visits"><span>03</span>Visiten</button>
+ <button data-step="checks"><span>04</span>Prüfung</button>
+ <button data-step="export"><span>05</span>Export</button>
+ </nav>
+ <div class="guide-row">
+ <div><p id="draft-line" class="eyebrow"></p><strong id="guide-text"></strong></div>
+ <div class="guide-buttons"><button id="guide-save">Arbeitsstand sichern</button><button id="guide-next" class="primary"></button></div>
+ </div>
+ <details id="work-help" class="guide-help"><summary id="work-topic"></summary><p id="work-explain"></p><p id="work-practice"></p></details><details id="site-profile"><summary id="policy-title">Institution und REDCap-Version (optional)</summary>
+ <p>Übernimm die Vorgaben deiner Institution aus einer Profildatei oder trage sie hier ein. Die Regeln gelten nur für diesen Entwurf. Teste das Ergebnis in der vorgesehenen REDCap-Version.</p>
+ <div class="policy-grid">
+ <label>Institution oder Team<input id="policy-org" maxlength="80" autocomplete="off"></label>
+ <label>REDCap-Version am Zielort<input id="policy-version" maxlength="32" autocomplete="off"></label>
+ <label>Name der Datensatz-ID (optional)<input id="policy-id" maxlength="100" placeholder="record_id"></label>
+ <label>Maximale Länge der Feldnamen<input id="policy-max" type="number" min="1" max="100" value="100"></label>
+ </div>
+ <label class="require-plan"><input type="checkbox" id="policy-plan"> Visitenplan mit Sollplan verlangen</label>
+ <div class="profile-controls"><button id="policy-apply" class="primary">Profil anwenden</button><button id="policy-save">Aktives Profil sichern</button><button id="policy-clear">Profil entfernen</button></div>
+ <label>Profil aus JSON laden und prüfen<input id="policy-file" type="file" accept=".json"></label>
+ <p id="policy-state" role="status"></p></details>
+ <div id="review-meter" hidden><progress id="review-bar" value="0" max="1" aria-label="Geprüfte Felder"></progress><span id="review-label"></span></div>
+</div>
+<div id="import-state" class="import-state" hidden role="status"><strong id="import-state-text"></strong><progress id="import-progress" aria-label="Datei wird eingelesen" hidden></progress></div>
+<p id="status" role="status" aria-live="polite" tabindex="-1"></p>
+<section id="panel-source" class="panel">
+<section id="entry-options" aria-label="Einstieg wählen">
+ <div id="dropzone"><div><strong>Leere Vorlagen hier ablegen</strong><span>PDF und Scan · Word · Excel · CSV · TXT</span></div><button id="pick" class="primary">Dateien auswählen</button></div>
+<div class="entry-grid">
+ <button id="entry-import"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h13l7 7v8m-7-15v8h7M6 3v26h12M10 15h7m-7 5h5m3 4h12m-5-5 5 5-5 5"/></svg><strong>Weitere Quellen</strong><span id="import-description">Text einfügen oder ein Dictionary öffnen.</span><b>Quelle wählen →</b></button>
+ <button id="entry-new"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h10v10H4zm14 0h10v10H18zM4 18h10v10H4zm19 1v9m-5-4.5h10"/></svg><strong>Neue Studie</strong><span>Instrumente und Bausteine auswählen.</span><b>Studie aufbauen →</b></button>
+ <button id="entry-resume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10V5h9l4 5h12v5M3 10v17h22l5-12H8L3 27"/></svg><strong>Weiterarbeiten</strong><span>Gesicherten Entwurf öffnen.</span><b>JSON-Datei öffnen →</b></button>
+ </div>
+ <div class="practice"><div><p class="eyebrow">ZUM AUSPROBIEREN</p><strong>Eine OP, zwei Nachkontrollen</strong><span>Fiktive Studie mit 30 Feldern und drei Visiten</span></div><button type="button" id="visit-demo">Übungsstudie öffnen →</button></div>
+</section>
+
+<div id="entry-back" hidden><button id="back-entry">← Einstieg wechseln</button><span id="entry-title" class="eyebrow"></span></div>
+<section class="card" id="resume-panel" hidden><h2>Arbeitsstand öffnen</h2><p>Wähle die JSON-Datei, die du mit «Arbeitsstand sichern» gespeichert hast. Die Werkstatt prüft die Feldbestätigungen und zeigt den nächsten offenen Schritt.</p><label>Gesicherten Arbeitsstand öffnen<input id="restore" type="file" accept=".json"></label><p class="muted">Ein Dictionary im CSV-Format öffnest du über «Fragebogen übernehmen».</p></section>
+<div id="input-picker" class="source-modes" aria-label="Eingabe wählen" hidden>
+ <button id="mode-study" aria-pressed="true">Studienvorlagen</button><button id="source-kit">24 Instrumente</button><button id="mode-blocks">DE/EN-Bausteine</button><button id="source-batch">Fragen einfügen</button><button id="source-csv">Dictionary (CSV)</button><button id="mode-files">PDF, Word und Excel</button>
+</div>
+<section id="document-tip" class="card" hidden><h2>Dokumente auf dem Notebook einlesen</h2><p>Text-PDF, Word und Excel liest die Python-Version direkt auf deinem Gerät ein. Hier kannst du Fragen aus einer leeren Vorlage kopieren und über «Fragen einfügen» bearbeiten.</p><a href="#lokal">Zur Notebook-Version ↓</a></section>
+<article class="card" id="study-panel">
+  <div id="quick-studies"><h2>Welche Studie planst du?</h2><p>Jede Vorlage enthält Instrumente und einen beispielhaften Visitenplan. Du kannst beides an dein Protokoll anpassen.</p><div id="quick-grid"></div></div>
+  <div class="study-layout">
+    <div class="study-input">
+      <h2 id="input-heading"></h2>
+      <div id="native-pane">
+        <div id="native-import" hidden><label>REDCap Data Dictionary als CSV<input id="native-file" type="file" accept=".csv"></label>
+        <p class="muted">Vollständiges Dictionary mit Datensatz-ID an erster Stelle. 18 Standardspalten oder 17 ohne «Field Annotation». Bis 500 Felder, 2 MB, UTF-8.</p></div>
+        <div id="kit-help"><p>Wähle einzelne Instrumente oder ergänze eine Gruppe. Die Vorschau zeigt dir Felder und Regeln vor der Übernahme.</p><div id="kit-packs" class="study-buttons"></div><label class="kit-search">Baustein oder Feld suchen<input type="search" id="kit-filter" placeholder="z. B. Einheit, Papier, Labor"></label><span id="kit-result" role="status" class="muted"></span></div>
+        <div id="native-tools" hidden>
+          <strong id="native-title"></strong>
+          <div class="study-buttons"><button id="select-all">Alle wählen</button><button id="select-none">Auswahl leeren</button></div>
+          <div id="native-forms"></div>
+          <div class="recipe-options"><label>Präfix für Felder und Matrizen<input id="native-prefix" maxlength="45" placeholder="z. B. fu_"></label><label>Neuer Instrumentname bei Einzelauswahl<input id="native-form" maxlength="60" placeholder="Original beibehalten"></label></div>
+          <p id="native-summary" class="muted"></p>
+          <details id="kit-notes"><summary>Vor dem Einsatz klären</summary><p>Die Vorlagen dokumentieren Abläufe. Einwilligungsstatus ersetzt keine Einwilligung. Kriterien, Einheiten und Antwortcodes legt das Studienteam fest. Code 9 ist eine reguläre Antwortkategorie. Datumsfelder sind vorsorglich als identifizierend gekennzeichnet.</p><p>Kontakte, Visiten und Medikamente können mehrfach vorkommen. Wiederholungen und Ereignisse im Zielprojekt einrichten. Die Vorlage zu Datenrückfragen dokumentiert den Verlauf ohne automatische Benachrichtigung.</p></details>
+          <details><summary>Auswahl und Abhängigkeiten</summary><p>Die erste Datensatz-ID bleibt erhalten. Beim Anfügen verwendet das Werkzeug die ID des Entwurfs. Ein Präfix ändert einfache Feldverweise, Berechnungen und Checkbox-Bezüge mit. Fehlende Verweise sowie komplexe Syntax können eine Teilauswahl verhindern.</p><p>Ein ausgewähltes Teilinstrument ist für eine neue Teststudie gedacht. Ein unvollständiges Dictionary kann bestehende Instrumente entfernen. Ereignisse, Wiederholungen, Rechte und Survey-Einstellungen separat einrichten.</p></details>
+        </div>
+      </div>
+      <div id="batch-pane" hidden>
+        <div class="excel-guide"><button type="button" id="paste-sample">Beispiel mit fünf Fragetypen einsetzen</button><details class="guide-help"><summary>So kopierst du aus Excel</summary><p>Markiere nur die Datenzeilen ohne Überschriften. Kopiere die Zellen und füge sie unten ein. Verwende eine Zeile pro Frage.</p><p>Eine Spalte enthält nur die Frage. Zwei Spalten enthalten Feldname und Frage. Das gemeinsame Antwortformat wählst du darunter.</p><p>Für gemischte Fragen stehen in den ersten drei Spalten Feldname, Frage und Typ. Unterstützt werden text, notes, date, yesno, integer, number, radio, dropdown und checkbox.</p><p>Bei Zahlen sind Spalten 4 und 5 Minimum und Maximum. Für eine Auswahlliste enthält Spalte 4 alle Antworten, etwa 1, Telefon | 2, Vor Ort. Keine Tabulatoren oder Zeilenumbrüche innerhalb einer Zelle.</p></details></div><p class="grid-active" role="status" id="grid-active" hidden>Verschiedene Fragetypen erkannt. Prüfe die Typen, Grenzen und Codes in der Vorschau.</p><label>Fragen aus Word oder Excel<textarea id="questions" maxlength="100000" rows="5" placeholder="Eine Frage pro Zeile oder Excel-Spalten mit Name, Frage und optionalem Typ"></textarea></label>
+        <div class="recipe-options"><label>Instrument<input id="study-form" value="fragebogen" maxlength="60"></label><label>Namenspräfix<input id="question-prefix" placeholder="q_ bei einer Spalte" maxlength="45"></label></div>
+        <div id="shared-answers"><label>Antwortformat für alle Zeilen<select id="preset">
+          <option value="yn">Ja / Nein (DE)</option><option value="ynu">Ja / Nein / Unbekannt</option><option value="agree">Zustimmung · 5 Stufen</option><option value="frequency">Häufigkeit · 5 Stufen</option><option value="yn_en">Yes / No (EN)</option><option value="single">Eigene Einfachauswahl</option><option value="multi">Mehrfachauswahl</option><option value="dropdown">Dropdown</option><option value="integer">Ganze Zahl</option><option value="number">Dezimalzahl</option><option value="date">Datum (Jahr-Monat-Tag)</option><option value="text">Kurztext</option><option value="notes">Langtext</option>
+        </select></label>
+        <label id="choice-wrap">Antwortcodes und Texte<textarea rows="2" id="study-choices" maxlength="5000" placeholder="1, Option A | 2, Option B"></textarea></label>
+        <div id="numeric-wrap" hidden class="recipe-options"><label>Minimum<input id="low" maxlength="24"></label><label>Maximum<input id="high" maxlength="24"></label></div>
+        <label id="matrix-wrap">Matrixname (optional)<input id="study-matrix" placeholder="z. B. organisation" maxlength="60"></label>
+        <details><summary>Abschnitt, Hinweis und Pflichtfelder</summary><label>Abschnittstitel<input id="study-heading" maxlength="500"></label><label>Hinweis zu jeder Frage, etwa Einheit oder Quelle<input id="study-note" maxlength="500"></label><label><input id="study-required" type="checkbox">Alle Fragen als Pflichtfelder markieren</label></details>
+        </div><p class="muted" id="question-help"></p>
+      </div>
+      <div class="study-buttons"><button id="append-study" hidden>An Entwurf anfügen</button><button class="primary" id="apply-study" disabled>Entwurf erstellen</button></div>
+      <p role="status" id="study-error" class="notice"></p>
+    </div>
+    <aside class="study-summary"><p class="eyebrow" id="study-count">VORSCHAU</p><h3 id="study-head">Vorhandene Arbeit nutzen</h3>
+      <div id="study-items"><p>Lade ein Dictionary und wähle die benötigten Instrumente aus. Oder kopiere eine ganze Fragenliste und lege die Antworten einmal für alle Zeilen fest.</p></div>
+      <div id="active-study" hidden><h3>Aktueller Entwurf</h3><p id="current-meta"></p><button id="continue-study">Felder prüfen →</button><button id="save-study">Arbeitsstand sichern</button></div>
+    </aside>
+  </div>
+</article>
+<article class="card" id="builder-card" hidden>
+<div class="section-heading"><div><p class="eyebrow">BIBLIOTHEK 1.0.0 · SECHS STARTERMUSTER</p><h2>Sechs Bausteine auf Deutsch oder Englisch</h2></div><button id="builder-example">Beispiel mit allen sechs Bausteinen</button></div>
+<p class="muted">Eigene synthetische Vorlagen, keine validierten klinischen Instrumente. Alle Definitionen bleiben vor dem Testimport prüfbar.</p>
+<div class="builder-grid"><div><h3>Bausteine wählen</h3><div id="block-catalog" aria-live="polite"></div></div>
+<div><div class="section-heading"><h3>Deine Zusammenstellung</h3><button id="builder-current">Rezept aus aktuellem Entwurf</button></div>
+<div class="recipe-options"><label>Titel<input id="recipe-title" value="Kontaktbogen" maxlength="120"></label><label>Sprache der Vorlage<select id="recipe-language"><option value="de">Deutsch</option><option value="en">English</option></select></label><label>Name der Studien-ID<input id="recipe-record" value="record_id" maxlength="60"></label></div>
+<p class="muted">Eine Sprache pro Export. Die englische Vorlage aktiviert keine REDCap-Mehrsprachigkeit.</p>
+<ol id="recipe-list" class="recipe-list"></ol>
+<div id="builder-findings" role="status" aria-live="polite"></div>
+<button id="builder-compose" class="primary">Dictionary-Entwurf erstellen →</button>
+<p class="muted">Neuaufbau ersetzt den aktuellen Entwurf. Bereits angepasste Felder vorher als Arbeitsstand sichern.</p>
+</div></div></article>
+<div id="local-documents" class="source-grid"><article class="card"><p class="eyebrow">DATEI AUSWÄHLEN</p><h2>Vorhandene Vorlage nutzen</h2><p>Leere Vorlagen auswählen. Bis 8 MB je Datei.</p><label class="filelabel">PDF oder andere Vorlage auswählen<input id="file" multiple type="file" accept=".pdf,.docx,.xlsx,.csv,.txt"></label><p class="muted upload-help">Die Datei wird nach der Auswahl automatisch eingelesen. Danach öffnet sich die Fragenprüfung.</p><button id="demo" class="primary">Synthetisches Beispiel öffnen</button><details><summary>Formate und Grenzen</summary><p>Nummeriere die Fragen im Text und setze Antwortoptionen unter die Frage. In Excel steht jede Frage in einer eigenen Zeile. Bei weniger als 12 Textzeichen wird lokale OCR versucht (maximal 12 Scan-Seiten). Gemischte Seiten, Tabellen und Bilder vollständig abgleichen. Keine Handschrift. Word-Abbildungen und Änderungsverfolgung blockieren die Ausgabe.</p></details><div class="downloads"><a href="/examples/fragebogen.pdf">Beispiel PDF</a><a href="/examples/vorlage.xlsx">Excel-Vorlage</a></div></article>
+<article class="card"><p class="eyebrow">ODER TEXT EINFÜGEN</p><label for="input-text"><h2>Fragen direkt übernehmen</h2></label><textarea id="input-text" rows="10" maxlength="100000" placeholder="1. Wie wurde der Besuch durchgeführt?&#10;Bitte eine Antwort auswählen.&#10;1, Vor Ort&#10;2, Telefon&#10;&#10;2. Wie viele Minuten dauerte der Besuch?&#10;Ganze Zahl von 1 bis 180"></textarea><button id="parse-text">Text in Entwurf umwandeln</button></article></div>
+<article class="card" id="source-card" hidden><div class="section-heading"><h2 id="source-title">Quelle</h2><button id="to-fields">Felder prüfen →</button></div><div id="source-warnings"></div><div id="source-text" class="source-text"></div></article>
+</section>
+<section id="panel-fields" class="panel" hidden><div class="section-heading"><div><h2>Felder mit der Vorlage vergleichen</h2><p id="progress" hidden>Noch kein Entwurf.</p></div><div><button id="more-instruments" hidden>Instrumente oder Fragen anfügen</button><button id="save" hidden>Arbeitsstand sichern</button></div></div><div class="review-actions"><button id="open-field">Zum nächsten offenen Feld →</button><button id="open-table">Offenes Instrument als Tabelle prüfen</button><button id="show-errors" hidden>Fehler ansehen</button></div>
+<details class="guide-help"><summary>Wie prüfe ich ein Instrument?</summary><p>Vergleiche Frage, Feldtyp und Antwortcodes mit dem Original. Prüfe bei bedingten Fragen, wann sie sichtbar sein sollen. In der Tabelle kannst du nach dem Vergleich alle offenen Felder eines Instruments gemeinsam bestätigen. Ein Klick auf einen Feldnamen öffnet die Einzelansicht.</p></details>
+<details class="card" id="instrument-review" hidden><summary>Ganzes Instrument als Tabelle prüfen</summary><label>Instrument wählen<select id="review-form"></select></label><p id="group-count" role="status"></p><div class="review-scroll" role="region" aria-label="Feldvergleich" tabindex="0"><table id="review-table"></table></div><label class="approval"><input id="group-checked" type="checkbox">Ich habe alle offenen Felder dieses Instruments mit der Vorlage verglichen, inklusive Antwortcodes, Regeln und Änderungen.</label><button id="accept-group" disabled>Geprüfte Felder dieses Instruments bestätigen</button></details><div class="workspace"><aside class="card field-nav"><strong id="review-count"></strong><button id="todo">Nur offene Felder</button><label>Feld suchen<input id="search" type="search" placeholder="Name oder Frage"></label><div id="field-list"></div><button id="add">Feld ergänzen</button></aside><article class="card editor"><div id="empty">Zuerst eine Quelle einlesen.</div><div id="field-area" hidden><div class="section-heading"><p id="field-position" class="eyebrow"></p><div><button id="up" title="Feld nach oben">↑</button><button id="down" title="Feld nach unten">↓</button><button id="remove" class="danger">Entfernen</button></div></div><h3 id="current-title"></h3><div id="field-issues" class="notice"></div><p id="field-hint" class="field-hint"></p><details class="guide-help"><summary>Beispiele für Logik und Action Tags</summary><p>Spalte L · [frage(1)] = '1' zeigt das Feld, wenn die Checkbox mit Code 1 markiert ist. frage___1 bezeichnet die Exportspalte.</p><p>Spalte R · @HIDDEN-SURVEY blendet in Umfragen aus, @HIDDEN in beiden Ansichten. @READONLY sperrt die Eingabe. Berechtigungen separat einrichten.</p><p>Bei neuen Formularen kann @DEFAULT="1" einen Startwert setzen. @TODAY verwendet das lokale Gerätedatum. Für Selbstauskünfte Vorbelegungen besonders prüfen.</p><p>Für Checkboxen begrenzt @MAXCHECKED=3 die Auswahl. @NONEOFTHEABOVE=99 setzt eine vorhandene Option 99 exklusiv. Für Text die Länge mit @CHARLIMIT=500 oder @WORDLIMIT=100 begrenzen.</p><p>@IF([user-role-label]='researcher',@HIDDEN,@READONLY) ist ein Beispiel für rollenabhängige Anzeige beim Laden. Rollenname und Zielversion prüfen. Beide Fälle nach erneutem Öffnen testen.</p><p>Die Werkstatt führt diese Regeln nicht aus. In REDCap mit fiktiven Angaben prüfen.</p></details><div id="form-editor"></div><div class="approval fast-approval"><label><input type="checkbox" id="reviewed"> Wortlaut, Typ, Codes und Regeln am Original geprüft</label><button id="approve-next" class="primary">Bestätigen und weiter →</button><button id="next-field">Nächstes Feld →</button></div></div></article><aside class="card provenance"><p class="eyebrow">ORIGINAL &amp; FUNDSTELLE</p><p id="location"></p><section id="sheet" hidden><select id="page-choice" aria-label="Originalseite"></select><button id="zoom-page">Vergrössern</button><p id="page-msg" role="status"></p><div id="paper"><img id="page-img" alt="Originalseite der PDF-Vorlage" hidden></div></section><pre id="original">Die Quelle erscheint hier.</pre><p class="muted">Original und Vorschlag bewusst vergleichen. Textuelle Bedingungen werden nicht automatisch in ausführbare Logik übersetzt.</p></aside></div></section>
+<section id="panel-visits" class="panel" hidden><article class="card plan-panel" id="visit-panel" hidden>
+<div class="section-heading"><div><p class="eyebrow">STUDIENABLAUF · EIN STUDIENARM</p><h2>Visitenplan</h2></div><div class="visit-actions"><button type="button" id="visit-new">+ Visite</button><button type="button" id="visit-export" disabled>Plan als CSV</button><button type="button" id="visit-save" hidden>Arbeitsstand sichern</button></div></div>
+<details class="guide-help"><summary>Brauche ich einen Visitenplan?</summary><p>Für eine einmalige Befragung kannst du diesen Schritt überspringen. Bei mehreren Zeitpunkten legst du pro Termin eine Spalte an. Dasselbe Instrument kann an mehreren Terminen vorkommen. Für beliebig viele Einträge, etwa Medikamente, plane Wiederholungen separat in REDCap.</p></details><p id="visit-guide" hidden class="visit-guide">Übung 01 · Eine Person, eine Studien-ID. Die Nachbeobachtung ist an Tag 7 und Tag 30 vorgesehen. Verschiebe «Versorgungsqualität» von Tag 30 auf Tag 7. Welche Abweichungen erkennt die Werkstatt?</p>
+<div id="protocol-box">
+ <div class="ref-head"><div><p class="eyebrow">ABGLEICH MIT DEM SOLLPLAN</p><strong id="ref-status" role="status"></strong></div><button type="button" id="ref-reset" hidden>Sollplan übernehmen</button></div>
+ <ul id="ref-diff" hidden></ul>
+ <details id="ref-details"><summary id="ref-toggle">Sollplan aus Excel übernehmen</summary>
+ <p id="ref-current"></p>
+ <p>Eine Zeile je Instrument, eine Spalte je Visite. Technische Instrumentnamen verwenden. Ein X, Ja oder 1 markiert eine Zuordnung. Leere Zellen, Nein oder 0 lassen sie aus.</p>
+ <div class="ref-input"><label>Protokollversion<input type="text" id="ref-version" maxlength="64" placeholder="z. B. Protokoll 2.1"></label><button id="ref-fill" type="button">Aktuellen Plan als Vorlage einfügen</button></div>
+ <label>Plan aus Excel oder einer Visiten-CSV einfügen<textarea id="ref-text" rows="5" maxlength="100000" spellcheck="false" placeholder="Instrument&#9;Tag 0&#9;Tag 7&#10;basisdaten&#9;X&#9;0&#10;nachbeobachtung&#9;0&#9;X"></textarea></label>
+ <p class="muted">Vor dem Speichern mit dem Studienprotokoll vergleichen. Die Werkstatt prüft nur die hier hinterlegten Zuordnungen. Eine kopierte Vorlage kann denselben Fehler wie der Entwurf enthalten.</p>
+ <div class="visit-actions"><button type="button" id="ref-store" class="primary">Sollplan speichern</button><button type="button" id="ref-clear" hidden>Sollplan entfernen</button></div>
+ <p role="status" id="ref-message"></p>
+ </details>
+</div>
+<p id="visit-hint" class="muted"></p>
+<p class="visit-pan muted" id="visit-pan" hidden>Im Plan seitlich wischen, um weitere Visiten zu sehen.</p>
+<div id="visit-matrix" tabindex="0" role="region" aria-label="Instrumente je Visite"></div>
+<p id="visit-issues" role="status" aria-live="polite"></p>
+<div class="visit-end"><span class="muted">Sollplan und Entwurf bleiben im Arbeitsstand und im Testpaket erhalten. Ereignisse in REDCap separat einrichten.</span><button type="button" id="visit-fields">← Zurück zu den Feldern</button></div>
+<details id="visit-lesson" hidden><summary>Übung 01 · Was bedeutet eine fehlende Nachkontrolle?</summary>
+<p>Am Tag 7 kommt kein Kontakt zustande. Was würdest du bei «Schmerz» eintragen?</p>
+<div class="visit-actions"><button type="button" id="answer-zero">0 eintragen</button><button type="button" id="answer-empty">Feld leer lassen</button></div><p id="answer-result" role="status"></p>
+</details>
+</article></section>
+<section id="panel-checks" class="panel" hidden>
+<article class="card" id="quality-card"><p class="eyebrow">QUELLENABGLEICH</p><h2>Original und Entwurf vergleichen</h2>
+<div id="q-pages"></div><label>Anzahl erwarteter Felder laut Vorlage, ohne Datensatz-ID<input type="number" min="1" max="499" id="q-count"></label>
+<label>Herkunft und Nutzungsrechte<select id="q-origin"><option value="">Bitte prüfen</option><option value="own">Eigenes Instrument</option><option value="licensed">Fremdes Instrument mit geprüfter Erlaubnis</option><option value="shared">Shared Library – lokal verfügbar und Rechte geprüft</option></select></label>
+<label id="q-ref-label">Referenz der Freigabe oder Bibliotheksversion<input id="q-ref" maxlength="180"></label>
+<p class="muted">Katalogeinträge können archiviert oder institutionell beschränkt sein. Verfügbarkeit und Nutzungsrechte in der eigenen REDCap-Instanz prüfen.</p>
+<h3 id="q-status" aria-live="polite"></h3><p>Fehlende Fragen im Entwurf ergänzen oder mit korrigierter Vorlage neu beginnen. Nur Text ohne eigenes Datenfeld klassifizieren.</p><button id="pending-only" aria-pressed="false">Nur offene Textstellen</button><div id="q-lines"></div></article><article class="card" id="coverage"><p class="eyebrow">VOLLSTÄNDIGKEIT</p><h2>Ist jede Frage übernommen?</h2><p>Prüfe Fragenzahl, Lesereihenfolge, Tabellen und alle zusätzlichen Angaben im Original.</p><details id="coverage-details"><summary>Erfasste Vorlage anzeigen</summary><div id="coverage-lines" class="source-text"></div></details><div id="unassigned"></div><label class="approval"><input id="source-reviewed" type="checkbox"> Ich habe die Vorlage verglichen. Alle Fragen und Hinweise sind berücksichtigt.</label></article><article class="card plan-panel">
+<div class="section-heading"><div><p class="eyebrow">FÜR DEN TEST IN REDCAP</p><h2>Prüfplan zur Studie</h2></div><button id="download-plan" disabled>Prüfplan für Excel herunterladen</button></div>
+<p>Prüffälle für Felder, Verzweigungen und Grenzwerte. Trage im Protokoll vorgesehene Variablennamen ein, um fehlende Felder zu finden.</p>
+<label>Erwartete Variablen (optional)<input id="endpoints" maxlength="3000" placeholder="z. B. visite, schmerz, kontakt_erfolgt"></label>
+<p id="endpoint-gaps" class="notice" role="status"></p><strong id="plan-summary">Erstelle zuerst einen Entwurf.</strong>
+<details><summary>Auszug aus dem Prüfplan</summary><ol id="plan-examples"></ol></details>
+<p class="muted">Separate CSV für die Testdokumentation. Erwartete Variablen bleiben im Arbeitsstand gespeichert. Fehlende Variablen sperren das Testpaket bis zur Klärung. Alle Tests sind offen.</p>
+</article>
+<div class="check-grid"><article class="card"><p class="eyebrow">STRUKTUR</p><h2 id="check-heading" tabindex="-1">Prüfung</h2><div id="findings"></div></article><article class="card"><p class="eyebrow">BESTAND ODER RÜCKEXPORT</p><h2>Was hat sich verändert?</h2><p>Vergleiche den Entwurf mit einem bestehenden Dictionary oder dem Rückexport aus REDCap.</p><label>Native REDCap-CSV auswählen<input id="baseline" type="file" accept=".csv"></label><button id="clear-baseline">Vergleich entfernen</button><div id="diff"></div></article></div></section>
+<section id="panel-export" class="panel" hidden><div class="export-grid"><article class="card"><p class="eyebrow">NACHVOLLZIEHBARER PRÜFSTAND</p><h2>Bereit für den Testimport?</h2><div id="export-gate" aria-live="polite"></div><div id="export-tasks"></div><label>Prüferkürzel<input id="reviewer" maxlength="120" placeholder="Zum Beispiel SS"></label><label>Notizen zur Einrichtung (optional)<textarea id="project-note" rows="4" maxlength="5000" placeholder="Etwa Aufnahme und Tag 7. Wiederholungen separat in REDCap einrichten."></textarea></label><label class="approval"><input id="q-ack" type="checkbox" disabled> Ich habe jede Seite, Feldtexte, Skalen, Codes, Reihenfolge und Logik am Original geprüft und gebe diesen Stand für den Testimport frei.</label>
+<button id="q-download" disabled>Dictionary als CSV</button> <button id="export-package" class="primary" disabled>Prüfpaket herunterladen</button><p class="muted">Prüfprotokoll mit selbst angegebenem Kürzel. Keine revisionssichere Freigabe.</p></article><article class="card"><p class="eyebrow">IM PAKET ENTHALTEN</p><h2>Definition, Quelle und Kontrolle</h2><ul class="package-list"><li><strong>dictionary.csv</strong><span>18 native REDCap-Spalten</span></li><li><strong>codebook.html</strong><span>Lesbare Dokumentation, druckbar</span></li><li><strong>abschluss.json</strong><span>Quellenentscheidungen und CSV-Prüfsumme</span></li><li><strong>review.json · checks.json</strong><span>Quellen, Bestätigungen und Prüfergebnis</span></li><li><strong>project_setup.json</strong><span>Instrumente, Visitenplan und erwartete Variablen</span></li><li><strong>blocks.json · bei Bausteinentwürfen</strong><span>Rezept, Versionen und lokale Anpassungen</span></li></ul><p>In einem <strong>leeren freigegebenen Testprojekt</strong> importieren. Rückexport vergleichen und Verzweigungen, Berechnungen, Wertebereiche und Pflichtfelder mit synthetischen Daten testen.</p><p>Ein Dictionary enthält keine Events, Wiederholungen, Rechte oder vollständige Survey-Konfiguration.</p></article></div></section>
+<div id="flow-end" hidden><button id="guide-prev"></button><button class="primary" id="guide-forward"></button></div>
+<footer>REDCap Studio · Formularwerkstatt <span>0.3.2</span></footer>
+</main></body></html>

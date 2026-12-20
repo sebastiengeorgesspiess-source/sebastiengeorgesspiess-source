@@ -1,0 +1,16 @@
+Formularwerkstatt — Nutzungsbedingungen
+Copyright (c) 2026 Sebastien Spiess. Alle Rechte vorbehalten, soweit Schutzrechte bestehen.
+
+Diese Bedingungen gelten für die eigens erstellte Anwendung (HTML, CSS, JavaScript und optionaler Pilotserver). Sie gewähren keine Rechte an REDCap oder an separat bezogenen Sprachmodellen und Laufzeiten.
+
+Erlaubt sind die unentgeltliche Nutzung der öffentlichen Demo sowie das Herunterladen, Ausführen und interne Anpassen des Offline-Pakets für persönliche Arbeit und organisationsinterne Evaluation. Der Rechtehinweis ist beizubehalten. Eine Weiterveröffentlichung der Anwendung, ihr Weiterverkauf oder das Anbieten als Dienst für Dritte erfordern eine gesonderte Vereinbarung mit Sebastien Spiess. Eigene eingegebene Inhalte und daraus erzeugte CSV-Dateien werden durch diese Bedingungen nicht beschränkt.
+
+Die Version ist ein Entwicklungswerkzeug und Pilot. Sie wird ohne zugesicherte Importkompatibilität, Eignung für klinische Zwecke oder bestimmte KI-Ergebnisqualität bereitgestellt. Die fachliche Prüfung und Freigabe in der jeweiligen Umgebung obliegen den Anwendern. Zwingende gesetzliche Rechte bleiben unberührt.
+
+Kein Code, keine Skill-Anweisungen und keine Beispielinstrumente aus saranDnath/skills werden mitgeliefert. Standardisierte CSV-Spalten und technische Formatbezeichnungen dienen der Interoperabilität. REDCap ist ein Produkt der Vanderbilt University. Es besteht keine offizielle Verbindung oder Bestätigung.
+
+Sprachmodell und Inferenzsoftware sind nicht Bestandteil dieses Pakets. Deren Lizenzen gelten bei gesonderter Installation zusätzlich und werden durch diese Nutzungsbedingungen nicht ersetzt.
+
+English summary of the German terms
+
+Copyright (c) 2026 Sebastien Spiess. Free public demo use and downloading, running and adapting the offline package for personal work and internal organisational evaluation are permitted. Retain the copyright notice. Republishing, reselling or providing the application as a service to others requires a separate agreement. These terms do not restrict your own inputs or their CSV outputs. No rights to REDCap or third-party runtime components are granted here. There is no official affiliation or endorsement. Import compatibility, clinical suitability and AI quality are not guaranteed. Users remain responsible for review and approval. Mandatory statutory rights are unaffected.

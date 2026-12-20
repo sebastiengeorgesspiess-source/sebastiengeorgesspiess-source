@@ -1,0 +1,14 @@
+/app/vendor/
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.pdf
+*.docx
+*.xlsx
+*.key
+*.pem
+*.log
+*.zip
+*.sqlite*
+.studio-pilot/

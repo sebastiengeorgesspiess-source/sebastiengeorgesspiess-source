@@ -1,0 +1,236 @@
+{
+  "schema": "formularwerkstatt-library-v1",
+  "version": "1.0.0",
+  "title": "Technische Starterbausteine",
+  "provenance": "Eigene synthetische Muster der Formularwerkstatt. Keine Patientendaten, keine validierten klinischen Skalen.",
+  "target_redcap_test": "not_performed",
+  "blocks": [
+    {
+      "id": "core.record",
+      "version": "1.0.0",
+      "title": "Studien-ID",
+      "purpose": "Ein eindeutiger pseudonymer Schlüssel für den Datensatz.",
+      "status": "technical_draft",
+      "field_count": 1,
+      "locked_columns": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17
+      ],
+      "fields": [
+        {
+          "key": "id",
+          "name": "record_id",
+          "type": "text",
+          "label": {
+            "de": "Pseudonyme Studien-ID",
+            "en": "Pseudonymous study ID"
+          },
+          "note": {
+            "de": "Keine Namen oder anderen direkten Identifikatoren verwenden.",
+            "en": "Do not use names or other direct identifiers."
+          }
+        }
+      ]
+    },
+    {
+      "id": "visit.context",
+      "version": "1.0.0",
+      "title": "Kontakt und Datum",
+      "purpose": "Datum und Kontext eines Kontakts dokumentieren.",
+      "status": "technical_draft",
+      "field_count": 2,
+      "fields": [
+        {
+          "key": "date",
+          "name": "contact_date",
+          "type": "text",
+          "validation": "date_ymd",
+          "label": {
+            "de": "Datum des Kontakts",
+            "en": "Date of contact"
+          },
+          "note": {
+            "de": "Datum des tatsächlichen Kontakts; unbekannte Daten nicht ergänzen.",
+            "en": "Date of the actual contact; do not invent unknown dates."
+          }
+        },
+        {
+          "key": "context",
+          "name": "contact_context",
+          "type": "notes",
+          "label": {
+            "de": "Kontext des Kontakts",
+            "en": "Contact context"
+          },
+          "note": {
+            "de": "Nur für die Studie notwendige Angaben.",
+            "en": "Only information required for the study."
+          }
+        }
+      ]
+    },
+    {
+      "id": "answer.single_choice",
+      "version": "1.0.0",
+      "title": "Einfachauswahl",
+      "purpose": "Beispiel Kontaktart: genau eine der festgelegten Optionen.",
+      "status": "technical_draft",
+      "field_count": 1,
+      "fields": [
+        {
+          "key": "mode",
+          "name": "contact_mode",
+          "type": "radio",
+          "label": {
+            "de": "Wie fand der Kontakt statt?",
+            "en": "How did the contact take place?"
+          },
+          "choices": [
+            [
+              "1",
+              {
+                "de": "Vor Ort",
+                "en": "In person"
+              }
+            ],
+            [
+              "2",
+              {
+                "de": "Telefon",
+                "en": "Telephone"
+              }
+            ],
+            [
+              "3",
+              {
+                "de": "Video",
+                "en": "Video"
+              }
+            ],
+            [
+              "4",
+              {
+                "de": "Andere",
+                "en": "Other"
+              }
+            ]
+          ],
+          "note": {
+            "de": "Eine Antwort auswählen. Eine fehlende Antwort bleibt leer.",
+            "en": "Select one answer. A missing answer remains blank."
+          }
+        }
+      ]
+    },
+    {
+      "id": "answer.multiple_choice",
+      "version": "1.0.0",
+      "title": "Mehrfachauswahl",
+      "purpose": "Beispiel Kontaktthemen: mehrere Antworten möglich.",
+      "status": "technical_draft",
+      "field_count": 1,
+      "fields": [
+        {
+          "key": "topics",
+          "name": "contact_topics",
+          "type": "checkbox",
+          "label": {
+            "de": "Welche Themen wurden besprochen?",
+            "en": "Which topics were discussed?"
+          },
+          "choices": [
+            [
+              "1",
+              {
+                "de": "Organisation",
+                "en": "Organisation"
+              }
+            ],
+            [
+              "2",
+              {
+                "de": "Verlauf",
+                "en": "Progress"
+              }
+            ],
+            [
+              "3",
+              {
+                "de": "Rückfragen",
+                "en": "Questions"
+              }
+            ],
+            [
+              "4",
+              {
+                "de": "Andere",
+                "en": "Other"
+              }
+            ]
+          ],
+          "note": {
+            "de": "Mehrere Antworten möglich. Alle Kästchen leer bedeutet nicht automatisch «keine Themen».",
+            "en": "Select all that apply. All boxes unchecked does not automatically mean no topics."
+          }
+        }
+      ]
+    },
+    {
+      "id": "measurement.number",
+      "version": "1.0.0",
+      "title": "Zahl mit Einheit",
+      "purpose": "Beispiel Kontaktdauer in ganzen Minuten; Grenzen nur mit begründeter Quelle.",
+      "status": "technical_draft",
+      "field_count": 1,
+      "fields": [
+        {
+          "key": "duration",
+          "name": "contact_minutes",
+          "type": "text",
+          "validation": "integer",
+          "unit": "min",
+          "label": {
+            "de": "Wie lange dauerte der Kontakt?",
+            "en": "How long did the contact last?"
+          },
+          "note": {
+            "de": "Ganze Minuten (min).",
+            "en": "Whole minutes (min)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "answer.conditional_note",
+      "version": "1.0.0",
+      "title": "Bedingte Ergänzung",
+      "purpose": "Erläuterung anzeigen, wenn bei Kontaktthemen «Andere» gewählt wurde.",
+      "status": "technical_draft",
+      "field_count": 1,
+      "depends_on": "answer.multiple_choice",
+      "fields": [
+        {
+          "key": "other",
+          "name": "contact_other",
+          "type": "notes",
+          "label": {
+            "de": "Andere Themen: bitte erläutern",
+            "en": "Other topics: please describe"
+          },
+          "note": {
+            "de": "Bezieht sich auf «Andere» in der zugewiesenen Mehrfachauswahl.",
+            "en": "Refers to Other in the assigned multiple-choice block."
+          }
+        }
+      ]
+    }
+  ]
+}

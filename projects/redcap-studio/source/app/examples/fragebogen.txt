@@ -1,0 +1,50 @@
+Synthetischer Fragebogen zur Organisation mobiler Besuche
+Fiktives Beispiel, keine validierte Skala und keine Patientendaten.
+
+## Besuch
+1. Wann fand der Besuch statt?
+Variable: besuchsdatum
+Datum: JJJJ-MM-TT
+
+2. Wie wurde der Besuch durchgeführt?
+Variable: kontaktart
+Bitte eine Antwort auswählen.
+1, Vor Ort
+2, Telefon
+3, Video
+
+3. Wie viele Minuten dauerte der Besuch?
+Variable: dauer_min
+Ganze Zahl von 1 bis 180
+
+4. Welche organisatorischen Themen wurden besprochen?
+Variable: themen
+Mehrere Antworten möglich.
+1, Nächster Termin
+2, Transport
+3, Erreichbarkeit
+4, Andere
+
+5. Welche anderen organisatorischen Themen wurden besprochen?
+Variable: andere_themen
+Antwort: __________________
+Logik: [themen(4)] = '1'
+
+## Rueckmeldung
+6. Ist eine Rückfrage an die Koordination nötig?
+Variable: rueckfrage
+Bitte eine Antwort auswählen.
+0, Nein
+1, Ja
+
+7. Was muss die Koordination klären?
+Variable: klaerung
+Antwort: __________________
+Logik: [rueckfrage] = '1'
+
+8. Wie soll die nächste Rückmeldung erfolgen?
+Variable: rueckmeldeweg
+Bitte eine Antwort auswählen.
+1, Telefon
+2, Nachricht über die Anwendung
+3, Persönlich

@@ -1,0 +1,8 @@
+{
+  "schema": "fw-institution-1",
+  "org": "Demo Research Unit",
+  "target": "Evaluation",
+  "id": "record_id",
+  "limit": 26,
+  "plan": false
+}

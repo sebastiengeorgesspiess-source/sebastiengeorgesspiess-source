@@ -2,6 +2,12 @@
 
 [Open the browser editor](https://sebastienspiess.ch/redcap-studio/bausteine/) · [German guide](https://sebastienspiess.ch/redcap-studio/hilfe.html) · [English guide](https://sebastienspiess.ch/redcap-studio/guide.html)
 
+## Standalone 0.3.2
+
+[Application source, local setup and tests](source/) · [Terms of use](source/app/public/LICENSE.txt)
+
+The standalone edition includes the Python server, document import, OCR integration, editor and export checks. The web checksums below cover only the browser edition.
+
 ## Web 0.3.2 · 20 December 2026
 
 The browser edition helps research teams turn blank questionnaires and tab-separated field definitions into draft instruments. You can review answer labels and codes separately, locate repeated variable names and filter the field list to pending decisions.
