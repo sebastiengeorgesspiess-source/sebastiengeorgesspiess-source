@@ -1,0 +1,5 @@
+
+.web-notice{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1.4rem;background:#102332;color:#d4e5f5;padding:.85rem 1rem;font-size:.92rem}
+.web-notice a,.web-notice strong{color:#a1f1df}
+html:lang(de) .web-notice span[lang=en],html:lang(en) .web-notice span[lang=de]{display:none}
+.web-notice a:focus-visible{outline:2px solid currentColor}

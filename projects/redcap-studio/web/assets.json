@@ -1,0 +1,46 @@
+{
+  "et_xmlfile-2.0.0-py3-none-any.whl": {
+    "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+    "url": "https://files.pythonhosted.org/packages/c1/8b/5fe2cc11fee489817272089c4203e679c63b570a5aaeb18d852ae3cbba6a/et_xmlfile-2.0.0-py3-none-any.whl"
+  },
+  "ocr-license-f2b4c1910583.txt": {
+    "sha256": "f2b4c1910583bf3f79cf0c9a10165871a1f85673b61f5bc48201dae5ff7e0211",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/ocr-license-f2b4c1910583.txt"
+  },
+  "openpyxl-3.1.5-py2.py3-none-any.whl": {
+    "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+    "url": "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl"
+  },
+  "pdfjs-522ad2c83bc8.js": {
+    "sha256": "522ad2c83bc8a0010e7f0cc60d0892b77c8d2bf2c9702dc12288311d94270f42",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/pdfjs-522ad2c83bc8.js"
+  },
+  "pdfjs-license-0d542e0c8804.txt": {
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/pdfjs-license-0d542e0c8804.txt"
+  },
+  "pdfworker-b4c8353ded0d.js": {
+    "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/pdfworker-b4c8353ded0d.js"
+  },
+  "print-deu-4d29caae6c1f.js": {
+    "sha256": "4d29caae6c1f7db350d3a284fb2118123fae0382c38d4d4c5500cd5b4b21b27d",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/print-deu-4d29caae6c1f.js"
+  },
+  "print-eng-51f11e2c6322.js": {
+    "sha256": "51f11e2c6322ea39b450578c6ace74b113e99686dfab8bb3e20e5a59bc33a859",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/print-eng-51f11e2c6322.js"
+  },
+  "pyodide-0.27.7.tgz": {
+    "sha256": "89d5d952675eb08e11286e52c7238f1248ce71726e896db9703e73bef23dc343",
+    "url": "https://registry.npmjs.org/pyodide/-/pyodide-0.27.7.tgz"
+  },
+  "pypdf-6.21.4-py3-none-any.whl": {
+    "sha256": "33e4fb41ca352810eb4e9838aa0d82d6888a5f8bf682f43e99cce5faa666255c",
+    "url": "https://files.pythonhosted.org/packages/3f/4b/77e8ad4ac42c9d93600f40541a50e9feb3a61d2bbee2d76f659346072051/pypdf-6.21.4-py3-none-any.whl"
+  },
+  "tess-core-775a35df6f2a.js": {
+    "sha256": "775a35df6f2ae100e02609443e6bd5cafcd07983dd6175454ca4a432a7730687",
+    "url": "https://sebastienspiess.ch/redcap-studio/bausteine/tess-core-775a35df6f2a.js"
+  }
+}

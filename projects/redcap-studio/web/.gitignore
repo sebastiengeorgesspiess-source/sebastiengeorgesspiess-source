@@ -1,0 +1,14 @@
+/.cache/
+/dist/
+/node_modules/
+__pycache__/
+.env*
+*.log
+*.key
+*.pem
+*.zip
+*.whl
+*.tgz
+*.pdf
+*.xlsx
+*.docx

@@ -1,0 +1,46 @@
+Hilfe|Help
+Schliessen ×|Close ×
+Kurzanleitung|Quick guide
+01 · Vorlagen|01 · Import templates
+Wähle eine oder mehrere|Drop one or more blank forms onto the page or choose files. Open existing REDCap dictionaries separately via Dictionary (CSV).
+Nummeriere Textfragen|Number questions and list choices underneath. For Excel, use one question per row. Protected PDFs require an authorised original.
+PDF-Scans werden|Scans are processed in this browser. Choose the interface language for OCR. Up to 8 MB per file, 80 PDF pages, 12 scanned pages and 500 fields per project. Split long documents if processing times out.
+02 · Felder|02 · Compare fields with the original
+Kontrolliere zuerst|Check the record ID, then each label, field type, code and position. Correct fields directly. Confirm and continue moves to the next pending field.
+Bei Scans|Check each line against the scanned page. Add missing questions. Review branching logic and multiple-choice items carefully. Visits are optional for a single assessment.
+03 · Freigeben|03 · Approve and export
+Unter «Prüfung»|Enter the expected field count excluding the ID. Check each page, classify unmatched text and confirm the source. Under Export, enter your initials and confirm the final review.
+Lade dictionary.csv|Import dictionary.csv in an empty REDCap test project first. Existing fields could otherwise be lost.
+Suche das Instrument|Find the instrument in your own REDCap installation. Check availability, rights, version, language and scoring. Record permission under Review. The local templates are independent of the Shared Library.
+Arbeit fortsetzen|Resume work
+Wähle «Arbeitsstand|Save a draft and reopen the JSON file later. Keep originals separately. PDF images are excluded from drafts.
+STUDIENVORBEREITUNG|STUDY SETUP
+Fragebogen für REDCap|Prepare a questionnaire for REDCap
+Vorlage lokal|Open a blank form, review fields and export a dictionary.
+Leere Vorlagen hier|Drop blank forms here
+PDF und Scan|PDF and scans · Word · Excel · CSV · TXT
+Dateien auswählen|Choose files
+Weitere Quellen|Other sources
+Text einfügen oder ein Dictionary|Paste text or open a dictionary.
+Instrumente und Bausteine auswählen|Select instruments and building blocks.
+Gesicherten Entwurf öffnen|Open a saved draft.
+Leere Vorlagen auswählen|Select blank forms up to 8 MB each.
+Nummeriere die Fragen|Number questions and put choices underneath. Use one question per Excel row. Local OCR attempts to read up to 12 scanned pages. Review all pages, tables and images. Handwriting is unsupported. Word images and tracked changes prevent export.
+Nur offene Felder|Pending fields only
+Bestätigen und weiter|Confirm and continue →
+Vergrössern|Zoom in
+Original und Entwurf|Compare original and draft
+Anzahl erwarteter|Expected number of fields excluding record ID
+Herkunft und Nutzungsrechte|Source and permissions
+Bitte prüfen|Please check
+Eigenes Instrument|Own instrument
+Fremdes Instrument|External instrument with verified permission
+Shared Library – lokal|Shared Library – available locally with verified rights
+Referenz der Freigabe|Permission reference or library version
+Katalogeinträge können|Catalogue entries may be archived or restricted. Verify availability and permissions in your own REDCap instance.
+Fehlende Fragen im|Add missing questions or start over with a corrected template. Only classify text without a field of its own.
+Nur offene Textstellen|Unresolved text only
+Ich habe jede Seite|I checked each page, label, scale, code, sequence and branching rule against the original and approve this version for a test import.
+Dictionary als CSV|Dictionary CSV
+Prüfpaket herunterladen|Download review package
+Quellenentscheidungen und|Source decisions and CSV checksum
