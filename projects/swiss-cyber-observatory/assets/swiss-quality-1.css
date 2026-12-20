@@ -1,0 +1,31 @@
+.orb-directory{max-width:1040px;font-size:17px}
+#orb-profile h1{font-size:clamp(2.2rem,5vw,4.15rem);letter-spacing:-.035em;line-height:1.08;margin:.55em 0 .3em;overflow-wrap:anywhere}
+#orb-profile .op-place{color:#b7d6e7}
+.timeline26,.related26,.cover26{border:1px solid #305069;border-radius:16px;background:linear-gradient(135deg,#132c41a6,#081828bb);padding:clamp(14px,2.2vw,26px);margin:22px 0}
+.cover26 b,.timeline26 small{color:#b5d4e7}
+.cover26 summary{margin:8px 0}
+.timeline26 h2,.related26 h2{font:400 clamp(1.4rem,3vw,1.9rem) Georgia;margin:0}
+.cap26{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.roll26{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;margin-top:18px}
+#orb-profile .roll26 button{display:flex;justify-content:flex-end;align-items:center;flex-direction:column;gap:4px;min-width:0;min-height:132px;padding:6px 0;border-radius:7px;color:#cfeefc;line-height:1;font:500 14px ui-monospace,monospace;cursor:pointer;background:#0a1b2b;border:1px solid #44708a;margin:0}
+.roll26 i{display:block;width:62%;background:linear-gradient(#98f8de,#4395aa);border-radius:3px 3px 0 0}
+#orb-profile .roll26 button:disabled{color:#a5bece;cursor:default;background:transparent;border-color:transparent}
+.roll26 button:disabled i{background:#45647a}
+#orb-profile .roll26 button:not(:disabled):hover,#orb-profile .roll26 button[aria-pressed=true]{background:#17453e;border-color:#95f7dc;color:white}
+#orb-profile .roll26 button[aria-pressed=true] i{background:#f9c57f}
+#out26{color:#9af1dc;font-size:1rem;margin:14px 0 4px}
+#orb-profile ol{padding:0 0 0 18px;margin:20px 0 36px;border-left:1px solid #38556c;list-style:none}
+#orb-profile li[data-ym]{position:relative;margin:0 0 14px;background:#0c1a29;padding:18px;border-radius:10px;border:1px solid #284459;overflow-wrap:anywhere}
+#orb-profile li[data-ym][hidden]{display:none!important}
+#orb-profile li[data-ym]::before{content:"";position:absolute;left:-25px;top:25px;width:10px;height:10px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px #0a1422}
+#orb-profile li[data-ym] time{font:500 .87rem/1.6 ui-monospace,monospace;color:#b6cfe0;letter-spacing:0}
+#orb-profile li[data-ym] strong{display:block;color:var(--signal);margin:.35em 0;font-size:1.1rem}
+#orb-profile li[data-ym] div{color:#dfebf5}
+#orb-profile .op-confirmed{--signal:#94efd6}
+#orb-profile .op-deny{--signal:#d6bcff}
+#orb-profile :is(.op-media,.op-reviewed){--signal:#99d6ff}
+#orb-profile :is(.op-risk,.op-hint,.op-claim){--signal:#ffd193}
+.related26 a{display:inline-block;padding:7px 12px;margin:4px 8px 4px 0;border:1px solid #446778;border-radius:8px;text-decoration:none}
+.swRow .sw-supplier{color:#91f2d8}
+.swRow .sw-reviewed{color:#99d6ff}
+@media(max-width:650px){.roll26{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}#orb-profile .roll26 button{min-height:107px;font-size:13px}.roll26 i{max-height:42px}.orb-directory{font-size:16px}#orb-profile li[data-ym]{padding:13px}.cap26 button{font-size:.84rem}#orb-profile .op-top{font-size:.8rem}}

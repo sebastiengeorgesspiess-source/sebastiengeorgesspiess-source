@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBIT – Living Earth — Sebastien Spiess</title>
+<meta name="description" content="Interaktiver Globus mit Erdbeben, Vulkanen, Bevölkerung, Wärmesignalen, Unterseekabeln und der ISS.">
+<link rel="canonical" href="https://sebastienspiess.ch/orbit/"><link rel="icon" href="/favicon.ico"><script defer src="/assets/orbit-satellite-6.js"></script><link rel="stylesheet" href="/assets/zeitglobus-v3.css"><script defer src="/assets/vol-data.js"></script><script defer src="/assets/pop-data.js"></script><script src="/assets/zeitglobus-v3.js" defer></script></head>
+<body><header><a id="brand" href="/de/"><img alt="" width="38" height="38" src="/assets/project-art/profile-data-observatories.webp">Sebastien Spiess</a>
+<nav><a id="projects" href="/de/#overview">Projekte</a><a href="/monitor/?read=de" id="monitor">Disaster Monitor ↗</a></nav><div id="langs"><button lang="en" id="en">EN</button><button lang="de" id="de">DE</button></div></header>
+<main><section class="stage">
+<div id="sky"><canvas id="earth" tabindex="0" aria-label="Globus"></canvas><canvas aria-hidden="true" id="ripples"></canvas></div>
+<div class="intro"><div class="tag"><span class="spark"></span> ORBIT &nbsp; / &nbsp; 24H</div><h1 id="title">Living Earth</h1><p id="desc"></p>
+<div id="layers"><button id="q" aria-pressed="true"><i></i><span></span><b></b></button><button id="f" aria-pressed="true"><i></i><span></span><b></b></button></div>
+<div id="extras"><button id="solar" aria-pressed="true"></button><button id="density" aria-pressed="false"></button><button id="vol" aria-pressed="false"></button><button id="sat" aria-pressed="false"></button><button id="cable" aria-pressed="false"></button><button id="pop" aria-pressed="false"></button><button id="shield" aria-pressed="false"></button></div>
+<div id="vf" hidden><button id="vf0"></button><button id="vf1"></button><button id="vf2"></button></div>
+<div id="popkey" hidden><span id="perkm"></span><i></i><span>1 → 1'000+</span></div>
+<small id="shieldnote"></small><small id="legend"></small><small id="context" role="status"></small></div>
+<div id="tools"><button id="pulse" aria-pressed="true">◉</button><button id="plus">+</button><button id="minus">−</button><button id="center">◎</button></div>
+<aside><div class="tag" id="signal"></div><h2 id="place"></h2><div class="coords" id="coords"></div><dl id="detail"></dl>
+<div class="actions"><a id="source" target="_blank" rel="noopener noreferrer"></a><button id="prev">←</button><button id="next">→</button></div></aside>
+<div id="hint"></div>
+</section>
+<section class="timeline"><div class="controls"><button id="play" disabled>▶</button><div><div id="stamp" class="tag">UTC</div><strong id="clock">--:--</strong></div><div class="spacer"></div><button id="speed">1×</button><button id="latest"></button></div>
+<div class="scrub"><canvas id="chart"></canvas><input type="range" id="time" min="0" max="1440" step="1" value="1440" disabled></div><div id="ticks"></div>
+</section>
+<footer><span id="status" role="status"></span><details><summary id="method"></summary><p id="explain"></p><p id="more"></p><a href="https://eonet.gsfc.nasa.gov/">NASA EONET</a> · <a href="https://db.satnogs.org/about/">SatNOGS DB</a> / SGP4 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/shashwatak/satellite-js">satellite.js</a><br>© TeleGeography via <a href="https://github.com/JesseCallahanBryant/undersea-cables">JesseCallahanBryant</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a><p id="notes2"></p><a href="https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php">GHS-POP R2023A · 2025</a> © European Union 1995–2026, JRC · Schiavina, Freire, Carioli &amp; MacManus (2023) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 30″ → 0.5°<br><a href="https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4">Volcanoes of the World 5.4.1</a> · Smithsonian Institution, Global Volcanism Program, E. Venzke (2026) · <a href="https://volcano.si.edu/gvp_currenteruptions.cfm">GVP · 15.11.2026</a></details></footer>
+</main></body></html>

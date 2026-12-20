@@ -1,0 +1,35 @@
+.orb-profile{display:inline-block;color:#ecfaff!important;text-decoration:none!important;overflow-wrap:anywhere}
+.orb-profile span{font:600 .84rem ui-monospace,monospace;color:#84e7d7;white-space:nowrap}
+.orb-profile:hover,.orb-profile:focus-visible{text-decoration:underline!important}
+.orb-directory{color-scheme:dark;min-height:100vh;margin:0 auto;padding:0 clamp(16px,4vw,56px) 4rem;max-width:950px;color:#eaf6ff;background:radial-gradient(ellipse at 75% 0,#133245,transparent 55%),#07101b;font:17px/1.6 system-ui,sans-serif}
+.orb-directory header,.op-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.orb-directory header{padding:1.5rem 0}
+.orb-directory a{color:#92eddd;text-underline-offset:4px}
+.orb-directory a:hover{color:white}
+.orb-directory :focus-visible{outline:3px solid #ffc685;outline-offset:3px}
+#orb-profile{background:radial-gradient(ellipse 300px 155px at 95% 0,transparent 49%,#73e7dc42 49.5%,transparent 50%,transparent 68%,#73e7dc42 68.5%,transparent 69%),linear-gradient(150deg,#14283d,#0a1421 52%);border:1px solid #345566;box-shadow:inset 0 2px #78ddce;border-radius:16px;padding:clamp(16px,4vw,46px);overflow-wrap:anywhere}
+#op-name{font:500 clamp(2rem,6vw,3.7rem)/1.1 Georgia,serif;margin:1.3rem 0 .65rem;letter-spacing:-.025em;text-wrap:balance}
+.op-top,#orb-profile time{font:600 .84rem/1.5 ui-monospace,monospace;letter-spacing:.07em;color:#9cebdd}
+.op-stats{display:grid;grid-template-columns:1fr 1fr 1.5fr;margin-top:1.7rem;gap:1rem;padding:1rem 0;border-block:1px solid #355263;color:#c1d7e5}
+.op-stats b{display:block;font:500 clamp(1.1rem,3vw,1.7rem) ui-monospace,monospace;color:#b0ffef}
+#orb-profile figure{margin:1.4rem 0}
+.op-chart{display:flex;gap:3px;align-items:end;background:repeating-linear-gradient(0deg,transparent 0 22px,#4f8ca733 22px 23px);height:69px;margin:.4rem 0}
+.op-chart i{flex:1;background:#466378;border-radius:2px}
+.op-chart .op-on{background:linear-gradient(#aafce9,#409da6);box-shadow:0 0 14px #8bf7df42}
+#orb-profile p{color:#bdcedf;font-size:.96rem}
+#orb-profile ol{padding:0;margin:2rem 0;list-style:none}
+#orb-profile li{position:relative;border-left:1px solid #40647e;padding:0 0 1.5rem 1.4rem;margin-left:.45rem}
+#orb-profile li:before{position:absolute;content:'';width:11px;height:11px;left:-6px;top:5px;background:#ffc484;border-radius:50%;box-shadow:0 0 0 4px #21394e}
+#orb-profile .op-confirmed:before{background:#80f5cd}
+#orb-profile .op-deny:before{background:#d6b8ff}
+#orb-profile strong{display:block;font-size:1.18rem;margin:.25rem 0}
+#orb-profile button,#orb-profile summary{color:#a2f0e1;font:inherit;cursor:pointer}
+#orb-profile button{border-radius:28px;border:1px solid #609f9e;padding:.55rem 1rem;background:#15323e}
+#orb-profile details{padding-top:1rem;border-top:1px solid #345163}
+@media(max-width:540px){.op-stats{font-size:.8rem;gap:.5rem}.op-stats b{font-size:1rem}.op-chart{gap:2px}.orb-directory{font-size:16px}.op-top{font-size:.74rem}}
+.op-reg{margin:1.4rem 0;padding:clamp(14px,3vw,24px);border:1px solid #346379;border-radius:12px;background:linear-gradient(120deg,#102a39,#0b1a29)}
+.op-reg .op-top a{font-size:.94rem;letter-spacing:.01em}
+.op-reg small{display:block;line-height:1.55;color:#bfcedd}
+#orb-profile .op-reg strong{font-size:1.28rem;margin-top:.7rem}
+#orb-profile .op-reg p{margin:.4rem 0 .8rem;color:#a6ccdf}
+.orb-profile .op-reg-label{display:inline-block;border:1px solid #457587;border-radius:12px;padding:1px 7px;color:#a8d9f9;font-size:.78rem}

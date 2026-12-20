@@ -1,0 +1,338 @@
+{
+  "version": "4.1.0",
+  "review": {
+    "date": "2026-12-20",
+    "scope": "Outlook JSON indicators, six risk chains and illustrative scenarios; not a revalidation of other dashboard datasets",
+    "next_due": "2027-01-19",
+    "status": "reviewed",
+    "content_sha256": "ff0f376ce37d3a4e1d63a4fd0fe4f5acacef887544db1f234d2c86e268b23e56",
+    "method": "Compared matching nine-month periods. Checked trade balances against Table 1 and separated the rounded annual forecast from observations. Reviewed exposure statements against the CCDR and kept illustrative pathways unchanged.",
+    "checks": [
+      {
+        "source": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Tourism/Tourism_Jan-Sep26.aspx",
+        "finding": "Arrivals rose from 1,008,098 to 1,042,241 in the first nine months."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/External_Trade/Ext_Trade/Ext_Trade_3Qtr26.aspx",
+        "finding": "Quarterly deficit MUR 59,517 million. Full-year projection approximately MUR 235 billion."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1965/Ext_Trade_3Qtr26_261126.xlsx",
+        "finding": "Revised 2025 deficit 315,464 minus 107,574. Nine months 2026: 258,253 minus 85,636. Units MUR million."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1929/Energy_Water_Yr25_050626.pdf#page=6",
+        "finding": "Renewable electricity share 17.8% in 2025."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Population/Pop_Vital_Jan-Jun26.aspx",
+        "finding": "Republic population 1,240,316 on 1 July 2026."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Environment/Env_Yr25.aspx",
+        "finding": "Island water use 332 + 280 + 291 + 10 = 913 million cubic metres."
+      },
+      {
+        "source": "https://www.worldbank.org/ext/en/country/mauritius",
+        "finding": "Recurring losses estimated at 0.8% of GDP per year."
+      },
+      {
+        "source": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Tourism/Tourism_Yr25.aspx",
+        "finding": "2025 total arrivals 1,436,250 also in the November 2026 release."
+      },
+      {
+        "source": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr",
+        "finding": "Around a third of residents live in coastal areas. Flood and cyclone risks depend on local exposure."
+      },
+      {
+        "source": "https://environment.govmu.org/DocumentsList/NDC%203.0%20%20Mauritius.pdf",
+        "finding": "60% renewable electricity goal for 2035."
+      }
+    ],
+    "scenario_check": "All rates and the 18 percent visitor weight remain explicit author-selected assumptions, not probabilities or calibrated forecasts. Base year 2024 and compound-index arithmetic checked.",
+    "limitations": "This review covers outlook.json and its presentation only. Other dashboard datasets and their freshness were not revalidated."
+  },
+  "latest": {
+    "population": {
+      "value": 1240316,
+      "year": 2026,
+      "period": "2026-07-01",
+      "unit": "people",
+      "source": "Statistics Mauritius",
+      "coverage": "Republic of Mauritius, including Rodrigues and other islands"
+    },
+    "tourist_arrivals": {
+      "value": 1436250,
+      "year": 2025,
+      "unit": "arrivals",
+      "source": "Statistics Mauritius"
+    },
+    "water_utilisation": {
+      "value": 913,
+      "year": 2025,
+      "unit": "Mm³",
+      "source": "Statistics Mauritius",
+      "coverage": "Island of Mauritius; includes hydropower, not drinking-water consumption alone"
+    },
+    "climate_loss": {
+      "value": 0.8,
+      "year": null,
+      "unit": "% GDP / year estimate",
+      "source": "World Bank country overview",
+      "note": "Estimated recurring losses; not a measured loss total for 2025"
+    },
+    "coastal_population": {
+      "value": 33,
+      "year": null,
+      "unit": "% of population (approx.)",
+      "source": "World Bank CCDR",
+      "note": "Approximate exposure context, not an annual census observation"
+    },
+    "renewable_target": {
+      "value": 60,
+      "year": 2035,
+      "unit": "% electricity target",
+      "source": "Government of Mauritius / World Bank"
+    },
+    "trade_deficit": {
+      "value": 207890,
+      "year": 2025,
+      "unit": "MUR million",
+      "exports": 107574,
+      "imports": 315464,
+      "source": "Statistics Mauritius, Q3 2026, Table 1 (revised 2025 annual data)"
+    },
+    "renewable_share": {
+      "value": 17.8,
+      "year": 2025,
+      "unit": "% of electricity generated",
+      "source": "Statistics Mauritius"
+    }
+  },
+  "risk_chains": [
+    {
+      "id": "water",
+      "observed": "Estimated water utilisation on the island of Mauritius was 913 Mm³ in 2025, including hydropower; this is not drinking-water consumption",
+      "exposure": "Of the 913 million m³ used, the public network accounted for 332 million, farming for 280 million, hydropower for 291 million and separate industrial use for 10 million.",
+      "future": "Water scarcity can intensify competition between users; these annual allocations alone do not predict a local shortage",
+      "status": "2025 OFFICIAL ESTIMATE + POLICY-IDENTIFIED RISK",
+      "observed_fr": "L’utilisation estimée de l’eau sur l’île Maurice était de 913 Mm³ en 2025, hydroélectricité comprise ; ce n’est pas la consommation d’eau potable",
+      "exposure_fr": "Sur 913 millions de m³ utilisés, le réseau public représente 332 millions, l’agriculture 280 millions, l’hydroélectricité 291 millions et les usages industriels distincts 10 millions.",
+      "future_fr": "La rareté de l’eau peut accentuer la concurrence entre usages ; ces répartitions annuelles ne prédisent pas à elles seules une pénurie locale",
+      "status_fr": "ESTIMATION OFFICIELLE 2025 + RISQUE IDENTIFIÉ",
+      "sources": [
+        {
+          "title": "Environment Statistics 2025; published 31 July 2026",
+          "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Environment/Env_Yr25.aspx"
+        },
+        {
+          "title": "Mauritius Country Climate and Development Report",
+          "url": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr"
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "observed": "Relative sea level and offshore sea temperature are monitored",
+      "exposure": "About one-third of the population lives in coastal areas; tourism and infrastructure concentrate near the shore",
+      "future": "Sea-level rise, erosion, surge and coral degradation can increase adaptation costs",
+      "status": "OBSERVED + SCENARIO-CONDITIONED",
+      "observed_fr": "Le niveau marin relatif et la température au large sont suivis",
+      "exposure_fr": "Environ un tiers de la population vit en zone côtière; tourisme et infrastructures se concentrent près du rivage",
+      "future_fr": "Élévation du niveau marin, érosion, surcote et dégradation corallienne peuvent accroître les coûts d’adaptation",
+      "status_fr": "OBSERVÉ + CONDITIONNÉ PAR SCÉNARIO",
+      "sources": [
+        {
+          "title": "Mauritius Country Climate and Development Report",
+          "url": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr"
+        },
+        {
+          "title": "Mauritius NDC 3.0",
+          "url": "https://environment.govmu.org/DocumentsList/NDC%203.0%20%20Mauritius.pdf"
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "observed": "The national climate assessment identifies flooding and tropical cyclones as major hazards",
+      "exposure": "Impervious surfaces, drainage capacity, slopes and asset location govern local impacts",
+      "future": "Development in exposed areas can raise damage even without a change in hazard frequency",
+      "status": "MECHANISM · LOCAL MODEL REQUIRED",
+      "observed_fr": "L’évaluation climatique nationale identifie les inondations et les cyclones tropicaux comme des aléas majeurs",
+      "exposure_fr": "Imperméabilisation, drainage, pentes et localisation des actifs déterminent les effets locaux",
+      "future_fr": "Construire en zone exposée peut accroître les dommages même sans hausse de fréquence de l’aléa",
+      "status_fr": "MÉCANISME · MODÈLE LOCAL REQUIS",
+      "sources": [
+        {
+          "title": "Mauritius Country Climate and Development Report",
+          "url": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr"
+        },
+        {
+          "title": "Mauritius NDC 3.0",
+          "url": "https://environment.govmu.org/DocumentsList/NDC%203.0%20%20Mauritius.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ecosystems",
+      "observed": "Mauritius recorded 1,042,241 tourist arrivals in January–September 2026, up 3.4% year on year. Arrivals alone cannot establish damage to reefs.",
+      "exposure": "Reefs, lagoons, beaches and coastal fisheries support tourism and livelihoods",
+      "future": "Heat, pollution and use pressure can interact; landings do not measure fish biomass",
+      "status": "MULTIPLE PRESSURES · ATTRIBUTION OPEN",
+      "observed_fr": "Maurice a enregistré 1 042 241 arrivées touristiques de janvier à septembre 2026, soit une hausse de 3,4 % sur un an. Ce chiffre seul ne permet pas de mesurer les dégâts sur les récifs.",
+      "exposure_fr": "Récifs, lagons, plages et pêcheries côtières soutiennent tourisme et moyens de subsistance",
+      "future_fr": "Chaleur, pollution et pression d’usage peuvent interagir; les débarquements ne mesurent pas la biomasse",
+      "status_fr": "PRESSIONS MULTIPLES · ATTRIBUTION OUVERTE",
+      "sources": [
+        {
+          "title": "International travel and tourism · Jan–Sep 2026",
+          "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Tourism/Tourism_Jan-Sep26.aspx"
+        },
+        {
+          "title": "Mauritius Country Climate and Development Report",
+          "url": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr"
+        }
+      ]
+    },
+    {
+      "id": "foodtrade",
+      "observed": "The goods trade deficit reached MUR 172.617 billion in January–September 2026, against 148.034 billion a year earlier. Imports grew faster than exports.",
+      "exposure": "Island supply depends on shipping, supplier concentration, storage and purchasing power",
+      "future": "External price, route and climate shocks can transmit rapidly into domestic availability",
+      "status": "OBSERVED DEPENDENCY · NO SHORTAGE FORECAST",
+      "observed_fr": "Le déficit commercial de biens atteint 172,617 milliards de roupies de janvier à septembre 2026, contre 148,034 milliards un an plus tôt. Les importations ont progressé plus vite que les exportations.",
+      "exposure_fr": "L’approvisionnement insulaire dépend du transport maritime, des fournisseurs, du stockage et du pouvoir d’achat",
+      "future_fr": "Les chocs de prix, de routes et de climat peuvent rapidement affecter la disponibilité intérieure",
+      "status_fr": "DÉPENDANCE OBSERVÉE · AUCUNE PRÉVISION DE PÉNURIE",
+      "sources": [
+        {
+          "title": "Merchandise trade · Q3 2026 and revised 2025 totals",
+          "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/External_Trade/Ext_Trade/Ext_Trade_3Qtr26.aspx"
+        },
+        {
+          "title": "Trade tables · Table 1 · 26 Nov 2026 (XLSX)",
+          "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1965/Ext_Trade_3Qtr26_261126.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "observed": "Renewables supplied 17.8% of electricity generated in 2025. Reaching the 2035 target would require a further 42.2 percentage points.",
+      "exposure": "Electricity, transport, water pumping and tourism share imported-energy dependence",
+      "future": "The 60% renewable-electricity target for 2035 could reduce exposure if grids and storage keep pace",
+      "status": "OBSERVED + POLICY TARGET",
+      "observed_fr": "En 2025, les énergies renouvelables représentaient 17,8 % de la production électrique. Il reste 42,2 points de pourcentage pour atteindre l’objectif de 2035.",
+      "exposure_fr": "Électricité, transport, pompage de l’eau et tourisme partagent la dépendance énergétique",
+      "future_fr": "L’objectif de 60 % d’électricité renouvelable en 2035 peut réduire l’exposition si réseau et stockage suivent",
+      "status_fr": "OBSERVÉ + OBJECTIF POLITIQUE",
+      "sources": [
+        {
+          "title": "Energy and water · Electricity generation, 2025 (PDF)",
+          "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1929/Energy_Water_Yr25_050626.pdf#page=6"
+        },
+        {
+          "title": "Mauritius NDC 3.0",
+          "url": "https://environment.govmu.org/DocumentsList/NDC%203.0%20%20Mauritius.pdf"
+        }
+      ]
+    }
+  ],
+  "pathways": [
+    {
+      "id": "managed",
+      "resident_rate": -0.2,
+      "visitor_rate": 0.5,
+      "efficiency_rate": 1.5,
+      "land_rate": 0.4,
+      "description": "Efficiency and spatial planning outpace demand growth.",
+      "description_fr": "L’efficacité et la planification spatiale progressent plus vite que la demande."
+    },
+    {
+      "id": "trajectory",
+      "resident_rate": -0.2,
+      "visitor_rate": 1.5,
+      "efficiency_rate": 0.5,
+      "land_rate": 0.9,
+      "description": "An intermediate set of assumed demand, efficiency and land-conversion rates.",
+      "description_fr": "Un ensemble intermédiaire de taux supposés de demande, d’efficacité et de conversion des terres."
+    },
+    {
+      "id": "pressure",
+      "resident_rate": 0.5,
+      "visitor_rate": 3,
+      "efficiency_rate": 0.2,
+      "land_rate": 1.6,
+      "description": "Demand and land conversion accelerate faster than efficiency improvements.",
+      "description_fr": "La demande et la conversion des terres accélèrent plus vite que l’efficacité."
+    }
+  ],
+  "scenario_method": {
+    "base_year": 2024,
+    "visitor_weight": 0.18,
+    "classification": "Illustrative sensitivity exercise, not a calibrated forecast",
+    "note": "All three sets of annual rates and the 18% visitor weight are author-selected assumptions. No scenario is assigned a probability; the middle pathway is not an official business-as-usual forecast."
+  },
+  "sources": [
+    {
+      "title": "International travel and tourism · Jan–Sep 2026",
+      "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Tourism/Tourism_Jan-Sep26.aspx"
+    },
+    {
+      "title": "Merchandise trade · Q3 2026 and revised 2025 totals",
+      "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/External_Trade/Ext_Trade/Ext_Trade_3Qtr26.aspx"
+    },
+    {
+      "title": "Trade tables · Table 1 · 26 Nov 2026 (XLSX)",
+      "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1965/Ext_Trade_3Qtr26_261126.xlsx"
+    },
+    {
+      "title": "Energy and water · Electricity generation, 2025 (PDF)",
+      "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1929/Energy_Water_Yr25_050626.pdf#page=6"
+    },
+    {
+      "title": "Population and Vital Statistics January–June 2026; population at 1 July 2026",
+      "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Population/Pop_Vital_Jan-Jun26.aspx"
+    },
+    {
+      "title": "Environment Statistics 2025; published 31 July 2026",
+      "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Environment/Env_Yr25.aspx"
+    },
+    {
+      "title": "World Bank country overview; recurring climate-loss estimate",
+      "url": "https://www.worldbank.org/ext/en/country/mauritius"
+    },
+    {
+      "title": "International Travel and Tourism 2025",
+      "url": "https://statsmauritius.govmu.org/Pages/Statistics/ESI/Tourism/Tourism_Yr25.aspx"
+    },
+    {
+      "title": "Mauritius Country Climate and Development Report",
+      "url": "https://www.worldbank.org/en/country/mauritius/publication/mauritius-country-climate-and-development-report-ccdr"
+    },
+    {
+      "title": "Mauritius NDC 3.0",
+      "url": "https://environment.govmu.org/DocumentsList/NDC%203.0%20%20Mauritius.pdf"
+    }
+  ],
+  "comparison": {
+    "period": "2026-01/2026-09",
+    "previous": "2025-01/2025-09",
+    "arrivals": [
+      1008098,
+      1042241
+    ],
+    "exports_mur_mn": [
+      81042,
+      85636
+    ],
+    "imports_mur_mn": [
+      229076,
+      258253
+    ],
+    "deficit_mur_mn": [
+      148034,
+      172617
+    ],
+    "forecast_2026_deficit_mur_bn": 235
+  }
+}

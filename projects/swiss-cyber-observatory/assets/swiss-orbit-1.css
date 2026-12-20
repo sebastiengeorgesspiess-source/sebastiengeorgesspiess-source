@@ -1,0 +1,63 @@
+body.swissMap{margin:0;background:radial-gradient(ellipse at 70% 0,#14273d,transparent 55%),#070f19;color:#eef6ff;font:16px/1.55 system-ui,sans-serif}
+.swissMap main,.swissMap header,body .obs-page{width:min(94%,1340px)!important;max-width:1340px!important;margin:auto!important}
+.swissMap header,.swHead,.swTop,.swScale{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.swissMap header{padding:20px 0;border-bottom:1px solid #31445a}
+.swissMap h1{font:normal clamp(30px,4vw,56px) Georgia;margin:22px 0}
+.swissMap a,.swWrap a,#threat-link,#rw-jump{color:#9bf5df;text-decoration:none}
+#rw-jump,#threat-link{font-size:1rem!important;display:inline-block;padding:10px 14px!important;margin:5px 8px 8px 0;border:1px solid #55948f;border-radius:8px}
+body #ransomware{box-sizing:border-box;width:100%;margin:14px auto 30px;padding:0;border:0;background:none;overflow:visible;max-width:1340px}
+.swWrap{--hair:#304359;--ice:#93f2dd;--soft:#b3c8db;background:linear-gradient(125deg,#122237,#0a1421 60%);border:1px solid var(--hair);border-radius:16px;padding:clamp(14px,2vw,30px);font:16px/1.5 system-ui,sans-serif;color:#eff8ff;text-align:left}
+.swWrap *{box-sizing:border-box;min-width:0}
+.swTop,.swScale{font:600 13px/1.6 ui-monospace,monospace;color:var(--ice);letter-spacing:.045em}
+.swTop b{display:inline-block;color:white;background:#db3849;border-radius:4px;text-align:center;width:21px;margin-right:6px}
+.swTop span+span,.swWrap small,.swWrap p,.swRow time{color:var(--soft);font-size:.91rem;letter-spacing:0}
+.swFilters{display:grid;grid-template-columns:1.7fr 1.25fr 1fr 1fr .8fr auto;align-items:end;gap:12px;margin:20px 0}
+.swFilters label{display:grid;gap:6px;color:#cfe0ee;font-size:.91rem;font-weight:600}
+.swWrap :is(input,select,button){width:100%;min-height:45px;background:#0a1421;color:white;color-scheme:dark;border:1px solid #465e75;padding:9px 10px;border-radius:7px;font:inherit;font-size:1rem}
+.swWrap input{border-color:#73dbc9;padding-left:14px}
+.swWrap button{cursor:pointer;width:auto;color:var(--ice)}
+.swWrap :is(button,a):hover,.swWrap button[aria-pressed=true]{background:#19394a;color:white}
+.swWrap :focus-visible{outline:3px solid #ffd391;outline-offset:2px}
+.swBoard{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(16px,3vw,46px);padding:24px 0;border-block:1px solid var(--hair)}
+#swMap{align-self:center;background:radial-gradient(ellipse,#18405277,transparent 72%)}
+#swMap svg{display:block;width:100%;max-height:430px;margin:12px auto;overflow:visible}
+#swMap path{stroke:#82abc7;stroke-width:1.25;cursor:pointer;transition:fill .2s}
+#swMap path:hover,#swMap path:focus-visible,#swMap path[aria-pressed=true]{fill:#f2b879;stroke:white;stroke-width:2;outline:none}
+#swMap text{fill:white;font:700 17px ui-monospace,monospace;paint-order:stroke;stroke:#142337;stroke-width:4px;text-anchor:middle;pointer-events:none}
+.swScale{justify-content:flex-start;margin-bottom:10px}
+.swScale i{width:100px;height:7px;background:linear-gradient(90deg,#18354c,#39a796,#9be6cf);border-radius:7px}
+.swScale span{margin-left:auto}
+.swKpi{display:grid;grid-template-columns:1.25fr 1fr .85fr;gap:10px;color:#c2d6e8;font-size:.92rem}
+.swKpi b{display:block;font:normal clamp(35px,4vw,60px)/1.2 Georgia;color:var(--ice)}
+.swWrap h3{font:600 1.05rem system-ui;margin:20px 0 6px;color:#e7f2ff}
+#swStats button{display:grid;grid-template-columns:1.55fr 1fr 32px;gap:10px;align-items:center;width:100%;text-align:right;border:0;background-color:transparent;border-bottom:1px solid #24364b;border-radius:0;min-height:39px;padding:6px 2px}
+#swStats button:hover,#swStats button[aria-pressed=true]{background-color:#1e3b50}
+#swStats button span{text-align:left;overflow-wrap:anywhere;color:#e6eff8}
+#swStats button i{height:6px;border-radius:4px;background:linear-gradient(90deg,#87dfd4 var(--size),#294159 var(--size))}
+.swHead h2{font:400 clamp(24px,2.5vw,34px) Georgia;margin:24px 0}
+.swRow{display:grid;grid-template-columns:1.3fr 1fr auto 24px;align-items:center;gap:14px;padding:15px 6px;border-top:1px solid var(--hair);overflow-wrap:anywhere}
+.swRow strong{font-size:1.1rem;color:#f5f9ff}
+.swRow small{display:block;margin-top:3px}
+.swRow em{display:inline-block;font:500 .85rem system-ui;color:#ffd39c;padding:3px 8px;border:1px solid currentColor;border-radius:6px;margin:2px 0}
+.swRow .sw-confirmed{color:#88e9cd}.swRow .sw-media{color:#9ed4ff}.swRow .sw-deny{color:#e2beff}
+.swSources{border-top:1px solid var(--hair);margin-top:16px;padding-top:16px}
+.swSources summary{cursor:pointer;color:var(--ice)}
+#rw-rl,#rl-official,#archive{scroll-margin-top:24px}
+.swissMap #archive{margin-bottom:48px}
+@media(max-width:1080px){.swFilters{grid-template-columns:repeat(3,1fr)}.swBoard{grid-template-columns:1fr 1fr}.swKpi{font-size:.8rem}}
+@media(max-width:820px){.swBoard{grid-template-columns:1fr}.swRow{grid-template-columns:1fr auto;gap:6px}.swRow span:nth-child(2){grid-column:1/-1;grid-row:2}.swRow time{grid-column:1;grid-row:3}.swFilters{grid-template-columns:1fr 1fr}.swFilters label:first-child,.swFilters button{grid-column:1/-1}.swHead h2{margin-bottom:2px}.swHead{margin-bottom:12px}.swWrap small{font-size:.85rem}.swKpi{font-size:clamp(11px,3.2vw,15px)}#swStats button{grid-template-columns:1.8fr 1fr 24px}.swWrap select{padding-inline:5px}#swMap text{font-size:21px}}
+@media(prefers-reduced-motion:reduce){#swMap path{transition:none}}
+#ransomware .swWrap #rw-rl{padding:0;margin:0;border:none;background:none}
+body .swWrap .swFilters label{font:600 .91rem system-ui;letter-spacing:normal;text-transform:none;gap:7px}
+.swWrap .swFilters select,.swWrap .swFilters input{font:400 16px system-ui}
+body #rw-jump:before{display:none!important}
+body #rw-jump,body #threat-link{vertical-align:middle!important;margin-block:5px!important;line-height:1.4!important;border-radius:8px!important}
+.swTech{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:25px 0}
+#rw-rl,#rl-official,#archive{scroll-margin-top:95px!important}
+#ransomware #swStats h3{margin:18px 0 5px}
+#ransomware .swWrap .swHead h2{margin:20px 0 12px}
+#ransomware .swWrap .swRow small{font-family:system-ui;font-size:.9rem}
+#ransomware .swWrap .swRow{color:#a7f4e2;text-decoration:none}
+#ransomware .swWrap #swMap small{font:400 .9rem/1.5 system-ui}
+@media(max-width:520px){body #rw-jump,body #threat-link{font-size:14px!important;padding:9px 7px!important;margin-right:4px!important}.swWrap .swFilters label{font-size:13px!important}}
+.swLine .direct{display:inline-block;font-size:.94rem;margin:0 6px 12px;border-bottom:1px solid #528a89}.swLine:has(.direct) .swRow{padding-bottom:5px}.swRow small{line-height:1.55}

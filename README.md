@@ -8,6 +8,9 @@ I build data observatories and practical tools for research teams in Switzerland
 
 | Live project | What to explore | Source |
 | --- | --- | --- |
+| [Mauritius Island Systems Observatory](https://sebastienspiess.ch/regions/mauritius/?lang=en) | Annual indicators, nine-month comparisons and illustrative scenarios | [Source and tests](projects/mauritius/) |
+| [ORBIT – Living Earth](https://sebastienspiess.ch/orbit/) | Earthquakes, thermal detections, volcanoes and the ISS on a globe | [Source and tests](projects/orbit-living-earth/) |
+| [Swiss Cyber Observatory](https://sebastienspiess.ch/cyber-observatory/?lang=de) | Swiss organisations, source coverage and dated evidence | [Source and tests](projects/swiss-cyber-observatory/) |
 | [Global Command & Disaster Monitor](https://sebastienspiess.ch/monitor/) | Earthquakes, satellite detections and official alerts | [Repository](https://github.com/sebastiengeorgesspiess-source/global-command-disaster-monitor) |
 | [Global Conflict Nexus](https://sebastienspiess.ch/nexus/) | Reported conflict events by region and week | [Repository](https://github.com/sebastiengeorgesspiess-source/global-conflict-nexus) |
 | [Global Health Security](https://sebastienspiess.ch/health/) | Surveillance notices, health indicators and capacity | [Repository](https://github.com/sebastiengeorgesspiess-source/global-health-security-observatory) |
@@ -27,8 +30,8 @@ I build data observatories and practical tools for research teams in Switzerland
 
 ## Infrastructure and regional projects
 
-- [Cyber Observatory](https://sebastienspiess.ch/cyber-observatory/) follows public cyber advisories. [Bot Observatory](https://sebastienspiess.ch/bot-observatory/) shows aggregate observations from this site. A request alone cannot establish a person's intent.
-- [Mauritius](https://sebastienspiess.ch/regions/mauritius/?lang=en) and [Riehen](https://sebastienspiess.ch/regions/riehen/) bring regional evidence into a local context.
+- [Bot Observatory](https://sebastienspiess.ch/bot-observatory/) shows aggregate observations from this site. A request alone cannot establish a person's intent.
+- [Riehen](https://sebastienspiess.ch/regions/riehen/) brings regional evidence into a local context.
 
 ## XREAL experiments
 
