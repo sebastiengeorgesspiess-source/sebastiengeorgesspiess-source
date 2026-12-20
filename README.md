@@ -9,7 +9,9 @@ I build data observatories and practical tools for research teams in Switzerland
 | Live project | What to explore | Source |
 | --- | --- | --- |
 | [Mauritius Island Systems Observatory](https://sebastienspiess.ch/regions/mauritius/?lang=en) | Annual indicators, nine-month comparisons and illustrative scenarios | [Source and tests](projects/mauritius/) |
-| [ORBIT – Living Earth](https://sebastienspiess.ch/orbit/) | Earthquakes, thermal detections, volcanoes and the ISS on a globe | [Source and tests](projects/orbit-living-earth/) |
+| [ORBIT – Living Earth 1.0](https://sebastienspiess.ch/orbit/) | Share a globe view and inspect each layer’s data status | [1.0 methods](projects/orbit-living-earth/VERSION-1.0.md) · [Earlier source snapshot](projects/orbit-living-earth/) |
+| [The Signal Observatory 1.0](https://sebastienspiess.ch/commissions/signal-observatory/) | Explore earthquake activity and historical thresholds | [Methods and validation](projects/signal-observatory/) |
+| [Neural Network, Live 1.0](https://sebastienspiess.ch/commissions/neural-network-lab/) | Compare two classifiers on reproducible synthetic data | [Reference run](projects/neural-network-live/) |
 | [Swiss Cyber Observatory](https://sebastienspiess.ch/cyber-observatory/?lang=de) | Swiss organisations, source coverage and dated evidence | [Source and tests](projects/swiss-cyber-observatory/) |
 | [Global Command & Disaster Monitor](https://sebastienspiess.ch/monitor/) | Earthquakes, satellite detections and official alerts | [Repository](https://github.com/sebastiengeorgesspiess-source/global-command-disaster-monitor) |
 | [Global Conflict Nexus](https://sebastienspiess.ch/nexus/) | Reported conflict events by region and week | [Repository](https://github.com/sebastiengeorgesspiess-source/global-conflict-nexus) |
