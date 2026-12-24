@@ -1,0 +1,216 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Letztes Licht · ORBIT</title><meta name="description" content="Supernova · Räumliche Illustration">
+<style>*{box-sizing:border-box}html,body{background:#050609;width:100%;height:100%;margin:0;overflow:hidden;touch-action:none;color:#d6e3e9;font:12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.065em;user-select:none}
+canvas{height:100%;width:100%;display:block;object-fit:contain;cursor:grab}canvas:active{cursor:grabbing}
+header{position:fixed;top:max(22px,4vh,env(safe-area-inset-top));left:4vw;pointer-events:none;text-shadow:0 2px 6px #000;display:grid;gap:5px;text-transform:uppercase}
+header b{font-size:13px;letter-spacing:.13em}header small{color:#a6b8c2;font-size:11px}
+footer{position:fixed;left:50%;bottom:max(20px,4vh,env(safe-area-inset-bottom));translate:-50% 0;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 10px;border:1px solid #8bc1d433;background:#061018e0;border-radius:6px;flex-wrap:wrap;width:max-content;max-width:94vw}
+button{cursor:pointer;color:inherit;background:transparent;font:inherit;font-size:11px;min-height:38px;padding:0 10px;border:none;border-radius:3px;letter-spacing:.05em}button:focus-visible,button:hover{background:#7dd3fc24}
+button[aria-pressed=true]{color:#c2fff3;background:#5ce6ea26;box-shadow:inset 0 0 0 1px #71e5e577}button:disabled{opacity:.38}label,span{font-size:11px;display:flex;gap:6px;align-items:center;color:#b5c7d2}label{padding:0 12px}input{width:95px;accent-color:#9ce4d8}
+#notice{position:fixed;inset:45% 0 auto;text-align:center;pointer-events:none;padding:16px}#exit{display:none;position:fixed;left:12px;top:12px;background:#031621;opacity:.96}#exit:is(:hover,:focus-visible,.on){opacity:.98}
+body.dual :is(footer,header){display:none}body.dual #exit{display:block}
+@media(max-width:670px){footer{gap:0 4px;padding:4px 7px}button{font-size:10px;padding:0 7px;min-height:39px}header b{font-size:11px}label{padding:0 6px}input{width:72px}}
+dialog{background:#121119;color:#fff;padding:24px;max-width:min(90vw,460px);font:16px/1.55 system-ui;border:1px solid #b39272}dialog a{color:#ffbd79}dialog button{float:right;font-size:24px}header{background:#080910ab;padding:9px}input[type=range]{width:clamp(115px,23vw,270px);accent-color:#ffbc73}#study{font:italic 18px Georgia}#xRay{position:fixed;right:4vw;top:max(22px,4vh,env(safe-area-inset-top));display:flex;align-items:center;gap:14px;padding:13px 18px;color:#f4ece0;border:1px solid #dfb57476;background:#0d0e17db;border-radius:4px;text-decoration:none;letter-spacing:.03em;font:600 14px/1.3 system-ui;box-shadow:0 12px 30px #0003}
+#xRay svg{color:#ffc388;width:25px;height:25px}
+#xRay span{display:block;color:#ffcc96;font:11px/1.6 ui-monospace,monospace;letter-spacing:.15em}
+#xRay:hover,#xRay:focus-visible{background:#322920;border-color:#ffc388}body.dual #xRay{display:none}
+@media(max-width:680px){#xRay{font-size:12px;padding:8px;gap:6px}#xRay span{font-size:10px}#xRay svg{display:none}header #about{max-width:43vw}header #read{max-width:44vw}}
+</style></head><body>
+<canvas id="room" aria-label="Supernova · Räumliche Illustration" tabindex="0"></canvas>
+<a id="xRay" href="./xray.html?lang=de"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="15" cy="15" r="10"/><ellipse cx="15" cy="15" rx="14" ry="4.8" transform="rotate(-41 15 15)"/><circle cx="15" cy="15" r="2" fill="currentColor"/></svg><div><span>CHANDRA · 3D</span>X-Ray Observatory ↗</div></a><header><b>Letztes Licht</b><small id="read"></small><small id="about">Illustration · XREAL One Pro / SBS</small></header><dialog id="note"><form method="dialog"><button>×</button></form><h2>Letztes Licht</h2><p></p><a rel="noopener" target="_blank" href="https://science.nasa.gov/photojournal/caught-a-supernova-shock-breakout-artist-concept/">NASA · Shock breakout ↗</a></dialog>
+<footer><button data-n="1" aria-pressed="true">1 MONO</button><button data-n="2">2 HALF-SBS</button><button data-n="3">3 FULL-SBS</button>
+<span><button id="less" aria-label="IPD −">−</button>EYE SEP <output id="ipd">63 mm</output><button id="more" aria-label="IPD +">+</button></span>
+<label><output id="time">00 s</output><input id="timeline" type="range" min="0" max="46" step="0.05" value="0" aria-label="Zeit / Time"></label><button id="pause">Ⅱ</button><button id="study">i</button><button id="full" aria-label="Fullscreen">⛶</button></footer>
+<button id="exit">MONO · ESC</button><div id="notice" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),canvas=$('room'),gl=canvas.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});
+const de=new URLSearchParams(location.search).get("lang")!=='en',hall=true,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.documentElement.lang=de?'de':'en';
+if(!de){document.querySelector('header b').textContent=document.title=document.querySelector('h2').textContent='Last Light';canvas.ariaLabel='Supernova · 3D illustration'}
+$('study').ariaLabel=de?'Hintergrund':'Background';
+document.querySelector('#note p').textContent=de?'Beim Kollaps des Kerns eines massereichen Sterns kann eine Stosswelle entstehen. Erreicht sie die Sternoberfläche, tritt ein kurzer Lichtblitz aus. Die ausgeworfene Materie dehnt sich aus und bildet mit dem umgebenden Gas den Supernovaüberrest. Diese künstlerische Reise verkürzt den Ablauf stark. Farben, Abstände und Filmdauer sind frei gewählt.':'When the core of a massive star collapses, a shock wave can form. A brief flash escapes when it reaches the surface. Expanding ejecta and surrounding gas form the remnant. Colours, distances and elapsed time in this artistic journey are illustrative.';
+if(!gl){$('notice').textContent=de?'Diese Installation benötigt WebGL 2.':'WebGL 2 is required.';throw Error('No WebGL2')}
+function compile(type,code){let s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
+const program=gl.createProgram();
+gl.attachShader(program,compile(gl.VERTEX_SHADER,`#version 300 es
+out highp vec2 xy;
+void main(){xy=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(xy,0.,1.);}`));
+gl.attachShader(program,compile(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;
+in vec2 xy;
+out vec4 pixel;
+uniform float sep,ratio,clock,zoom,shock,travel,load,age;
+uniform vec2 tilt;
+float sat(float a){return clamp(a,0.,1.);}
+float hash(vec2 p){vec3 p3=fract(vec3(p.xyx)*.1031);p3+=dot(p3,p3.yzx+33.33);return fract((p3.x+p3.y)*p3.z);}
+mat2 rotate(float a){float c=cos(a),s=sin(a);return mat2(c,s,-s,c);}
+float line(float s,float halfWidth,float feather){return 1.-smoothstep(halfWidth,halfWidth+feather,abs(s));}
+
+// A cinematic shell model, with a continuous field evaluated in stellar coordinates.
+float rand3(vec3 x){
+ x=fract(x*.1031);x+=dot(x,x.yzx+31.32);
+ return fract((x.x+x.y)*x.z);
+}
+float noise3(vec3 x){
+ vec3 f=fract(x);x=floor(x);f=f*f*(3.-2.*f);
+ vec2 d=vec2(0.,1.);
+ return mix(mix(mix(rand3(x),rand3(x+d.yxx),f.x),mix(rand3(x+d.xyx),rand3(x+d.yyx),f.x),f.y),
+ mix(mix(rand3(x+d.xxy),rand3(x+d.yxy),f.x),mix(rand3(x+d.xyy),rand3(x+1.),f.x),f.y),f.z);
+}
+float fb(vec3 p){
+ float n=.0,w=.52;
+ for(int i=0;i<5;i++){
+ n+=w*noise3(p);p=p.yzx*2.14+3.75;w*=.49;
+ }return n;
+}
+vec3 stars(vec3 d){
+ vec3 c=vec3(.003,.004,.012);
+ for(int i=0;i<3;i++){
+ vec3 p=d*(float(i)*93.+47.);
+ vec3 q=floor(p);float r=rand3(q);
+ float s=length(fract(p)-.5);
+ c+=vec3(.74,.87,1.)*step(.78,r)*exp(-s*s*mix(132.,620.,r))*r;
+ }
+ return c;
+}
+vec3 expose(vec3 o,vec3 d){
+ vec3 c=stars(d);
+ float zoomOut=smoothstep(0.,12.,clock);
+ float crack=smoothstep(5.,11.,clock);
+ float boom=smoothstep(9.,17.,clock);
+ float flight=smoothstep(15.,38.,clock);
+ float capture=smoothstep(32.,46.,clock);
+ float b=dot(d,o),p2=max(0.,dot(o,o)-b*b),r=sqrt(p2);
+ float R=2.7;
+ float tremor=clock*.084;
+ float central=max(0.,-b);
+ float halo=exp(-abs(r-R)*2.15);
+ vec3 fire=vec3(1.,.245,.045);
+ vec3 blue=vec3(.18,.55,1.);
+ if(boom<1.&&b<0.){
+ float sun=sqrt(max(0.,R*R-p2));
+ vec3 n=normalize(o+d*(central-sun));
+ float cells=fb(n*11.3+tremor);
+ float a=fb(n*49.+cells*2.+.27*tremor);
+ float tiny=fb(n*176.+a*2.1);
+ float cloud=fb(n*3.6-tremor+cells*.39);
+ float heat=clamp(.73*cells+.29*a+.19*tiny-.085,0.,1.);
+ float filament=pow(sat(1.-abs(a+tiny*.13-.61)*6.5),3.);
+ float hot=pow(heat,3.)*9.;
+ vec3 surface=mix(vec3(.31,.026,.012),vec3(1.29,.35,.035),sat(hot));
+ surface+=vec3(1.,.57,.19)*(hot*.82+filament*.24);
+ surface*=.48+.58*pow(sun/R,.55);
+ float flash=crack*(1.-smoothstep(.45,.62,cloud+.12*a-.29*crack));
+ surface+=flash*vec3(1.,.84,.54)*(1.+4.5*pow(tiny,3.));
+ vec3 corona=fire*(halo*.46+pow(halo,4.)*1.03)*(.44+1.76*cloud);
+ c=mix(c,mix(c+corona,surface+corona*.42,1.-smoothstep(R-.008,R+.008,r)),1.-boom);
+ }
+ if(clock>8.){
+ float shockR=2.41+max(0.,clock-9.)*.55;
+ float direct=exp(-.56*abs(clock-12.2));
+ c+=vec3(1.,.89,.69)*direct*3.5;
+ c+=mix(fire,blue,.46)*exp(-abs(r-shockR)*4.)*.62*step(0.,-b);
+ // Nested broken shells. The ray can cross the near boundary into a hollow remnant.
+ for(int i=0;i<9;i++){
+ float f=float(i)/8.;
+ float radius=(1.3+2.4*f)*(1.+.048*max(clock-9.,0.));
+ float disc=radius*radius-p2;
+ if(disc<0.)continue;
+ float z=sqrt(disc);
+ for(int l=0;l<2;l++){
+ float t=-b+(l==0?z:-z);
+ if(t<.035)continue;
+ vec3 n=normalize(o+t*d);
+ vec3 field=n*3.55+vec3(f*.41,-f*.28,f*.73);
+ float swirl=fb(field+clock*.017);
+ float n1=fb(2.47*field+swirl*2.49+f*3.);
+ float fil=abs(n1+.13*noise3(n*117.)-.57);
+ float den=sat((swirl-.29)*2.6);
+ float w=(.045+.3*exp(-fil*12.)+.74*exp(-fil*105.))*den*den;
+ vec3 gas=mix(vec3(.16,.65,1.45),vec3(1.33,.245,.065),smoothstep(.29,.8,f+.68*swirl-.24));
+ gas+=vec3(.5,.21,.16)*exp(-fil*25.);
+ c+=gas*w*boom*(.61+.77*pow(1.-z/radius,2.))*smoothstep(0.,.48,t);
+ }
+ }
+ if(b<0.)c+=boom*vec3(.51,.82,1.)*(.03/(.012+r*r)+2.6*exp(-abs(d.y)*80.)*exp(-r*4.));
+ c+=boom*blue*.3*exp(-abs(length(o)-shockR)*3.1);
+ }
+ return pow(1.-exp(-c*1.27),vec3(.84));
+}
+void main(){
+ float yaw=tilt.x+clock*.046,pitch=tilt.y+.091*sin(.17*clock);
+ vec3 forward=vec3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch));
+ vec3 right=vec3(cos(yaw),0.,-sin(yaw));vec3 up=cross(forward,right);
+ vec2 p=xy*vec2(ratio,1.)/(zoom*1.55);
+ vec3 origin=-forward*(3.34+6.02*smoothstep(0.,11.,clock)-7.12*smoothstep(14.,35.,clock)+10.*smoothstep(36.,46.,clock))+up*(1.54*(1.-smoothstep(0.,10.,clock)))+right*sep;
+ vec3 ray=normalize(forward+(p.x-sep/(3.1+5.86*smoothstep(0.,12.,clock)-5.7*smoothstep(16.,34.,clock)+8.*smoothstep(35.,46.,clock)))*right+p.y*up);
+ vec3 c=expose(origin,ray);
+ c*=1.-.145*dot(xy,xy);
+ c+=.012*(hash(floor(xy*620.))-.5);
+ pixel=vec4(c,1.);
+}`));
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+gl.useProgram(program);
+const U={};for(let s of ['sep','ratio','clock','zoom','tilt','shock','age','load','travel'])U[s]=gl.getUniformLocation(program,s);
+function put(k,v){gl.uniform1f(U[k],v)}
+let mode=1,mm=63,last=0,t=0,id=0,load=.46,distance=0,hit=-10,impulse=0,X=0,Y=0,yaw=0,pitch=0,Z=1,zoom=1,paused=reduce,flash=0,ago=0;
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+function wake(){if(!id&&!document.hidden)id=requestAnimationFrame(tick)}
+function resize(){
+ let d=Math.min(devicePixelRatio||1,Math.sqrt(1050000/innerWidth/innerHeight));canvas.width=mode===1?Math.round(d*innerWidth):mode===2?1920:3840;canvas.height=mode===1?Math.round(d*innerHeight):1080;wake()
+}
+function change(n){mode=n;document.body.classList.toggle('dual',n!==1);for(const el of document.querySelectorAll('[data-n]'))el.setAttribute('aria-pressed',String(+el.dataset.n===n));document.activeElement?.blur();resize()}
+for(let e of document.querySelectorAll('[data-n]'))e.onclick=()=>change(+e.dataset.n);
+function eyes(amount){mm=clamp(mm+amount,45,75);$('ipd').textContent=mm+' mm';$('exit').textContent='EYE SEP '+mm+' mm  ·  1 MONO';$('exit').classList.add('on');clearTimeout(flash);flash=setTimeout(()=>$('exit').classList.remove('on'),1100);wake()}
+$('less').onclick=()=>eyes(-1);$('more').onclick=()=>eyes(1);$('exit').onclick=()=>change(1);
+function toggle(){if(t>=46)t=0;paused=!paused;last=0;status();wake()}
+function status(){$('pause').textContent=paused?'▷':'Ⅱ';$('pause').ariaLabel=paused?(de?'Weiter':'Resume'):'Pause'}
+$('pause').onclick=toggle;status();$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('full').disabled=true}};
+$('timeline').oninput=()=>{paused=true;t=+$('timeline').value;wake();status()};$('study').onclick=()=>{paused=true;status();$('note').showModal()};
+if(false)$('load').oninput=()=>{load=+$('load').value/100;$('lv').textContent=Math.round(load*100)+'%';wake()};
+const fingers=new Map(),span=()=>{let [a,b]=fingers.values();return Math.max(2,Math.hypot(a.x-b.x,a.y-b.y))};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});wake()};
+canvas.onlostpointercapture=e=>{fingers.delete(e.pointerId);wake()};
+canvas.onpointermove=e=>{
+ let a=fingers.get(e.pointerId),l=fingers.size===2?span():0;
+ if(a){if(!l){X=clamp(X-(e.clientX-a.x)*.004,-1.19,1.19);Y=clamp(Y+(e.clientY-a.y)*.0035,-.87,.87)}
+ a.x=e.clientX;a.y=e.clientY;if(l)Z=clamp(Z*span()/l,.55,2.55)}
+ if(!hall&&!reduce){if(t-hit>.55)hit=t;ago=t;impulse=clamp(impulse+.12+.012*Math.hypot(e.movementX,e.movementY),0,1)}
+ wake()
+};
+canvas.ondblclick=()=>{if(mode!==1)change(1);else{X=Y=0;Z=1;wake()}};
+canvas.onwheel=e=>{e.preventDefault();Z=clamp(Z*Math.exp(-.0012*clamp(e.deltaY,-160,160)),.55,2.55);wake()};
+addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return;
+ if(['1','2','3'].includes(e.key))change(+e.key);
+ else if(e.key==='Escape')change(1);
+ else if(e.key==='-'||e.key==='_')eyes(-1);
+ else if(e.key==='+'||e.key==='=')eyes(1);
+ else if(e.target.tagName!=='INPUT'){
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')X=clamp(X+(e.key==='ArrowLeft'?-.08:.08),-1.15,1.15);
+ if(e.key==='ArrowDown'||e.key==='ArrowUp')Y=clamp(Y+(e.key==='ArrowUp'?.07:-.07),-.8,.8);
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}wake()
+ }});
+const sound=false;
+const go=$('xRay'),cfg=new URLSearchParams(location.search);
+function rayHref(){go.href='./xray.html?lang='+(de?'de':'en')+'&ipd='+mm+'&t='+t.toFixed(2)}
+rayHref();go.addEventListener('click',rayHref);
+if(cfg.has('t')){paused=true;t=clamp(Number(cfg.get('t'))||0,0,46);status()}
+if(cfg.has('ipd')){mm=clamp(Math.round(+cfg.get('ipd'))||63,45,75);$('ipd').textContent=mm+' mm'}
+
+function tick(ms){
+ id=0;const dt=last?Math.min(.085,(ms-last)/1000):.016;last=ms;
+ if(!paused){t=Math.min(46,t+dt);if(t===46){paused=true;status()}distance+=dt*(.65+load*2.5);impulse*=Math.exp(-dt*1.75)}
+ if(!hall&&!fingers.size&&!paused&&t-ago>.56){X*=Math.exp(-dt*1.82);Y*=Math.exp(-dt*1.82)}
+ const k=1-Math.exp(-10*dt);zoom+=(Z-zoom)*k;yaw+=(X-yaw)*k;pitch+=(Y-pitch)*k;
+ 
+ const w=canvas.width/(mode===1?1:2),h=canvas.height,ratio=mode===1?w/h:16/9;
+ put('ratio',ratio);put('clock',t);put('zoom',zoom*(hall?1:Math.min(1,ratio*1.17)));put('load',load);put('travel',distance%12288);put('age',t-hit);put('shock',impulse);gl.uniform2f(U.tilt,yaw,pitch);
+ for(let i=0;i<(mode===1?1:2);i++){gl.viewport(i*w,0,w,h);put('sep',mode===1?0:(i-.5)*mm/1000);gl.drawArrays(gl.TRIANGLES,0,3)}
+ $('timeline').value=t;$('time').textContent=Math.floor(t)+' s';$('read').textContent=(de?['01 · Sternhülle','02 · Schockausbruch','03 · Auswurf','04 · Überrest']:['01 · Stellar envelope','02 · Shock breakout','03 · Ejecta','04 · Remnant'])[t<8?0:t<14?1:t<35?2:3];
+ if(!paused||Math.abs(Z-zoom)+Math.abs(X-yaw)+Math.abs(Y-pitch)>.001)wake()
+}
+addEventListener('resize',resize);document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(id);id=0;}else{last=0;wake()}});resize();
+</script></body></html>

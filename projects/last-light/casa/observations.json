@@ -1,0 +1,321 @@
+{
+ "release": 1,
+ "size": 880,
+ "pixel": 0.492,
+ "center": [
+  350.8664,
+  58.8118
+ ],
+ "images": [
+  {
+   "file": "114.acis",
+   "bytes": 798314,
+   "digest": "6a3993a6f0599eb1441dcfe3126534f81db90cf1071358fa6346f4e460b2a77b",
+   "id": 114,
+   "date": "2000-01-30T10:41:45",
+   "exp": 49924.87,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/4/114/primary/acisf00114N006_cntr_img2.fits.gz",
+   "sourceSHA256": "4ba8099156a6fa7f31970bc7c69b949897d6a74bb72e8a1e4bcbf66d2ba9f6ff",
+   "events": 15623620,
+   "ref": [
+    0.01817,
+    -0.22416
+   ],
+   "wcs": {
+    "CRVAL1": 350.9158670415,
+    "CRVAL2": 58.792643896417,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 304.58,
+    "CRPIX2": 329.54
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "1952.acis",
+   "bytes": 795762,
+   "digest": "04282f5849ea3f7c331113ec84d99c092906724365ff28f2b24b9cc7cfd47990",
+   "id": 1952,
+   "date": "2002-02-06T06:23:17",
+   "exp": 49663.18,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/2/1952/primary/acisf01952N004_cntr_img2.fits.gz",
+   "sourceSHA256": "3ae7690761c72982e19e9549188bd4bf09555d1a782dd83cd6b941fe8335f277",
+   "events": 14871719,
+   "ref": [
+    0.01679,
+    -0.21975
+   ],
+   "wcs": {
+    "CRVAL1": 350.91366037907,
+    "CRVAL2": 58.792343168716,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 312.94,
+    "CRPIX2": 327.35
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "4638.acis",
+   "bytes": 887011,
+   "digest": "40d47dc41c1ad9fe76e9a3e4f83994458be0ee4cba10a7215d08724199d81cc7",
+   "id": 4638,
+   "date": "2004-04-14T19:48:59",
+   "exp": 164531.21,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/8/4638/primary/acisf04638N004_cntr_img2.fits.gz",
+   "sourceSHA256": "3dbd1cd6bd5b5a1e32058572f937a4ea144feda3482dd9963f29cdc1f150a77f",
+   "events": 48128991,
+   "ref": [
+    0.01773,
+    -0.21953
+   ],
+   "wcs": {
+    "CRVAL1": 350.91963029944,
+    "CRVAL2": 58.836460088688,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 290.32,
+    "CRPIX2": 650.14
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "9117.acis",
+   "bytes": 776358,
+   "digest": "5e0a8ce3a80f80555942d94195d9735fde71fdce214b28551ed6228e6d44e645",
+   "id": 9117,
+   "date": "2007-12-05T22:01:59",
+   "exp": 24839.2,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/7/9117/primary/acisf09117N003_cntr_img2.fits.gz",
+   "sourceSHA256": "d2c90f8a8acc0fd65e81bb7588628e56e8219c6843d86bdc2c9011289a9cfeba",
+   "events": 7073283,
+   "ref": [
+    -0.00347,
+    -0.20957
+   ],
+   "wcs": {
+    "CRVAL1": 350.87520052423,
+    "CRVAL2": 58.78456940908,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 458.65,
+    "CRPIX2": 270.54
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "10935.acis",
+   "bytes": 775664,
+   "digest": "eb214630ebdcbc959dda18ea06c985c69ce8b02d649e1b90ffe75ea587405913",
+   "id": 10935,
+   "date": "2009-11-02T22:17:58",
+   "exp": 23261.71,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/5/10935/primary/acisf10935N003_cntr_img2.fits.gz",
+   "sourceSHA256": "23f0b85153a487e4a665d47a816ee7edc6ea79b5945660eb67a7d6131f8f854d",
+   "events": 6440833,
+   "ref": [
+    -0.03643,
+    -0.19888
+   ],
+   "wcs": {
+    "CRVAL1": 350.83285782359,
+    "CRVAL2": 58.786839298417,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 619.06,
+    "CRPIX2": 287.13
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "14229.acis",
+   "bytes": 789074,
+   "digest": "2ba4fc892fb884913afc6c5a4879070a735f49c3851748a8b5328c0fd8eb501f",
+   "id": 14229,
+   "date": "2012-05-15T09:16:16",
+   "exp": 49088.7,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/9/14229/primary/acisf14229N002_cntr_img2.fits.gz",
+   "sourceSHA256": "d8e6043fb871091a5d18f34ee8c584312aaf342c11e6e11ced9898b9fe1e123f",
+   "events": 13169715,
+   "ref": [
+    -0.00074,
+    -0.217
+   ],
+   "wcs": {
+    "CRVAL1": 350.88783203343,
+    "CRVAL2": 58.84781849374,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 410.79,
+    "CRPIX2": 733.32
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "14480.acis",
+   "bytes": 787499,
+   "digest": "f9cc42b2ce5407b6f0d7c6b437922d32864d09cc62bcb456798fe2834c2a0aeb",
+   "id": 14480,
+   "date": "2013-05-20T14:38:51",
+   "exp": 48766.71,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/0/14480/primary/acisf14480N003_cntr_img2.fits.gz",
+   "sourceSHA256": "06e85927936bd59dd01c78b2d73674d7760c6e0a731249791c7e1afe5baae5ca",
+   "events": 12715882,
+   "ref": [
+    0.00033,
+    -0.2157
+   ],
+   "wcs": {
+    "CRVAL1": 350.8894685656,
+    "CRVAL2": 58.844385533119,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 404.59,
+    "CRPIX2": 708.2
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "19605.acis",
+   "bytes": 782015,
+   "digest": "c0a756e28ddf1e72e00983edc1d113b6288642e9c197782b9bc24458e239c1f8",
+   "id": 19605,
+   "date": "2018-05-15T16:07:43",
+   "exp": 49412.04,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/5/19605/primary/acisf19605N002_cntr_img2.fits.gz",
+   "sourceSHA256": "ece2d9f0451e8b83ca2a29018670007aee2e2e3563ef47460ee92e6cf82b96a9",
+   "events": 10654084,
+   "ref": [
+    0.00942,
+    -0.21129
+   ],
+   "wcs": {
+    "CRVAL1": 350.89268276134,
+    "CRVAL2": 58.855671472248,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 392.42,
+    "CRPIX2": 790.78
+   },
+   "origin": [
+    51,
+    29
+   ]
+  },
+  {
+   "file": "19606.acis",
+   "bytes": 780360,
+   "digest": "2f901cebfdb6082488f451c700ee9572f158a0222e49850ddaacb64170a82d31",
+   "id": 19606,
+   "date": "2019-05-13T12:25:32",
+   "exp": 49412.04,
+   "source": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/6/19606/primary/acisf19606N002_cntr_img2.fits.gz",
+   "sourceSHA256": "1b0c1969d8c1f3b4f3d4b74064eb905b073720590bc9d420ef5a4cc4b1a18850",
+   "events": 10015887,
+   "ref": [
+    0.00045,
+    -0.21329
+   ],
+   "wcs": {
+    "CRVAL1": 350.88538325105,
+    "CRVAL2": 58.855854967662,
+    "CDELT1": -0.00013666666666667,
+    "CDELT2": 0.00013666666666667,
+    "CRPIX1": 420.07,
+    "CRPIX2": 792.13
+   },
+   "origin": [
+    51,
+    29
+   ]
+  }
+ ],
+ "mesh": {
+  "file": "shell.vtkbin",
+  "bytes": 2349994,
+  "digest": "01dace9d0c710695356791e717009a3d932edcf7f27ff2a915d782de3d219839",
+  "source": "https://chandra.harvard.edu/graphics/resources/illustrations/3d_files/CasA_supernova_remnant-ascii_vtks.zip",
+  "sourceSHA256": "b20f87bec5ecda9925344c1bfa31caced700d08298fefe26d1aa0970ddcfe03d",
+  "layers": [
+   {
+    "key": "fekcorr",
+    "vertices": 37595,
+    "indices": 121957,
+    "offset": 0,
+    "triangles": 74134,
+    "original": "fekcorr-ascii.vtk"
+   },
+   {
+    "key": "newsi",
+    "vertices": 58571,
+    "indices": 191748,
+    "offset": 619864,
+    "triangles": 117120,
+    "original": "newsi-ascii.vtk"
+   },
+   {
+    "key": "newar",
+    "vertices": 34725,
+    "indices": 110326,
+    "offset": 1589070,
+    "triangles": 66418,
+    "original": "newar-ascii.vtk"
+   },
+   {
+    "key": "newjets",
+    "vertices": 4072,
+    "indices": 11227,
+    "offset": 2156972,
+    "triangles": 6382,
+    "original": "newjets-ascii.vtk"
+   },
+   {
+    "key": "newopt",
+    "vertices": 6603,
+    "indices": 21179,
+    "offset": 2220146,
+    "triangles": 12788,
+    "original": "newopt-ascii.vtk"
+   },
+   {
+    "key": "newhetg",
+    "vertices": 1330,
+    "indices": 3485,
+    "offset": 2328534,
+    "triangles": 1916,
+    "original": "newhetg-ascii.vtk"
+   },
+   {
+    "key": "cco",
+    "vertices": 78,
+    "indices": 205,
+    "offset": 2348804,
+    "triangles": 112,
+    "original": "cco-ascii.vtk"
+   }
+  ]
+ },
+ "imageCredit": "NASA/CXC/SAO \u00b7 Chandra Data Archive \u00b7 ACIS",
+ "modelCredit": "NASA/CXC/MIT/T. DeLaney et al. \u00b7 Chandra, Spitzer, NOAO, MDM \u00b7 3D files via NASA/CXC/SAO"
+}

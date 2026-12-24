@@ -39,7 +39,7 @@ I build data observatories and practical tools for research teams in Switzerland
 
 [Browse all experiments](https://sebastienspiess.ch/#tools/experiments) or try one of these four interactive scenes in your browser. Start on a regular screen, then switch to side-by-side stereo on a compatible display such as the XREAL One Pro.
 
-- [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en) — pause a stylised supernova and fly between its expanding layers.
+- [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en) — fly through a stylised supernova, then open the [X-Ray Observatory](https://sebastienspiess.ch/letztes-licht/xray.html?lang=en) to explore Cassiopeia A in 3D and compare nine Chandra observations from 2000 to 2019. [Source, data and methods](projects/last-light/).
 - [Spectra](https://sebastienspiess.ch/spectra/?lang=en) — walk through a forest of light or rotate a [holographic portrait](https://sebastienspiess.ch/spectra/?lang=en#studio).
 - [Zero-G Glass Museum](https://sebastienspiess.ch/zero-g-glass-museum/?lang=en) — turn a local file into an engraving across seven glass layers. The file stays in your browser.
 - [The Endless Server Room](https://sebastienspiess.ch/endless-server-room/?lang=en) — change the simulated workload and watch an aisle of racks respond.
