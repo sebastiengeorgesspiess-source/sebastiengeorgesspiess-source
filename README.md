@@ -37,6 +37,17 @@ I build data observatories and practical tools for research teams in Switzerland
 
 ## XREAL experiments
 
+[Browse all experiments](https://sebastienspiess.ch/#tools/experiments) or try one of these four interactive scenes in your browser. Start on a regular screen, then switch to side-by-side stereo on a compatible display such as the XREAL One Pro.
+
+- [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en) — pause a stylised supernova and fly between its expanding layers.
+- [Spectra](https://sebastienspiess.ch/spectra/?lang=en) — walk through a forest of light or rotate a [holographic portrait](https://sebastienspiess.ch/spectra/?lang=en#studio).
+- [Zero-G Glass Museum](https://sebastienspiess.ch/zero-g-glass-museum/?lang=en) — turn a local file into an engraving across seven glass layers. The file stays in your browser.
+- [The Endless Server Room](https://sebastienspiess.ch/endless-server-room/?lang=en) — change the simulated workload and watch an aisle of racks respond.
+
+Use `2` for Half-SBS or `3` for Full-SBS. Press `1` or `Esc` to return to mono.
+
+### Native prototypes
+
 [Raumfenster](https://github.com/sebastiengeorgesspiess-source/raumfenster) explores spatial scenes. [Eye Lab](https://github.com/sebastiengeorgesspiess-source/raumfenster/tree/main/EyeLab) is a separate Unity prototype for a movable display and an optional camera preview. Both projects include setup notes in German.
 
 ## Using the evidence
