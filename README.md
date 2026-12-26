@@ -37,20 +37,24 @@ I build data observatories and practical tools for research teams in Switzerland
 
 [Riehen 2200](https://sebastienspiess.ch/riehen-2200/?lang=en) is a speculative 3D walk through the same landscape. The [map notes](https://sebastienspiess.ch/riehen-2200/sources.html) distinguish surveyed terrain from imagined streetscapes.
 
-## XREAL experiments
+## XREAL One Pro
 
-[Browse all experiments](https://sebastienspiess.ch/#tools/experiments) or try one of these four interactive scenes in your browser. Start on a regular screen, then switch to side-by-side stereo on a compatible display such as the XREAL One Pro.
+[Explore the 3D collection](https://sebastienspiess.ch/xreal/) · [Deutsche Übersicht](https://sebastienspiess.ch/de/xreal/) · [Page source and local preview](projects/xreal/)
 
-- [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en) — fly through a stylised supernova, then open the [X-Ray Observatory](https://sebastienspiess.ch/letztes-licht/xray.html?lang=en) to explore Cassiopeia A in 3D and compare nine Chandra observations from 2000 to 2019. [Source, data and methods](projects/last-light/).
-- [Spectra](https://sebastienspiess.ch/spectra/?lang=en) — walk through a forest of light or rotate a [holographic portrait](https://sebastienspiess.ch/spectra/?lang=en#studio).
-- [Zero-G Glass Museum](https://sebastienspiess.ch/zero-g-glass-museum/?lang=en) — turn a local file into an engraving across seven glass layers. The file stays in your browser.
-- [The Endless Server Room](https://sebastienspiess.ch/endless-server-room/?lang=en) — change the simulated workload and watch an aisle of racks respond.
+The collection brings together 12 browser experiences and two Beam Pro projects. Start on a regular screen in mono, then try Half-SBS with compatible glasses.
 
-Use `2` for Half-SBS or `3` for Full-SBS. Press `1` or `Esc` to return to mono.
+- **Space** — Fly through a stylised supernova in [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en). In the [X-Ray Observatory](https://sebastienspiess.ch/letztes-licht/xray.html?lang=en), compare a 3D reconstruction of Cassiopeia A with nine 2D Chandra observations. [Data and methods](projects/last-light/).
+- **Worlds** — Ride the tram in [Riehen 2200](https://sebastienspiess.ch/riehen-2200/?lang=en), walk through [Spectra’s forest](https://sebastienspiess.ch/spectra/?lang=en), sculpt a coast in [Worldbuilder](https://sebastienspiess.ch/weltenbauer/?lang=en) or race the tide in [High Water](https://sebastienspiess.ch/hochwasser/?lang=en).
+- **Technology** — Explore [Silicon](https://sebastienspiess.ch/silizium/?lang=en), [Spectra Studio](https://sebastienspiess.ch/spectra/?lang=en#studio), [Zero-G Glass Museum](https://sebastienspiess.ch/zero-g-glass-museum/?lang=en) and [The Endless Server Room](https://sebastienspiess.ch/endless-server-room/?lang=en).
+- **Medicine** — Compare [spirometry curves](https://sebastienspiess.ch/tools/spirometrie.html?lang=en) and [asthma cohorts](https://sebastienspiess.ch/tools/asthma-kohorte.html?lang=en) using synthetic examples.
 
-### Native prototypes
+Press `2` for Half-SBS or `3` for Full-SBS where available. Match the display mode on the glasses. Press `1` to return to mono. [Setup guide](https://sebastienspiess.ch/xreal/#setup) · [All experiments](https://sebastienspiess.ch/#tools/experiments)
 
-[Raumfenster](https://github.com/sebastiengeorgesspiess-source/raumfenster) explores spatial scenes. [Eye Lab](https://github.com/sebastiengeorgesspiess-source/raumfenster/tree/main/EyeLab) is a separate Unity prototype for a movable display and an optional camera preview. Both projects include setup notes in German.
+### Beam Pro projects
+
+[ORBIT Spatial Lab](https://sebastienspiess.ch/orbit-spatial-lab/?lang=en) is a lung research prototype. The public gallery shows eight screenshots. The Android app remains private.
+
+[Raumfenster](https://github.com/sebastiengeorgesspiess-source/raumfenster) explores offline spatial scenes. Display output is still experimental. [Eye Lab](https://github.com/sebastiengeorgesspiess-source/raumfenster/tree/main/EyeLab) is a separate Unity prototype for a movable display and an optional camera preview. Both include setup notes in German.
 
 ## Using the evidence
 
