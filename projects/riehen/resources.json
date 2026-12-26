@@ -1,0 +1,18 @@
+{
+  "feeds": [
+    "data/source-check.json",
+    "regions/riehen/chemistry-local.json",
+    "regions/riehen/civic.json",
+    "regions/riehen/community.json",
+    "regions/riehen/data.json",
+    "regions/riehen/editorial.json",
+    "regions/riehen/environment.json",
+    "regions/riehen/history.json",
+    "regions/riehen/live-air.json",
+    "regions/riehen/projections.json",
+    "regions/riehen/warnings.json",
+    "regions/riehen/field-atlas/feed/annual.json",
+    "regions/riehen/field-atlas/feed/gauge.json",
+    "regions/riehen/satellite/satellite.json"
+  ]
+}

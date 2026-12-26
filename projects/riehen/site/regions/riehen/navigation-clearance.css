@@ -1,0 +1,4 @@
+/* Keep topic targets clear of the global fixed header and mobile jump bar. */
+#explore,.topic-subnav,#explore button,.topic-subnav button{scroll-margin-top:120px}
+.ux-jump[hidden]{display:none!important}
+@media(max-width:760px){#app .ux-jump{position:static;z-index:auto}}

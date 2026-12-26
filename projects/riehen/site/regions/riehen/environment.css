@@ -1,0 +1,1 @@
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.tabs button{min-width:0}.tabs b{font-size:16px}.tabs span{font-size:12px}.controls input{width:100%;min-width:0}.chart{min-height:180px}@media(max-width:760px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs b{font-size:15px}iframe{max-height:430px}.controls{align-items:stretch}}

@@ -33,7 +33,9 @@ I build data observatories and practical tools for research teams in Switzerland
 ## Infrastructure and regional projects
 
 - [Bot Observatory](https://sebastienspiess.ch/bot-observatory/) shows aggregate observations from this site. A request alone cannot establish a person's intent.
-- [Riehen](https://sebastienspiess.ch/regions/riehen/) brings regional evidence into a local context.
+- [Riehen local atlas](https://sebastienspiess.ch/regions/riehen/?lang=en#outlook) pairs a 1946 aerial photograph with recent imagery. Explore [tree cover in Niederholz](https://sebastienspiess.ch/regions/riehen/?lang=en&atlas=trees&ort=niederholz&jahr=2021#outlook), river observations and population trends. [Atlas source and methods](projects/riehen/) · [Deutsche Ansicht](https://sebastienspiess.ch/regions/riehen/?lang=de#outlook).
+
+[Riehen 2200](https://sebastienspiess.ch/riehen-2200/?lang=en) is a speculative 3D walk through the same landscape. The [map notes](https://sebastienspiess.ch/riehen-2200/sources.html) distinguish surveyed terrain from imagined streetscapes.
 
 ## XREAL experiments
 

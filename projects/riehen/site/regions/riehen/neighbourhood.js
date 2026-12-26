@@ -1,0 +1,6 @@
+'use strict';
+function neighbourhoodThemes(){
+ const explain=t('Berechnete Strassenlärmbelastung aus dem kantonalen Lärmkataster. Keine Live-Messung und kein Wert für den Innenraum. Bahn-, Flug- und Nachbarschaftslärm sind hier nicht enthalten. dB bezeichnet Dezibel; die Skala ist logarithmisch, doppelte Zahlen bedeuten nicht doppelte Lautstärke.','Calculated road-traffic noise from the cantonal noise register. Not a live measurement or an indoor reading. Rail, aircraft and neighbourhood noise are not included. dB means decibels; this is a logarithmic scale, so doubling the number does not mean twice the loudness.');
+ const age=t('Die Quelle bezeichnet diese Ebene als «aktuell», nennt im WMS-Katalog aber kein einheitliches Berechnungsjahr. Kartenabruf und Modellstand sind nicht dasselbe. Für eine gebäudebezogene Beurteilung ist die Fachstelle zuständig.','The source calls this layer “current”, but the WMS catalogue supplies no common calculation year. Retrieval date is not model date. Property-level assessment requires the responsible authority.');
+ return {noiseDay:[t('Strassenlärm · Tag','Road noise · daytime'),'LA_Strassenlaerm_aktuell_LaermbelastungTag',explain+' '+age],noiseNight:[t('Strassenlärm · Nacht','Road noise · night-time'),'LA_Strassenlaerm_aktuell_LaermbelastungNacht',explain+' '+age]};
+}
