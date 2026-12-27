@@ -39,6 +39,8 @@ I build data observatories and practical tools for research teams in Switzerland
 
 ## XREAL One Pro
 
+**[Blickraum for Windows · Microsoft Store](https://apps.microsoft.com/detail/9P5LF8LTH8XP)** — Centre one window for reading or arrange up to three apps side by side. [Portable version and instructions](https://github.com/sebastiengeorgesspiess-source/Blickraum)
+
 [Explore the 3D collection](https://sebastienspiess.ch/xreal/) · [Deutsche Übersicht](https://sebastienspiess.ch/de/xreal/) · [Page source and local preview](projects/xreal/)
 
 The collection brings together 12 browser experiences and two Beam Pro projects. Start on a regular screen in mono, then try Half-SBS with compatible glasses.
