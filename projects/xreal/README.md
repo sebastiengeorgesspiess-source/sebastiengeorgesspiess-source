@@ -2,7 +2,13 @@
 
 [English](https://sebastienspiess.ch/xreal/) · [Deutsch](https://sebastienspiess.ch/de/xreal/) · [Stereo setup](https://sebastienspiess.ch/xreal/#setup)
 
-This independent directory presents twelve browser views and two Beam Pro projects. The HTML, CSS, JavaScript and preview images match the published directory. Spectra Studio and Forest open separate views of one application. Last Light and the X-Ray Observatory have different entry points.
+[Start the tour in English](https://sebastienspiess.ch/xreal/tour/?lang=en) · [Rundlauf auf Deutsch](https://sebastienspiess.ch/xreal/tour/?lang=de)
+
+The tour opens 22 browser scenes in Half-SBS, one at a time. Swipe horizontally or press ← and → to move at your own pace. Page Up, Page Down and the previous or next track keys on a compatible remote also work. Tap for controls, press `1` for mono or `2` for Half-SBS. The two Beam Pro projects are listed separately.
+
+## Source and scope
+
+The bilingual directory, artwork, short previews and [tour player](web/xreal/tour/index.html) are included. [The file manifest](tour-files.json) records SHA-256 digests for both the included files and the separately hosted scene templates, models, textures and scripts. Several scenes share a template. The player needs these dependencies served on the same origin at the indicated paths. The local preview opens the hosted tour so that each scene has its assets.
 
 ## Preview
 
@@ -15,7 +21,7 @@ python3 preview.py
 
 Open the [English preview](http://127.0.0.1:8080/xreal/) or [German preview](http://127.0.0.1:8080/de/xreal/). Use `--port 8081` if port 8080 is busy. There are no package installs or credentials to configure.
 
-The preview serves the directory, artwork and language switch locally. Links to individual experiments, the Android project gallery and other site pages open their published versions and require internet access. The directory starts no 3D engine and requests no camera access. It includes no Android binaries, raw medical records or private infrastructure files.
+The preview serves the directory, artwork and language switch locally. Links to the tour, individual experiments, the Android project gallery and other site pages open their published versions and require internet access. The directory itself requests no camera access. It includes no Android binaries, raw medical records or private infrastructure files.
 
 ## What to check
 

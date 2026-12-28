@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020609">
+<title>ORBIT · XREAL Rundlauf</title>
+<meta name="description" content="22 räumliche Experimente im durchgehenden Half-SBS-Modus für XREAL, Beam Pro und Bildschirm.">
+<style>
+*{box-sizing:border-box}html,body,#screen,#hud{margin:0;position:fixed;inset:0;overflow:hidden;background:#020609;color:#e6f3fc;font:500 16px/1.3 system-ui,sans-serif;touch-action:none;user-select:none}
+#screen{background:radial-gradient(ellipse at 50% 70%,#0d2331,transparent 65%)}
+iframe{width:100%;height:100%;border:0;display:block;opacity:0;transition:opacity .32s ease}
+body.ready iframe{opacity:1}
+#hud{display:flex;pointer-events:none;background:none}
+.eye{position:relative;width:100%;min-width:0;overflow:hidden}
+.view{width:100%;height:100%;position:relative}
+.dual .view{width:200%;transform-origin:left center;transform:scaleX(.5)}
+.dock,.title{display:flex;align-items:center;justify-content:center;position:absolute;left:50%;translate:-50% 0;opacity:0;transition:opacity .22s ease;white-space:nowrap}
+.title{top:max(env(safe-area-inset-top),3vh);gap:16px;border-radius:30px;padding:10px 18px;font-size:clamp(14px,2.4vh,22px);background:#03080de8;border:1px solid #b8deed30;max-width:94%}
+.counter,small{color:#9de9d9;font:600 .9em/1.2 ui-monospace,monospace;letter-spacing:.06em}
+.title strong{overflow:hidden;text-overflow:ellipsis}
+.dock{bottom:max(env(safe-area-inset-bottom),4vh);flex-direction:column;gap:8px}
+nav{border-radius:34px;background:#050e16f2;border:1px solid #72cfc566;padding:5px;display:flex;align-items:center;gap:5px}
+button{display:inline-grid;place-content:center;background:transparent;color:inherit;font:600 16px/1 system-ui;border:none;border-radius:30px;cursor:pointer;min-height:46px;min-width:48px;padding:0 14px;-webkit-tap-highlight-color:transparent}
+button svg{display:block;width:24px;height:24px;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+button[data-action=prev],button[data-action=next]{background:#b4f5e4;color:#061923;min-width:60px}
+button:hover,button:focus-visible{background:#cbeeff;color:#091e29;outline:2px solid #e1f7ff;outline-offset:1px}
+.hint{background:#03080ddd;padding:6px 15px;border-radius:20px;font-size:clamp(12px,2vh,16px);color:#e3f3fa}
+.shown .dock,.shown .title,body:not(.ready) .dock,body:not(.ready) .title,.dock:focus-within{opacity:1}
+.shown nav,body:not(.ready) nav,.dock:focus-within nav{pointer-events:auto}
+.notice{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(90%,700px);text-align:center}
+.notice b{font-size:clamp(25px,5vw,56px);font-weight:450;letter-spacing:-.04em;display:block;margin:16px 0}
+.notice p{color:#b8ccda;font-size:16px}
+.ready .notice{display:none}
+#read{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:480px){button{padding:0 6px;font-size:14px;min-width:40px}button[data-action=prev],button[data-action=next]{min-width:46px}.title{gap:10px}.hint{white-space:normal;max-width:88vw;text-align:center}.dock{bottom:6vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head><body>
+<div id="screen"></div><div id="hud"></div><span id="read" aria-live="polite"></span>
+<noscript>JavaScript und WebGL werden benötigt.</noscript>
+<script>
+const scenes=[{"id":"lab-traffic","path":"/labor/?scene=traffic","de":"Orbital Traffic","en":"Orbital Traffic","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"lab-path","path":"/labor/?scene=path","de":"Wegfinder","en":"Pathfinder","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"lab-second","path":"/labor/?scene=second","de":"One Second","en":"One Second","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"lab-aperture","path":"/labor/?scene=aperture","de":"Raum ohne Ende","en":"Infinite Rooms","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"lab-flow","path":"/labor/?scene=flow","de":"Vortex","en":"Vortex","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"lab-hopf","path":"/labor/?scene=hopf","de":"Vier Dimensionen","en":"Four Dimensions","asset":"/xreal/tour/labor-34dc6863e025.json"},{"id":"phantom","path":"/phantom/","de":"PHANTOM · Live 360°","en":"PHANTOM · Live 360°","asset":"/xreal/tour/phantom-f2e382a6eaae.json"},{"id":"nova","path":"/letztes-licht/","de":"Letztes Licht","en":"Last Light","asset":"/xreal/tour/letztes-licht-2de9daf7b39c.json"},{"id":"silicon","path":"/silizium/","de":"Silizium","en":"Silicon","asset":"/xreal/tour/silizium-65f5b3a31b30.json"},{"id":"forest","path":"/forest/","de":"Understory","en":"Understory","asset":"/xreal/tour/forest-0cb6e0659b7d.json"},{"id":"xray","path":"/letztes-licht/xray.html","de":"X-Ray Observatory","en":"X-Ray Observatory","asset":"/xreal/tour/xray-07c89de20af5.json"},{"id":"water","path":"/hochwasser/","de":"Hochwasser","en":"High Water","asset":"/xreal/tour/hochwasser-75fbfcdb78ee.json"},{"id":"lung","path":"/tools/spirometrie.html","de":"Spirometrie in 3D","en":"3D Spirometry","asset":"/xreal/tour/spirometrie-3baaf2b3ffe1.json"},{"id":"cohort","path":"/tools/asthma-kohorte.html","de":"Asthma-Kohorten","en":"Asthma Cohorts","asset":"/xreal/tour/asthma-kohorte-87ca0996856b.json"},{"id":"world","path":"/weltenbauer/","de":"Weltenbauer","en":"Worldbuilder","asset":"/xreal/tour/weltenbauer-3a44f1915028.json"},{"id":"glass","path":"/zero-g-glass-museum/","de":"Zero-G Glass Museum","en":"Zero-G Glass Museum","asset":"/xreal/tour/zero-g-glass-museum-d683f853b9fa.json"},{"id":"rhy","path":"/rhy/","de":"Am Rhein","en":"By the Rhine","asset":"/xreal/tour/rhy-07c95d4a68fa.json"},{"id":"faden","path":"/faden/","de":"Seidenflug","en":"Silk flight","asset":"/xreal/tour/faden-b9b1aec3e5e8.json"},{"id":"druck","path":"/druck/","de":"Gegendruck","en":"Counterpressure","asset":"/xreal/tour/druck-4f908041607f.json"},{"id":"bruch","path":"/bruch/","de":"Bruchlinie","en":"Fault line","asset":"/xreal/tour/bruch-7c5a30575e9b.json"},{"id":"pfalz","path":"/pfalz/","de":"Der Wächter","en":"The guardian","asset":"/xreal/tour/pfalz-a309c9f83963.json"},{"id":"sog","path":"/sog/","de":"Freier Fall","en":"Free fall","asset":"/xreal/tour/sog-857c66d66ea9.json"}];
+(()=>{
+'use strict';
+const el=id=>document.getElementById(id), body=document.body, screen=el('screen'), hud=el('hud');
+const options=new URLSearchParams(location.search), lang=options.get('lang')==='en'?'en':'de', t=(d,e)=>lang==='de'?d:e;
+document.documentElement.lang=lang;
+let index=Math.max(0,scenes.findIndex(s=>s.id===options.get('scene'))),dual=options.get('mode')!=='1',mm=63;
+try{const saved=JSON.parse(localStorage.getItem('orbit.stereo.1'));if(Number.isInteger(saved?.mm)&&saved.mm>=45&&saved.mm<=72)mm=saved.mm}catch{}
+const paths={prev:'M15 5 8 12l7 7',next:'M9 5l7 7-7 7',wide:'M3 9V4h5 M16 4h5v5 M21 15v5h-5 M8 20H3v-5',exit:'M6 6l12 12M6 18 18 6'};
+let currentURL='',epoch=0,frame,task,fade,deadline,initial=true;
+function show(ms=3200){
+ clearTimeout(fade);body.classList.add('shown');
+ fade=setTimeout(()=>{if(!body.classList.contains('ready'))return;body.classList.remove('shown');if(document.activeElement?.matches('button')&&!document.activeElement.matches(':focus-visible'))document.activeElement.blur()},ms)
+}
+function control(action,title,tile){
+ const node=document.createElement('button');node.dataset.action=action;node.title=title;node.setAttribute('aria-label',title);
+ if(tile)node.textContent=tile;else node.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[action]+'"/></svg>';
+ node.onclick=()=>{node.blur();command(action)};return node
+}
+function paint(scene){
+ const number=String(index+1).padStart(2,'0')+' / '+scenes.length, title=scene[lang];
+ document.title=title+' · ORBIT '+t('Rundlauf','tour');el('read').textContent=number+' '+title;
+ body.className=dual?'dual shown':'shown';hud.replaceChildren();
+ for(let j=0;j<(dual?2:1);j++){
+  const view=document.createElement('section');view.className='eye';
+  view.innerHTML='<div class="view"><div class="title"><span class="counter"></span><strong></strong><small></small></div><div class="notice"><small>ORBIT &nbsp; / &nbsp; XREAL</small><b></b><p></p></div><div class="dock"><div class="hint"></div><nav></nav></div></div>';
+  const q=s=>view.querySelector(s);
+  q('.counter').textContent=number;q('.title strong').textContent=q('.notice b').textContent=title;
+  q('.title small').textContent=dual?'HALF-SBS':'MONO';
+  q('.notice p').textContent=t('Szene wird geladen …','Loading scene …');
+  q('.hint').textContent=t('← → oder wischen · Tippen zeigt die Steuerung','← → or swipe · Tap for controls');
+  const nav=q('nav');
+  nav.append(control('prev',t('Zurück','Previous')),control('swap',dual?'1 · Mono':'2 · Half-SBS',dual?'Mono':'Half-SBS'));
+  if(document.fullscreenEnabled)nav.append(control('wide',t('Vollbild','Fullscreen')));
+  nav.append(control('exit',t('Zur XREAL-Seite','Back to XREAL')),control('next',t('Weiter','Next')));
+  if(j){view.setAttribute('aria-hidden','true');nav.querySelectorAll('button').forEach(b=>b.tabIndex=-1)}
+  hud.append(view)
+ }
+}
+function fail(ticket){
+ if(ticket!==epoch)return;
+ clearTimeout(deadline);body.classList.remove('ready');
+ hud.querySelectorAll('.notice p').forEach(n=>n.textContent=t('Szene nicht verfügbar. Mit → weiter oder R für einen neuen Versuch.','Scene unavailable. Press → to skip or R to retry.'));
+ show()
+}
+function command(action){
+ if(action==='exit'){location.assign(lang==='de'?'/de/xreal/':'/xreal/');return}
+ if(action==='wide'){try{const op=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();op?.catch(()=>{})}catch{}show();return}
+ if(action==='swap')dual=!dual;
+ if(action==='next'||action==='prev')index=(index+(action==='next'?1:-1)+scenes.length)%scenes.length;
+ load()
+}
+function bind(w){
+ let touch,mouse;
+ w.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  const dir={ArrowLeft:'prev',PageUp:'prev',MediaTrackPrevious:'prev',ArrowRight:'next',PageDown:'next',MediaTrackNext:'next',f:'wide',F:'wide',r:'reload',R:'reload'}[e.key];
+  if(dir){e.preventDefault();e.stopImmediatePropagation();if(!e.repeat)command(dir)}
+  else if(['1','2','3','Escape'].includes(e.key)){
+   e.stopImmediatePropagation();if(e.repeat)return;
+   if(e.key==='Escape'&&document.fullscreenElement)return;
+   if(e.key==='3')return;
+   if((e.key==='2')!==dual)command('swap');else show()
+  }else if(e.key==='Enter'&&!e.target.closest?.('button'))show();
+ },true)
+ w.addEventListener('touchstart',e=>{
+  if(e.touches.length!==1||e.target.closest?.('button,input,select,dialog')){touch=null;return}
+  const p=e.touches[0];touch={x:p.clientX,y:p.clientY,at:performance.now()}
+ },{passive:true,capture:true});
+ w.addEventListener('touchcancel',()=>{touch=null},{passive:true,capture:true});
+ w.addEventListener('touchend',e=>{
+  if(!touch||e.touches.length)return;
+  const p=e.changedTouches[0],dx=p.clientX-touch.x,dy=p.clientY-touch.y,dt=performance.now()-touch.at;touch=null;
+  if(dt<720&&Math.abs(dx)>Math.max(65,Math.min(innerWidth*.14,160))&&Math.abs(dx)>Math.abs(dy)*1.85){
+   if(e.cancelable)e.preventDefault();command(dx<0?'next':'prev')
+  }else if(Math.hypot(dx,dy)<12)show();
+ },{capture:true,passive:false})
+ w.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')mouse=[e.clientX,e.clientY,performance.now()]},true)
+ w.addEventListener('pointerup',e=>{if(!mouse)return;const dx=e.clientX-mouse[0],dy=e.clientY-mouse[1];if(Math.hypot(dx,dy)<9)show();else if(performance.now()-mouse[2]<540&&Math.abs(dx)>Math.min(190,innerWidth*.22)&&Math.abs(dx)>2.3*Math.abs(dy))command(dx<0?'next':'prev');mouse=null},true)
+ w.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!e.buttons&&e.clientY>innerHeight*.8)show()},true)
+ w.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>55&&Math.abs(e.deltaX)>2*Math.abs(e.deltaY)&&performance.now()-lastWheel>850){lastWheel=performance.now();command(e.deltaX>0?'next':'prev')}},{passive:true});
+}
+let lastWheel=-1000;
+const css='header,footer,#stereo,#otherEye,#stereoBar,#ui,#console,#legend,#xRay,#exit,#return,#press,.stereoBar,.orbit-guide,#restore,#controls,#views,.controls,.stereo-bar,.stereo-controls,dialog,nav,#toolbar,.hud,.toolbar,.bar,.topbar,.stereo-exit,[data-return],#catalog{visibility:hidden!important;pointer-events:none!important}body{touch-action:none!important}';
+function connect(w){
+ if(w!==frame?.contentWindow)return;
+ const ticket=epoch,doc=w.document,id=scenes[index].id;
+ bind(w);
+ w.addEventListener('click',e=>{if(e.target.closest?.('a[href]')){e.preventDefault();e.stopImmediatePropagation();show()}},true);
+ w.addEventListener('webglcontextlost',()=>fail(ticket),true);
+ w.addEventListener('DOMContentLoaded',()=>{
+  const style=doc.createElement('style');style.textContent=css;doc.head.append(style)
+ },{once:true});
+ w.addEventListener('load',()=>{
+  const test=()=>{
+   if(ticket!==epoch)return;
+   const c=doc.querySelector('canvas'), b=doc.body;
+   if(!c||c.width<1||c.height<1||!b||id.startsWith('lab-')&&!b.dataset.ready||id==='forest'&&doc.querySelector('#status:not([hidden])')||id==='phantom'&&dual&&!b.classList.contains('stereo')||id==='xray'&&dual&&!doc.querySelector('#stage.dual')||id==='water'&&!doc.querySelector('[data-a=accept]')||['rhy','faden','druck','bruch','pfalz','sog'].includes(id)&&!doc.querySelector('#main')?.textContent){setTimeout(test,100);return}
+   if(id==='water')doc.querySelector('[data-a=accept]')?.click();
+   clearTimeout(deadline);body.classList.add('ready');show(initial?5400:2600);initial=false;
+  };
+  setTimeout(test,120)
+ },{once:true})
+}
+window.orbitPlayer=Object.freeze({connect,get currentURL(){return currentURL}});
+async function load(){
+ const ticket=++epoch,scene=scenes[index];
+ task?.abort();task=new AbortController();clearTimeout(deadline);clearTimeout(fade);
+ if(frame){frame.remove();frame=null}
+ paint(scene);
+ const route=new URL(scene.path,location.origin);
+ route.searchParams.set('mode',dual?'2':'1');route.searchParams.set('lang',lang);route.searchParams.set('ipd',mm);currentURL=route.href;
+ const u=new URL(location.href);u.searchParams.set('scene',scene.id);u.searchParams.set('mode',dual?'2':'1');
+ history.replaceState(null,'',u);
+ deadline=setTimeout(()=>{if(ticket===epoch){task.abort();fail(ticket)}},28000);
+ try{
+  const r=await fetch(scene.asset,{signal:task.signal,credentials:'same-origin',redirect:'error'});
+  if(!r.ok)throw Error('asset');
+  const html=await r.json();
+  if(epoch!==ticket)return;
+  if(typeof html!=='string'||!html.includes('parent.orbitPlayer.connect(window)'))throw Error('template');
+  frame=document.createElement('iframe');frame.title=scene[lang];frame.setAttribute('allow',"camera 'none'; microphone 'none'; geolocation 'none'; autoplay 'none'");
+  frame.srcdoc=html.replace('<base href="/','<base href="'+location.origin+'/');el('screen').replaceChildren(frame);
+ }catch{if(epoch===ticket)fail(ticket)}
+}
+bind(window);load();
+document.addEventListener('fullscreenchange',()=>show());
+})();
+
+</script></body></html>

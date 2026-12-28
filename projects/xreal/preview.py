@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 ROOT = (Path(__file__).resolve().parent / "web").resolve()
 HOME = "https://sebastienspiess.ch"
 TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
-         ".js": "text/javascript; charset=utf-8", ".webp": "image/webp"}
+         ".js": "text/javascript; charset=utf-8", ".webp": "image/webp", ".jpg": "image/jpeg", ".mp4": "video/mp4"}
 
 
 class Preview(BaseHTTPRequestHandler):
@@ -23,6 +23,12 @@ class Preview(BaseHTTPRequestHandler):
         if path in ("/", "/xreal", "/de/xreal"):
             self.send_response(302)
             self.send_header("Location", "/xreal/" if path == "/" else path + "/")
+            self.end_headers()
+            return
+        if path in ("/xreal/tour", "/xreal/tour/", "/xreal/tour/index.html"):
+            lang = "de" if "lang=de" in urlsplit(self.path).query.split("&") else "en"
+            self.send_response(302)
+            self.send_header("Location", HOME + "/xreal/tour/?lang=" + lang)
             self.end_headers()
             return
         if path.endswith("/"):

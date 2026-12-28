@@ -1,0 +1,20 @@
+.xr-guide{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px 32px;border-bottom:1px solid #244653;border-top:1px solid #244653;padding:24px 0;scroll-margin-top:80px}
+.xr-guide h2{font-size:clamp(1.3rem,2.3vw,1.9rem);margin:0}
+.xr-guide p{font-size:1rem;line-height:1.5;color:#c7d9e4;max-width:65ch;margin:7px 0 0}
+.xr-modes{display:flex;gap:12px;flex-wrap:wrap;font-size:1rem}
+.xr-modes span{display:flex;gap:8px;align-items:center}
+.xr-guide kbd{font:600 16px/1 monospace;color:#adeee0;border:1px solid #426f77;border-bottom-width:3px;padding:8px 10px;border-radius:5px;background:#102532}
+.xr-guide>a,.xr-reveal{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;font:600 1rem/1.35 system-ui;text-decoration:none;background:#afeedc;color:#06181a;border:0;border-radius:6px}
+.xr-guide>a:hover,.xr-reveal:hover{background:#d8fff1;color:#06201e}
+.xr-guide details{grid-column:1/-1}
+.xr-guide summary{cursor:pointer;color:#aeeede;font-weight:600;line-height:44px;display:list-item}
+.xr-guide .setup{padding:18px 0 8px}
+.xr-reveal{display:flex;margin:25px auto 0}
+.xr-reveal[hidden],#scenes article[hidden]{display:none!important}
+#experiments{scroll-margin-top:76px}
+#scenes .caption{min-width:0}
+#scenes .caption h3{overflow-wrap:anywhere}
+#scenes[data-layout=list] .caption{padding:0}
+#scenes[data-layout=list] .scene{min-height:0}
+@media(max-width:960px){.xr-guide{grid-template-columns:1fr 1fr;gap:10px 20px}.xr-guide>div:first-child{grid-column:1/-1}.xr-guide>a{justify-self:end}}
+@media(max-width:640px){.xr-guide{grid-template-columns:1fr;gap:14px;padding:20px 0 10px}.xr-guide>a{justify-self:start}.xr-guide summary{min-height:44px}.xr-guide .steps{margin:0}#scenes[data-layout=list] .scene{padding-block:16px}#scenes[data-layout=list] .scene p{display:none}#scenes[data-layout=list] .modes{white-space:normal;font-size:.8rem;display:flex;line-height:1.4;margin-top:8px}#scenes[data-layout=list] h3{font-size:1.1rem;margin:0}#scenes[data-layout=list] h3 svg{flex:none}#experiments .toolbar{gap:10px}.xr-modes{gap:28px}.xr-guide .setup{padding-top:14px}.wrap.collection{padding-block:28px}.wrap.beam{padding-block:28px}.sf-section{padding-block:22px}.sf-blick{padding-block:20px}.stage .actions{margin-bottom:8px}}

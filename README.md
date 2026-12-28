@@ -26,7 +26,7 @@ Follow a tram across the Rhine in Basel. As the camera pulls back, four trails o
 | [Climate Extremes](https://sebastienspiess.ch/climate/) | Climate records, baselines and projections | [Repository](https://github.com/sebastiengeorgesspiess-source/climate-extremes-observatory) |
 | [Bristol Climate & Ground Conditions](https://sebastienspiess.ch/commissions/bristol-climate/) | Local observations and reproducible analyses | [Repository](https://github.com/sebastiengeorgesspiess-source/bristol-climate-ground-conditions) |
 | [Fragile Internet Earth](https://sebastienspiess.ch/internet/) | Cable geography, routing and connectivity measurements | [Repository](https://github.com/sebastiengeorgesspiess-source/fragile-internet-earth) |
-| [The Machine Room](https://sebastienspiess.ch/machine-room/) | AI models, infrastructure and provider observations | [Repository](https://github.com/sebastiengeorgesspiess-source/machine-room) |
+| [The Machine Room](https://sebastienspiess.ch/machine-room/) | AI models, infrastructure and [provider reports](https://sebastienspiess.ch/machine-room/providers/) for Mistral, xAI and AWS Bedrock [with source code](https://github.com/sebastiengeorgesspiess-source/machine-room/tree/main/providers) | [Repository](https://github.com/sebastiengeorgesspiess-source/machine-room) |
 
 [Power & Energy](https://sebastienspiess.ch/energy/) compares power generation, grid flows and prices in Switzerland, France and Germany. The [source snapshot and tests](projects/power-energy/) are in this repository.
 
@@ -49,14 +49,11 @@ Follow a tram across the Rhine in Basel. As the camera pulls back, four trails o
 
 [Explore the 3D collection](https://sebastienspiess.ch/xreal/) · [Deutsche Übersicht](https://sebastienspiess.ch/de/xreal/) · [Page source and local preview](projects/xreal/)
 
-The collection brings together 12 browser experiences and two Beam Pro projects. Start on a regular screen in mono, then try Half-SBS with compatible glasses.
+**[Start the 22-scene Half-SBS tour](https://sebastienspiess.ch/xreal/tour/?lang=en)** · [Rundlauf auf Deutsch](https://sebastienspiess.ch/xreal/tour/?lang=de)
 
-- **Space** — Fly through a stylised supernova in [Last Light](https://sebastienspiess.ch/letztes-licht/?lang=en). In the [X-Ray Observatory](https://sebastienspiess.ch/letztes-licht/xray.html?lang=en), compare a 3D reconstruction of Cassiopeia A with nine 2D Chandra observations. [Data and methods](projects/last-light/).
-- **Worlds** — Ride the tram in [Riehen 2200](https://sebastienspiess.ch/riehen-2200/?lang=en), walk through [Spectra’s forest](https://sebastienspiess.ch/spectra/?lang=en), sculpt a coast in [Worldbuilder](https://sebastienspiess.ch/weltenbauer/?lang=en) or race the tide in [High Water](https://sebastienspiess.ch/hochwasser/?lang=en).
-- **Technology** — Explore [Silicon](https://sebastienspiess.ch/silizium/?lang=en), [Spectra Studio](https://sebastienspiess.ch/spectra/?lang=en#studio), [Zero-G Glass Museum](https://sebastienspiess.ch/zero-g-glass-museum/?lang=en) and [The Endless Server Room](https://sebastienspiess.ch/endless-server-room/?lang=en).
-- **Medicine** — Compare [spirometry curves](https://sebastienspiess.ch/tools/spirometrie.html?lang=en) and [asthma cohorts](https://sebastienspiess.ch/tools/asthma-kohorte.html?lang=en) using synthetic examples.
+Explore a supernova, follow a path through a forest or compare lung function curves. Swipe or use the left and right arrow keys to move between scenes. A remote with previous and next track buttons works too. The tour stays on each scene until you move on.
 
-Press `2` for Half-SBS or `3` for Full-SBS where available. Match the display mode on the glasses. Press `1` to return to mono. [Setup guide](https://sebastienspiess.ch/xreal/#setup) · [All experiments](https://sebastienspiess.ch/#tools/experiments)
+Match the glasses to Half-SBS. Press `1` to view in mono on a regular screen and `2` to return to Half-SBS. [Setup guide](https://sebastienspiess.ch/xreal/#setup) · [Chandra data and methods](projects/last-light/)
 
 ### Beam Pro projects
 
