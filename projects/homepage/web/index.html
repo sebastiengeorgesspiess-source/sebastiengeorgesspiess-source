@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<style>
+html.alpine-loading{background:#061622;overflow:hidden}
+html.alpine-loading body{visibility:hidden;opacity:0}
+html.alpine-loading::before{content:"";position:fixed;inset:0;background:url(/assets/project-art/profile-data-observatories.webp) center / clamp(80px,15vmin,146px) auto no-repeat,radial-gradient(ellipse,#0c2638,#061622 47%,#030a12)}
+
+body.browse #lab-row{display:none!important}
+#lab-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;margin:0 auto 11px;gap:8px}
+#lab-row #data-open,#labs-cta{margin:0;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 14px;font:600 14px/1.3 'Segoe UI',Arial,sans-serif;border-radius:24px;white-space:nowrap}
+#labs-cta{color:#07161b;background:#9af1df;border:1px solid #b9f9ec;text-decoration:none;box-shadow:0 0 23px #76e5d820}
+#labs-cta:hover,#labs-cta:focus-visible{background:#dcfff6}
+#labs-cta:after{content:'↗';font-weight:500}
+#nav [data-labs]{color:#9cf4df}
+#nav [data-labs][aria-current]{text-decoration:underline;text-underline-offset:6px}
+#gallery.labs{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,22px)}
+#gallery.labs .copy{padding:17px 17px 23px}
+#gallery.labs .copy h3{font-size:clamp(19px,1.44vw,24px);line-height:1.2;text-wrap:balance}
+#gallery.labs .copy p{line-height:1.53;font-size:16px}
+#gallery.labs .cover{aspect-ratio:1.78}
+#gallery.labs .cover img{width:100%;height:100%;object-fit:cover}
+#gallery.labs .copy svg{flex:none}
+@media(max-width:1139px){#gallery.labs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:590px){#gallery.labs{grid-template-columns:1fr;gap:20px}#gallery.labs .copy h3{font-size:22px}}
+@media(max-width:360px){#lab-row #data-open,#labs-cta{font-size:13px;padding:8px 10px}}
+</style>
+<script>
+/* Decide before first paint. Keep direct project links and the overview accessible. */
+(()=>{
+ const params=new URLSearchParams(location.search);
+ try{ if(!params.has('film')&&(localStorage.getItem('orbit.direct')==='1'||matchMedia('(prefers-reduced-motion:reduce)').matches))return }catch{}
+ if(location.hash||params.get('genesis')==='0'||params.get('film')==='0'||
+    !window.HTMLDialogElement||!Element.prototype.attachShadow)return;
+ const classes=document.documentElement.classList;
+ classes.add('alpine-loading');
+ // Restore the page even if the deferred entry script never loads.
+ setTimeout(()=>classes.remove('alpine-loading'),12000);
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent data observatories, analysis and interactive tools by Sebastien Spiess. Explore dashboards, explanatory notes and commissioned work.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sebastien Spiess Data Observatories">
+
+<meta property="og:title" content="Sebastien Spiess | Data Observatories &amp; Practical Tools">
+<meta property="og:description" content="Explore scientific observatories, practical AI and risk tools, notes and analysis and commissioned work with transparent methods and sources.">
+
+<meta property="og:image:alt" content="Sebastien Spiess Data Observatories network">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sebastien Spiess | Data Observatories &amp; Practical Tools">
+<meta name="twitter:description" content="Explore scientific observatories, practical AI and risk tools, notes and analysis and commissioned work with transparent methods and sources.">
+
+<meta name="author" content="Sebastien Spiess">
+<meta name="keywords" content="scientific data visualization, global observatories, open evidence, disaster monitoring, conflict data, climate change, global health">
+<meta name="theme-color" content="#030705">
+
+
+
+<link rel="preload" as="image" href="/assets/project-art/home-network-hero-v1.webp">
+<title>Sebastien Spiess | Data Observatories &amp; Research Tools</title><link rel="icon" type="image/webp" href="/assets/project-art/profile-data-observatories.webp"><link rel="stylesheet" href="/assets/compass-cfb5b9b8f920.css"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://sebastienspiess.ch/#person", "name": "Sebastien Spiess", "url": "https://sebastienspiess.ch/about/"}, {"@type": "WebSite", "@id": "https://sebastienspiess.ch/#website", "name": "Sebastien Spiess | Data Observatories", "url": "https://sebastienspiess.ch/", "publisher": {"@id": "https://sebastienspiess.ch/#person"}, "inLanguage": ["en", "de-CH"]}]}</script><script defer src="/assets/tram-readings-1c7cc492cefe.js"></script><script defer src="/assets/tram-intro-fb5c2f5814b6.js"></script><script defer src="/assets/projects-compass-e646a2e89bb8.js"></script><link rel="stylesheet" href="/assets/orbit-077a9b1ab6b7.css"><script defer src="/assets/tram-globe-ebba7ed469a8.js"></script><link rel="stylesheet" href="/assets/living-link.css"><link rel="stylesheet" href="/assets/family-link-4a9c37ecaf83.css"><link rel="stylesheet" href="/assets/observations-37e58204a284.css"><script defer src="/assets/tram-details-2d114ec06bdf.js"></script><style>#xr-choices:not([hidden]){display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:16px auto 24px}#xr-choices button{font:600 .96rem system-ui;cursor:pointer;background:#0c1a26;color:#d6e7f6;border:1px solid #617784;border-radius:5px;padding:10px 16px;min-height:44px}#xr-choices button[aria-pressed=true]{background:#adf6e5;color:#061921;border-color:#adf6e5}#xr-keys{color:#cbdae5;font: .9rem/1.6 ui-monospace,monospace;white-space:pre-wrap}</style><style>
+#xr-choices #xr-filter{display:inline-flex;align-items:center;min-height:44px;color:#abf3e3;border:1px solid #456869;border-radius:6px;padding:8px 14px;text-decoration:none}
+#xr-choices #xr-filter:hover,#xr-choices #xr-filter:focus-visible{color:#061921;background:#adf6e5}
+#nav .xreal-home{color:#a8efe4}
+@media(min-width:941px) and (max-width:1240px){header .mast{width:96%;gap:12px}header #nav{gap:clamp(10px,1.3vw,16px)}header .right{gap:9px}header .brand{font-size:14px;letter-spacing:1px;gap:7px}}
+@media(min-width:941px) and (max-width:1060px){header .right .cta{display:none}header #nav .mobile{display:flex}header #nav a,header #nav button{font-size:14px}}
+</style><style>#gallery.labs{display:block}
+#gallery.labs[hidden],#gallery.labs .album[hidden]{display:none!important}
+.switchLab,.sublabs{display:flex;flex-wrap:wrap;align-items:center;gap:5px 14px}
+.switchLab{gap:8px;margin:0 0 24px}
+.switchLab button{white-space:normal;min-height:42px;background:#0c1e2a;border:1px solid #375460;color:#d1e5eb;padding:9px 14px;font:500 15px/1.35 system-ui;cursor:pointer;border-radius:5px}
+.switchLab button[aria-pressed="true"],.switchLab button:hover{background:#153a3d;color:#acf4e2;border-color:#76c7b7}
+.album,.rowtitle{margin-top:28px;border-top:1px solid #355362;padding-top:18px}
+.album>h3,.rowtitle{margin-bottom:16px;color:#f0f5f9;font:600 clamp(23px,2.1vw,31px)/1.13 system-ui;letter-spacing:-.03em}
+.album>h3{margin-top:0}
+.album .tiles,.choices.grouped{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.tile,.choices.grouped article{min-width:0;display:flex;flex-direction:column}
+.tile{background:#0b1823;border:1px solid #2d4857;border-radius:5px;overflow:hidden}
+.tile:focus-within,.tile:hover{border-color:#83e0cc}
+.tile>.project{background:none;flex:1;border:0;min-width:0}
+.sublabs,.choices.grouped article .sublabs{margin:0 16px;padding:6px 0 9px;border-top:1px solid #36525b}
+.sublabs a,.choices.grouped article .sublabs a{display:inline-flex;align-items:center;font:500 15px/1.3 system-ui;min-height:40px;padding:3px 0;background:none;color:#9de1d3;text-decoration:none}
+.sublabs a:hover,.choices.grouped article .sublabs a:hover{text-decoration:underline}
+.choices.grouped article>a{height:auto;flex:1}
+@media(max-width:930px){.album .tiles,.choices.grouped{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.album .tiles,.choices.grouped{grid-template-columns:minmax(0,1fr)}.switchLab button{font-size:14px;padding:8px 10px}.switchLab{gap:6px}}
+
+#projects:has(#gallery.labs) .toolbar,#projects:has(#gallery.labs) #subtabs,#projects:has(#gallery.labs) #xr-keys,#projects:has(#gallery.labs) #section-tag,.switchLab .short{display:none!important}
+#projects:has(#gallery.labs){position:relative}
+#projects:has(#gallery.labs) .headline{padding:19px 0;margin:0}
+#projects:has(#gallery.labs) #xr-choices{position:absolute;right:0;top:17px;margin:0}
+#projects:has(#gallery.labs) #xr-filter{padding:6px 10px;font-size:15px}
+@media(max-width:760px){
+.switchLab button span{display:none}.switchLab .short{display:inline!important}
+.switchLab{justify-content:flex-start;gap:4px;margin-bottom:0}
+.switchLab button{padding:7px 8px;font-size:13px}
+.album{margin-top:15px;padding-top:12px}
+#projects:has(#gallery.labs) #heading{font-size:30px}
+#projects:has(#gallery.labs) #xr-filter{padding:3px 5px;font-size:13px}
+#projects:has(#gallery.labs) #xr-choices{top:15px}
+}
+@media(max-width:370px){.switchLab button{font-size:12px;padding:6px 4px}#projects:has(#gallery.labs) #heading{font-size:26px}}
+</style><link rel="stylesheet" href="/assets/projects-directory-d217541e6f6b.css"><link rel="stylesheet" href="/assets/portfolio/view-eeb49e9d89.css"><script defer src="/assets/portfolio/behaviour-ed993f7b43.js"></script>
+<meta property="og:url" content="https://sebastienspiess.ch/">
+<meta property="og:image" content="https://sebastienspiess.ch/assets/project-art/home-network-hero-v1.webp">
+<meta name="twitter:image" content="https://sebastienspiess.ch/assets/project-art/home-network-hero-v1.webp">
+<link rel="canonical" href="https://sebastienspiess.ch/">
+<link rel="alternate" hreflang="de" href="https://sebastienspiess.ch/de/">
+<link rel="alternate" hreflang="en" href="https://sebastienspiess.ch/">
+<link rel="alternate" hreflang="x-default" href="https://sebastienspiess.ch/">
+<meta name="application-name" data-ss-network="v1" content="Data Observatories">
+<link rel="stylesheet" href="/assets/tram-home-316b337daab5.css"></head>
+<body class="vC overview" id="top">
+<a class="skip" href="#overview">Skip to projects</a>
+<header><div class="wrap mast">
+<a href="#home" class="brand" data-home><img src="/assets/project-art/profile-data-observatories.webp" alt="" width="42" height="42">Sebastien Spiess</a>
+<nav id="nav" aria-label="Main navigation"><a href="#overview">Projects</a><a class="xreal-home" href="/xreal/">XREAL</a><a href="/commissions/">Client work</a><a href="/notes/">Notes</a><a href="/about/">About</a><a class="mobile" href="/contact/">Contact</a></nav>
+<div class="right"><div class="lang"><button data-lang="en" lang="en" aria-label="English">EN</button><button data-lang="de" lang="de" aria-label="Deutsch">DE</button></div>
+<a id="contact" class="cta" href="/contact/">Contact</a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button></div>
+</div></header>
+<main>
+<div id="world">
+<svg class="paths" viewBox="0 0 1200 600" preserveAspectRatio="none" fill="none" aria-hidden="true">
+<defs><radialGradient id="glow"><stop stop-color="#97e6e1" stop-opacity=".34"/><stop offset="1" stop-color="#97e6e1" stop-opacity="0"/></radialGradient></defs>
+<g stroke="currentColor" stroke-width=".7">
+<ellipse cx="600" cy="300" rx="536" ry="273" stroke-dasharray="3 8" opacity=".45"/>
+<ellipse cx="600" cy="300" rx="565" ry="214" transform="rotate(-17,600,300)" opacity=".32"/>
+<ellipse cx="600" cy="300" rx="565" ry="214" transform="rotate(17,600,300)" opacity=".24"/>
+<path d="M10 300H1190M600 0V600" stroke-dasharray="1 6" opacity=".48"/>
+<path d="M258 150H367L414 197H492M942 150H833L786 197H708M258 450H367L414 403H492M942 450H833L786 403H708" opacity=".96"/>
+</g><path class="pulse" d="M258 150H367L414 197H492M942 150H833L786 197H708M258 450H367L414 403H492M942 450H833L786 403H708"/><g id="dots"></g>
+</svg>
+<div class="axis wrap">
+<section class="hero" id="home">
+<div class="reticle" aria-hidden="true"><canvas id="orbit-globe" width="760" height="570"></canvas>
+<svg viewBox="0 0 196 126" fill="none" stroke="currentColor"><circle cx="98" cy="63" r="49" opacity=".65" stroke-dasharray="2 5"/>
+<ellipse cx="98" cy="63" rx="79" ry="22" transform="rotate(-21 98 63)" opacity=".64"/>
+<path d="M98 2v8m0 106v8M20 63h20m116 0h20" opacity=".7"/><circle cx="38" cy="72" r="2.5" fill="#a2f2dd"/><circle cx="170" cy="35" r="2" fill="#eaca89"/></svg>
+<img src="/assets/project-art/profile-data-observatories.webp" alt="" width="76" height="76">
+</div>
+<button id="back" hidden></button>
+<div class="kicker" id="origin">Independent data systems</div>
+<h1 tabindex="-1"><span>Data</span> <span>Observatories</span></h1>
+<p id="lead">Explore a question. Follow the data. Check the source.</p>
+<a class="living-earth-link" href="/orbit/?lang=en">ORBIT · Living Earth <span aria-hidden="true">↗</span></a>
+<div id="lab-row"><button id="data-open" type="button" aria-haspopup="dialog">Data</button><a id="labs-cta" data-labs href="/experiments/">Experiments</a></div><form id="search" role="search" autocomplete="off">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="query" aria-label="Search projects, notes and sources" maxlength="120" placeholder="Search" enterkeyhint="search">
+<button id="clear" type="button" hidden>×</button><button id="submit" aria-label="Search" type="submit"></button>
+</form>
+<div id="coordinates"></div><button type="button" id="orbit-motion" hidden></button>
+<label id="visit"><input type="checkbox" id="direct"><span id="visit-desc"></span></label></section>
+<section id="overview" aria-labelledby="overview-title"><h2 id="overview-title">Explore by topic</h2><div id="clusters"><div class="group fallback"><strong>Global intelligence</strong><a href="/monitor/">Disaster Monitor</a><a href="/nexus/">Global Conflict Nexus</a><a href="/internet/">Fragile Internet Earth</a><a href="/cyber-observatory/">Cyber Observatory</a><a href="/commissions/signal-observatory/">Signal Observatory</a></div><div class="group fallback"><strong>Systems</strong><a href="/orbit/?lang=en">ORBIT · Living Earth</a><a href="/climate/">Climate &amp; Earth Systems</a><a href="/machine-room/">The Machine Room</a><a href="/energy/">Power &amp; Energy</a><a href="/health/">One Health</a><a href="/hfo/">Humanity Futures</a></div><div class="group fallback"><strong>Regions</strong><a href="/regions/mauritius/">Mauritius</a><a href="/regions/riehen/">Riehen</a><a href="/commissions/bristol-climate/">Bristol &amp; South England</a></div><div class="group fallback"><strong>Methods &amp; tools</strong><a href="/recherche/">Research Compass</a><a href="/redcap-studio/">REDCap Form Studio</a><a href="/orbit-spatial-lab/?lang=en">ORBIT Spatial Lab</a><a href="/mobile-follow-up/">Mobile Follow-up</a><a href="/commissions/evidence-court/">The Evidence Court</a><a href="/ic-tprm/">Third-Party Assurance</a><a href="/agent-governance/">Agent Governance Lab</a><a href="/agent-governance/control-lost/">Intelligence &amp; Autonomy</a><a href="/commissions/neural-network-lab/">Neural Network, Live</a><a href="/denkwerkstatt/">Denkwerkstatt</a><a href="/hologram/?lang=en">Lorenz / Hologram</a><a href="/faden/?lang=en">Silk flight</a><a href="/druck/?lang=en">Counterpressure</a><a href="/rhy/?lang=en">By the Rhine</a><a href="/pfalz/?lang=en">The guardian</a><a href="/sog/?lang=en">Free fall</a><a href="/bruch/?lang=en">Fault line</a><a href="/unwatched/?lang=en">Unwatched</a><a href="/ct/?lang=en">One point, three planes</a><a href="/hochwasser/?lang=en">High Water</a><a href="/phantom/?lang=en">PHANTOM · Live 360°</a><a href="/aether/?lang=en">AETHER</a><a href="/riehen-2200/?lang=en">Riehen 2100</a><a href="/weltenbauer/?lang=en">Worldbuilder</a><a href="/silizium/?lang=en">Silicon</a><a href="/tools/spirometrie.html?lang=en">3D spirometry</a><a href="/tools/asthma-kohorte.html?lang=en">3D asthma cohorts</a><a href="/letztes-licht/?lang=en">Last Light</a><a href="/zero-g-glass-museum/?lang=en">Zero-G Glass Museum</a><a href="/forest/?lang=en">Understory</a><a href="/tools/klangpause/">Klangpause</a><a href="/tools/#raumfenster">Raumfenster</a></div></div></section>
+</div></div>
+<section id="projects" class="wrap" aria-labelledby="way-title" hidden>
+<button id="way-back" type="button"></button>
+<div class="way-top">
+<h1 id="way-title" tabindex="-1"></h1>
+<form role="search" id="way-search">
+<button type="submit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg><span id="way-open" class="sr"></span></button>
+<input id="way-query" type="search" maxlength="120" autocomplete="off" enterkeyhint="search">
+<button id="way-clear" type="button" hidden>×</button>
+</form>
+</div>
+<div id="way-nav" role="group"></div>
+<div id="way-kinds" role="group" hidden></div>
+<div id="way-results">
+<div id="way-focus"></div>
+<div><div id="way-count"></div><div id="way-rows"></div></div>
+</div>
+<div id="way-found" hidden></div>
+</section>
+
+<div role="status" aria-live="polite" class="sr" id="status"></div>
+<div class="sf-front" lang="en"><section class="sf sf-refs" id="referenzen"><small class="sf-label">Selected work</small><div class="sf-line"><h2>Three questions, three projects</h2></div><div class="sf-cases"><article class="sf-case"><a href="/regions/riehen/?lang=en" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/regions/riehen/field-atlas/now.webp" alt=""><span>© swisstopo · Basel-Stadt data</span></a>
+  <small class="sf-label">Independent project · Local atlas</small><h3><a href="/regions/riehen/?lang=en">Riehen</a></h3><p>How has the village changed since 1946?</p>
+  <details><summary>Inside the project</summary><p>Compare aerial images of the same place, then explore the canopy maps to see where trees cover the ground.</p></details>
+  <a href="/regions/riehen/?lang=en" class="sf-deep">Open atlas <span aria-hidden="true">↗</span></a></article><article class="sf-case"><a href="/commissions/bristol-climate/case-study/?read=en" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/assets/project-art/post-10-bristol-climate.webp" alt=""><span>Southern England · Illustration</span></a>
+  <small class="sf-label">Client work · Climate and geology</small><h3><a href="/commissions/bristol-climate/case-study/?read=en">Bristol</a></h3><p>How far back can we compare rainfall and river flow?</p>
+  <details><summary>Inside the project</summary><p>Regional temperatures go back to 1659. Measurements on the River Frome start in 1961. The case study shows which periods can be compared.</p></details>
+  <a href="/commissions/bristol-climate/case-study/?read=en" class="sf-deep">Read the case study <span aria-hidden="true">↗</span></a></article><article class="sf-case"><a href="/orbit-spatial-lab/?lang=en" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/orbit-spatial-lab/Lunge-Volumen.png" alt=""><span>Sample data · For research only</span></a>
+  <small class="sf-label">Research prototype · XREAL</small><h3><a href="/orbit-spatial-lab/?lang=en">ORBIT Spatial Lab</a></h3><p>What changes between visits?</p>
+  <details><summary>Inside the project</summary><p>A prototype for Beam Pro puts breathing curves side by side in space. Explore individual data points and CT slices using sample data.</p></details>
+  <a href="/orbit-spatial-lab/?lang=en" class="sf-deep">View prototype <span aria-hidden="true">↗</span></a></article></div></section><aside class="sf sf-blick"><div><small class="sf-label">Blickraum &nbsp; / &nbsp; Windows x64</small><h2>One window to read, three to work</h2><p>Use Blickraum to place up to three windows side by side on your XREAL glasses. Centre one window when you want to read.</p></div><div class="sf-download"><a class="sf-action sf-main" href="https://apps.microsoft.com/detail/9P5LF8LTH8XP">Free on Microsoft Store <span aria-hidden="true">↗</span></a><a href="https://github.com/sebastiengeorgesspiess-source/Blickraum/releases/tag/android-v0.1.0">Beam Pro · Android preview on GitHub ↗</a></div></aside></div><div class="sf-front" lang="de"><section class="sf sf-refs" id="weitere-arbeiten"><small class="sf-label">Ausgewählte Arbeiten</small><div class="sf-line"><h2>Drei Fragen, drei Projekte</h2></div><div class="sf-cases"><article class="sf-case"><a href="/regions/riehen/?lang=de" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/regions/riehen/field-atlas/now.webp" alt=""><span>© swisstopo · Daten Basel-Stadt</span></a>
+  <small class="sf-label">Eigenes Projekt · Ortsatlas</small><h3><a href="/regions/riehen/?lang=de">Riehen</a></h3><p>Wo hat sich das Dorf seit 1946 verändert?</p>
+  <details><summary>Einblick</summary><p>Vergleichen Sie zwei Luftbilder am gleichen Ort. Wechseln Sie dann zu den Baumkronen und prüfen Sie, wie viel Fläche sie in Ihrem Quartier bedecken.</p></details>
+  <a href="/regions/riehen/?lang=de" class="sf-deep">Zum Ortsatlas <span aria-hidden="true">↗</span></a></article><article class="sf-case"><a href="/commissions/bristol-climate/case-study/?read=de" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/assets/project-art/post-10-bristol-climate.webp" alt=""><span>Südengland · Illustration</span></a>
+  <small class="sf-label">Auftragsarbeit · Klima und Geologie</small><h3><a href="/commissions/bristol-climate/case-study/?read=de">Bristol</a></h3><p>Wie reagieren die Flüsse rund um Bristol auf Regen?</p>
+  <details><summary>Einblick</summary><p>Die regionale Temperaturreihe beginnt 1659, die Messungen am Fluss Frome erst 1961. Die Fallstudie zeigt, welche Zeiträume sich tatsächlich vergleichen lassen.</p></details>
+  <a href="/commissions/bristol-climate/case-study/?read=de" class="sf-deep">Fallstudie lesen <span aria-hidden="true">↗</span></a></article><article class="sf-case"><a href="/orbit-spatial-lab/?lang=de" class="sf-photo" tabindex="-1" aria-hidden="true"><img loading="lazy" width="800" height="480" src="/orbit-spatial-lab/Lunge-Volumen.png" alt=""><span>Beispieldaten · Keine Diagnostik</span></a>
+  <small class="sf-label">Forschungsprototyp · XREAL</small><h3><a href="/orbit-spatial-lab/?lang=de">ORBIT Spatial Lab</a></h3><p>Was ändert sich von einer Visite zur nächsten?</p>
+  <details><summary>Einblick</summary><p>Ein Prototyp für den Beam Pro stellt Atemkurven räumlich gegenüber. Mit Beispieldaten lassen sich einzelne Messpunkte und CT-Schichten erkunden.</p></details>
+  <a href="/orbit-spatial-lab/?lang=de" class="sf-deep">Prototyp ansehen <span aria-hidden="true">↗</span></a></article></div></section><aside class="sf sf-blick"><div><small class="sf-label">Blickraum &nbsp; / &nbsp; Windows x64</small><h2>Ein Fenster zum Lesen, drei zum Arbeiten</h2><p>Mit Blickraum platzieren Sie bis zu drei Fenster nebeneinander auf Ihrer XREAL-Brille. Zum Lesen rücken Sie eines davon in die Mitte.</p></div><div class="sf-download"><a class="sf-action sf-main" href="https://apps.microsoft.com/detail/9P5LF8LTH8XP">Gratis im Microsoft Store <span aria-hidden="true">↗</span></a><a href="https://github.com/sebastiengeorgesspiess-source/Blickraum/releases/tag/android-v0.1.0">Beam Pro · Android-Vorschau auf GitHub ↗</a></div></aside></div><section id="memo95" aria-label="Family stories"><a href="/familiengeschichten/"><i aria-hidden="true"></i><div><small>FAMILY STORIES &nbsp; / &nbsp; NANCY · 1923–1942</small><h2>18 April</h2><p>Albert and Georges Vurpillot share a birthday. Four days after they celebrate in April 1942, Albert is arrested in Nancy. His calendar records what follows.</p><b>Watch in German &nbsp; ↗</b></div></a></section></main>
+<footer><div class="wrap">
+<div id="directions"></div>
+<div class="bottom"><span id="signature"></span><div id="legal"><a href="/research/">Sources</a><a href="/privacy/">Privacy</a><a href="/impressum.html">Legal</a></div></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,104 @@
+/* Extend the existing four project groups with one explorable data reading each. */
+.orb-reading{display:none}
+.vC.overview .group .orb-reading{
+ display:grid;position:relative;isolation:isolate;width:100%;text-align:left;
+ grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;
+ gap:3px 10px;align-items:center;padding:11px 0 14px;
+ color:var(--tone);border-top:1px solid rgba(var(--wash),.21);
+ font-family:"Segoe UI",Arial,sans-serif;text-transform:none;letter-spacing:normal;
+}
+.orb-reading:before{position:absolute;content:"";inset:2px -7px;z-index:-1;border-radius:3px;opacity:0;background:linear-gradient(105deg,rgba(var(--wash),.095),rgba(var(--wash),.028));transition:opacity .24s}
+.orb-reading:is(:hover,:focus-visible):before{opacity:1}
+.orb-reading:focus-visible{outline:2px solid var(--tone);outline-offset:3px}
+.orb-reading .orb-number{display:flex;flex-direction:column;gap:4px}
+.orb-reading b{width:fit-content;white-space:nowrap;font:500 clamp(30px,2.95vw,48px)/1 Georgia,serif;letter-spacing:-.044em;font-variant-numeric:lining-nums}
+.orb-reading b:after{content:"↗";display:inline-block;vertical-align:top;font:400 15px/1.2 Arial,sans-serif;margin:.18em 0 0 .45em;opacity:.85;transition:transform .24s}
+.orb-reading:hover b:after{transform:translate(2px,-2px)}
+#data-view .dv-source:has(a+a){display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+#data-view .dv-source:has(a+a)>span{flex-basis:100%}
+#data-view .dv-source a{display:inline-block}
+.vC.overview .orb-reading canvas{image-rendering:auto}
+.orb-reading .orb-label{font:500 clamp(13px,1vw,16px)/1.3 "Segoe UI",Arial,sans-serif;color:#e0ecf4}
+.orb-reading time{font:500 clamp(10.5px,.8vw,13px)/1.4 var(--mono);letter-spacing:0;color:#a7bdc9;font-variant-numeric:tabular-nums;max-width:16.7em}
+.orb-reading canvas{grid-column:2;grid-row:1/3;width:100%;max-width:200px;aspect-ratio:8/3;height:auto;justify-self:end}
+.vC.overview #home h1:focus{outline:none}
+.vC.overview #home h1 span{display:inline-block}
+.vC.overview #home h1{font-kerning:normal}
+.vC.overview #home h1 span+span{white-space:nowrap}
+@media(min-width:941px){
+ .vC.overview .axis{padding-block:clamp(20px,3.2vh,48px)}
+ .vC.overview .group{padding-block:clamp(10px,1.5vh,19px)}
+ .vC.overview .choose{padding-block:4px 15px}
+ .vC.overview .group .orb-reading{padding-block:clamp(8px,1.6vh,18px)}
+}
+@media(min-width:941px) and (max-width:1190px){
+ .vC.overview .group{padding-inline:14px}
+ .vC.overview .group .orb-reading{gap:3px 6px}
+ .vC.overview .group .orb-reading time{font-size:10px}
+ .vC.overview .group .orb-reading .orb-label{font-size:12px}
+}
+@media(max-width:940px){
+ .vC.overview #world .axis{gap:0;padding-block:14px 26px;text-align:center;align-items:center}
+ .vC.overview #world .hero{display:contents}
+ .vC.overview #world .reticle{order:-5;width:min(67vw,32vh,290px);margin:0 auto 6px;isolation:isolate}
+ .vC.overview #world #origin{order:-4;margin:1px auto 0}
+ .vC.overview #world .axis #suggestions{z-index:6}
+ .vC.overview #world #home h1{order:-3;max-width:100%;font-size:clamp(29px,8.9vw,48px);margin:7px auto 12px;line-height:1.02}
+ .vC.overview #world #clusters{order:-2;width:100%;text-align:left}
+ .vC.overview #world #lead{margin:18px auto 8px}
+ .vC.overview #world #search{width:min(100%,420px);margin-top:14px}
+ .vC.overview #world #coordinates{margin:16px auto 0}
+ .vC.overview #world .group{min-width:0}
+ .vC.overview #world #orbit-motion{margin:0 auto}
+ .vC.overview #world #lab-row{justify-content:center}
+}
+@media(max-width:760px){
+ .vC.overview #world #clusters{gap:9px}
+ .vC.overview #world .group{padding:0 15px}
+ .vC.overview #world .group .choose{min-height:55px;padding:7px 0;gap:11px}
+ .vC.overview #world .choose .graphic{width:36px}
+ .vC.overview #world .choose .eyebrow{font-size:9.5px}
+ .vC.overview #world .groupcopy strong{font-size:clamp(16px,4.42vw,19px);margin-top:3px}
+ .vC.overview #world .group .shortcuts{display:none}
+ .vC.overview #world .group .orb-reading{padding:7px 0 9px;gap:1px 7px;grid-template-columns:minmax(0,1fr) 31%}
+ .orb-reading .orb-number{flex-direction:row;align-items:center;gap:8px}
+ .orb-reading b{font-size:clamp(23px,6.2vw,29px)}
+ .orb-reading b:after{font-size:11px;margin-left:3px}
+ @media(max-width:370px){.orb-reading b:after{display:none}}
+ .orb-reading .orb-label{font-size:clamp(12px,3vw,14px);line-height:1.15}
+ .orb-reading time{font-size:10.5px;max-width:none}
+ .orb-reading canvas{max-width:130px}
+}
+@media(max-width:370px){
+ .vC.overview #world .group{padding-inline:10px}
+ .vC.overview #world .group .orb-reading{grid-template-columns:minmax(0,1fr) 26%}
+ .vC.overview #world .group .choose{gap:7px}
+ .vC.overview #world .choose .graphic{width:28px}
+ .orb-reading .orb-number{gap:5px}
+}
+@media(min-width:941px) and (max-height:890px){
+ .vC.overview #world .axis{padding-block:19px;row-gap:17px}
+ .vC.overview #world .reticle{width:min(100%,40vh);margin-bottom:6px}
+ .vC.overview #home h1{font-size:clamp(42px,6.65vh,59px);margin:8px auto 10px}
+ .vC.overview #world #search{margin-top:11px}
+ .vC.overview #world #coordinates{margin-top:10px}
+ .vC.overview #world .choose{padding:3px 0 11px}
+ .vC.overview #world .group .orb-reading{padding-block:9px}
+ .vC.overview #world .direct{min-height:39px}
+}
+/* Film and original home share real, in-place DOM elements throughout the reveal. */
+.orbit-in .vC.overview #home h1{opacity:var(--word-in,0)}
+.orbit-in .vC.overview #world .reticle{opacity:var(--globe-in,0);transform:scale(var(--globe-size,1));will-change:transform,opacity}
+.orbit-in .vC.overview #world .group{opacity:var(--card-in,0);transform:translate3d(0,var(--card-dy,0),0);will-change:transform,opacity}
+.orbit-in .vC.overview #world .group .orb-reading canvas{clip-path:inset(0 var(--trace-cut,0%) 0 0)}
+.orbit-in .vC.overview #world .group .shortcuts{opacity:var(--link-in,0)}
+.orbit-in .vC.overview :is(header,#world .paths,#home>:not(.reticle,h1)){opacity:var(--rest-in,0)}
+.orbit-in .vC.overview #home #origin{opacity:var(--tag-in,0)}
+.orbit-in .vC.overview #home .reticle{transform-origin:50% 50%}
+@media(prefers-reduced-motion:reduce){.orb-reading:before{transition:none}}
+@media(max-width:430px){
+ .vC .mast .right,.vC #menu{flex:none}
+ .vC #menu{white-space:nowrap;overflow-wrap:normal}
+ .vC .mast .brand{min-width:0;overflow-wrap:normal;line-height:1.22}
+ .vC .mast .brand img{flex:none}
+}

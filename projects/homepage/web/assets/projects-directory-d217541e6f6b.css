@@ -1,0 +1,89 @@
+@font-face{font-family:WayLiterata;src:url('/assets/literata-400-normal-a60c193b5576.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+body.way-active{background:radial-gradient(ellipse 76vw 74vh at 10% 4%,#112a3c,transparent 83%),#06111b;color:#eef5fb}
+.way-active #home,.way-active #world,.way-active #memo95,.way-active #play-basel{display:none!important}
+body.way-active main{display:block;background:none}
+body.way-active #projects{--accent:#a3f2db;--pale:#b9cfdd;--rule:#314455;--stamp:12px/1.5 ui-monospace,Consolas,monospace;padding:18px 0 52px;width:min(1190px,91%);margin:auto;display:block;max-width:none;font:16px/1.5 system-ui,sans-serif;text-align:left;outline:none}
+#projects [hidden]{display:none!important}
+#projects :is(a,button,input){font:inherit;color:inherit;letter-spacing:inherit;text-decoration:none}
+#projects :is(a,button){cursor:pointer}
+#projects :is(a,button,input):focus-visible{outline:2px solid #ffcd88;outline-offset:3px}
+#projects :is(h1,h2,h3,p){text-align:left;max-width:none;margin:0;padding:0;color:#f2f7fc;letter-spacing:normal}
+#projects svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;flex:none}
+#projects #way-back{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:560;color:var(--accent);min-height:42px}
+.way-top,#way-nav,#way-kinds,.way-links,.way-entry,#way-search{display:flex;align-items:center}
+.way-top{justify-content:space-between;gap:18px;margin:14px 0 24px}
+#projects #way-title,#projects #way-focus h2{font:400 clamp(36px,4.1vw,58px)/1.15 WayLiterata,Georgia,serif;letter-spacing:-.04em;text-wrap:balance;outline:0}
+#way-search{border:1px solid #48647a;border-radius:7px;background:#081623;width:min(360px,41%);padding:0 3px;flex:none;color:var(--pale)}
+#way-search:focus-within{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#projects #way-search button{width:43px;height:48px;display:grid;place-items:center;flex:none}
+#projects #way-search svg{width:22px;height:22px}
+#projects #way-clear{font-size:23px}
+#projects #way-query{min-width:0;width:100%;padding:12px 0;outline:0;color:#f1f8fa;border:0;background:none;font-size:16px}
+#way-query::-webkit-search-cancel-button{display:none}
+#way-query::placeholder{color:#afc4d2;opacity:1}
+#way-nav{gap:clamp(17px,2.55vw,38px);border-bottom:1px solid var(--rule);margin-bottom:26px;flex-wrap:wrap}
+#projects #way-nav button{display:flex;align-items:center;gap:9px;border-bottom:3px solid transparent;min-height:50px;font-weight:560;color:#c5d5e2;text-align:left;line-height:1.3;padding:9px 0}
+#projects #way-nav button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+#projects #way-nav button:hover,#projects #way-kinds button:hover,#projects .way-hit:hover{color:var(--accent)}
+#way-nav button span+span{display:none}
+#way-nav button:last-child{margin-left:auto}
+#projects #way-nav svg{width:26px;height:21px}
+#way-kinds{flex-wrap:wrap;gap:7px 12px;margin:-7px 0 24px}
+#projects #way-kinds button{border:1px solid #41596b;padding:8px 14px;border-radius:5px;min-height:42px;color:#d7e4eb;font:560 15px/1.3 system-ui,sans-serif}
+#projects #way-kinds button[aria-pressed=true]{color:#9ef2db;background:#122f34;border-color:#83d8c2}
+#way-results{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(26px,4vw,68px);align-items:start}
+#way-focus img{width:100%;height:auto;aspect-ratio:1.7;object-fit:cover;border-radius:7px;display:block;background:#102536}
+#way-focus:is([data-type='0'],[data-type='1'],[data-type='4']) img{object-position:50% 23%}
+#way-focus small,#way-count{display:block;color:#f8c380;font:var(--stamp);text-transform:uppercase;letter-spacing:.105em}
+#way-count{color:#9ddbd6;margin:1px 0 17px}
+#way-focus small{margin-top:22px}
+#projects #way-focus h2{font-size:clamp(30px,3vw,42px);margin:8px 0 13px}
+#projects p{color:var(--pale);text-wrap:pretty;max-width:54ch;line-height:1.54}
+#projects .way-action{margin-top:20px;display:inline-flex;gap:22px;align-items:center;background:var(--accent);color:#081619;font-weight:650;padding:12px 20px;border-radius:5px}
+#projects .way-action:hover{background:#dcfff6}
+.way-entry{gap:16px;align-items:flex-start;border-bottom:1px solid #293c4b;padding:18px 0 16px}
+.way-entry:first-child{padding-top:0}
+.way-entry:last-child{border-bottom:0;padding-bottom:0}
+ .way-entry>span{white-space:nowrap;flex:none;font:13px/2 ui-monospace,Consolas,monospace;color:#91afc3}
+#projects .way-entry h3{font:610 20px/1.3 system-ui,sans-serif;margin-bottom:4px}
+#projects .way-entry p{font-size:15px}
+.way-links{flex-wrap:wrap;gap:0 18px;margin-top:5px}
+#projects .way-link{display:inline-flex;align-items:center;gap:5px;color:#a3e9d9;font-size:15px;font-weight:520;line-height:1.35;min-height:37px;padding:6px 0}
+#projects .way-link svg{width:15px;height:15px}
+#projects :is(.way-link,#way-back):hover{text-decoration:underline;text-underline-offset:4px}
+#projects .way-hit{display:grid;grid-template-columns:20% auto 20px;gap:18px;border-bottom:1px solid var(--rule);align-items:center;min-height:64px;padding:12px 0;font-weight:600}
+#projects .way-hit small{font-size:14px;color:var(--pale);font-weight:400}
+#projects #way-found h2{margin:0 0 20px;font-size:22px}
+@media(min-width:901px) and (min-height:790px){#way-focus{position:sticky;top:20px}}
+@media(max-width:1060px){#way-nav button span+span{display:block}#way-nav button span:first-child{display:none}}
+@media(max-width:900px){#way-nav{gap:20px}.way-entry{gap:9px}.way-entry>span{display:none}#projects #way-kinds button{font-size:14px;padding-inline:11px}}
+@media(max-width:740px){
+ body.way-active #projects{padding:8px 0 30px}
+ .way-top{display:block;margin:6px 0 9px}
+ #projects #way-title{clip-path:none;position:static;height:auto;width:auto;overflow:visible;font-size:clamp(27px,8.3vw,39px)}
+ #way-search{width:100%;margin-top:15px}
+ #projects #way-search button{height:44px}
+ #projects #way-query{padding-block:10px}
+ #way-nav{gap:0 14px;margin-bottom:19px}
+ #projects #way-nav button{min-height:44px;font-size:15px}
+ #way-results{display:flex;flex-direction:column;gap:0}
+ #way-results>div{width:100%}
+ #way-focus{position:static;margin-bottom:22px;border-bottom:1px solid var(--rule);padding-bottom:21px}
+ #way-focus img{aspect-ratio:2.3}
+ #way-focus small{margin-top:15px}
+ #projects #way-focus h2{font-size:clamp(25px,6.9vw,32px);margin:6px 0 9px;text-wrap:pretty}
+ #projects .way-action{margin-top:14px;padding:10px 16px;min-height:44px}
+ .way-entry>span{display:block}
+ #projects .way-link{min-height:44px}
+ #projects .way-hit{grid-template-columns:1fr 20px;gap:4px 12px}
+ .way-hit small{grid-column:1/-1}
+ #projects #way-kinds{display:grid;grid-template-columns:auto auto;gap:7px;margin-bottom:16px}
+ #projects #way-kinds button{font-size:14px;text-align:center;min-height:44px;padding:7px 6px}
+}
+@media(max-width:560px){
+ #way-nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 8px}
+ #projects #way-nav button{font-size:clamp(13px,3.7vw,16px)}
+ #way-nav button:last-child{margin-left:0;justify-self:start;grid-column:1/-1}
+}
+@media(max-width:370px){#way-nav{grid-template-columns:auto auto}#projects #way-nav button{font-size:15px}#projects #way-kinds button{font-size:13px}}
+

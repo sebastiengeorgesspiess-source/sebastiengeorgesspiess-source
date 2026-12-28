@@ -1,0 +1,4 @@
+body .living-earth-link{display:none}
+body.overview #world .living-earth-link,body.overview .living-earth-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;position:relative;z-index:2;padding:8px 17px;margin:0 auto 12px;border:1px solid #70d8ca88;border-radius:40px;background:#092333eb;color:#adfff0;text-decoration:none;font:600 14px/1.45 "Segoe UI",sans-serif;letter-spacing:.04em}
+body.overview .living-earth-link::before{content:"";width:15px;height:15px;border-radius:50%;border:1px solid #9fffee;background:radial-gradient(circle at 28% 30%,#befff5,#208595 38%,#08192a 72%);box-shadow:0 0 13px #47efeb80}
+body.overview .living-earth-link:is(:hover,:focus-visible){outline:2px solid #a4ffec;outline-offset:3px}

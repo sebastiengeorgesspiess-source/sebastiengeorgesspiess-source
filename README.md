@@ -4,6 +4,12 @@ I build data observatories and practical tools for research teams in Switzerland
 
 [Website](https://sebastienspiess.ch/) · [Research index](https://sebastienspiess.ch/research/) · [Methods & tools](https://sebastienspiess.ch/collections/methods/) · [Contact](https://sebastienspiess.ch/contact/)
 
+## From a Basel tram to a world of data
+
+[Watch the introduction](https://sebastienspiess.ch/?film=preview) · [Open the globe](https://sebastienspiess.ch/?film=0) · [Auf Deutsch](https://sebastienspiess.ch/de/?film=preview) · [How it works and source code](projects/homepage/)
+
+Follow a tram across the Rhine in Basel. As the camera pulls back, four trails of light lead to the charts around the globe. Select a chart to explore earthquakes worldwide, Swiss grid load, trees in Riehen or the sources in Research Compass. Each chart shows the date of its own data.
+
 ## Observatories
 
 | Live project | What to explore | Source |
