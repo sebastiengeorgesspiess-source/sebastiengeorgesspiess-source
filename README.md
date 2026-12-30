@@ -10,6 +10,12 @@ I build data observatories and practical tools for research teams in Switzerland
 
 Follow a tram across the Rhine in Basel. As the camera pulls back, four trails of light lead to the charts around the globe. Select a chart to explore earthquakes worldwide, Swiss grid load, trees in Riehen or the sources in Research Compass. Each chart shows the date of its own data.
 
+## Field trips
+
+[Explore 13 interactive expeditions](https://sebastienspiess.ch/reise/?lang=en#earth) · [Deutsch](https://sebastienspiess.ch/reise/?lang=de#earth)
+
+Follow Cyclone Belal past [Mauritius](https://sebastienspiess.ch/reise/?lang=en#belal) or [listen to signals recorded under the sea](https://sebastienspiess.ch/reise/?lang=en#sound). In [Svalbard](https://sebastienspiess.ch/regions/spitzbergen/?lang=en#climate), move through the polar year and compare the changing daylight with the temperature record.
+
 ## Observatories
 
 | Live project | What to explore | Source |
@@ -41,7 +47,7 @@ Follow a tram across the Rhine in Basel. As the camera pulls back, four trails o
 - [Bot Observatory](https://sebastienspiess.ch/bot-observatory/) shows aggregate observations from this site. A request alone cannot establish a person's intent.
 - [Riehen local atlas](https://sebastienspiess.ch/regions/riehen/?lang=en#outlook) pairs a 1946 aerial photograph with recent imagery. Explore [tree cover in Niederholz](https://sebastienspiess.ch/regions/riehen/?lang=en&atlas=trees&ort=niederholz&jahr=2021#outlook), river observations and population trends. [Atlas source and methods](projects/riehen/) · [Deutsche Ansicht](https://sebastienspiess.ch/regions/riehen/?lang=de#outlook).
 
-[Riehen 2200](https://sebastienspiess.ch/riehen-2200/?lang=en) is a speculative 3D walk through the same landscape. The [map notes](https://sebastienspiess.ch/riehen-2200/sources.html) distinguish surveyed terrain from imagined streetscapes.
+[Riehen 2100](https://sebastienspiess.ch/riehen-2200/?lang=en) imagines a future for the village in a short film and photo gallery. [Compare the aerial images and tree canopy maps](https://sebastienspiess.ch/reise/?lang=en#riehen) to see how it has already changed.
 
 ## XREAL One Pro
 
@@ -49,15 +55,15 @@ Follow a tram across the Rhine in Basel. As the camera pulls back, four trails o
 
 [Explore the 3D collection](https://sebastienspiess.ch/xreal/) · [Deutsche Übersicht](https://sebastienspiess.ch/de/xreal/) · [Page source and local preview](projects/xreal/)
 
-**[Start the 22-scene Half-SBS tour](https://sebastienspiess.ch/xreal/tour/?lang=en)** · [Rundlauf auf Deutsch](https://sebastienspiess.ch/xreal/tour/?lang=de)
+**[Start the 24-scene Half-SBS tour](https://sebastienspiess.ch/xreal/tour/?lang=en)** · [Rundlauf auf Deutsch](https://sebastienspiess.ch/xreal/tour/?lang=de)
 
-Explore a supernova, follow a path through a forest or compare lung function curves. Swipe or use the left and right arrow keys to move between scenes. A remote with previous and next track buttons works too. The tour stays on each scene until you move on.
+Explore a supernova, follow a path through a forest or watch a lighthouse emerge in the distance. Swipe or use the left and right arrow keys to move between scenes. A remote with previous and next track buttons works too. The tour stays on each scene until you move on.
 
 Match the glasses to Half-SBS. Press `1` to view in mono on a regular screen and `2` to return to Half-SBS. [Setup guide](https://sebastienspiess.ch/xreal/#setup) · [Chandra data and methods](projects/last-light/)
 
 ### Beam Pro projects
 
-[ORBIT Spatial Lab](https://sebastienspiess.ch/orbit-spatial-lab/?lang=en) is a lung research prototype. The public gallery shows eight screenshots. The Android app remains private.
+[ORBIT Spatial Lab](https://sebastienspiess.ch/orbit-spatial-lab/?lang=en) is a lung research prototype. [Explore the breathing cycle and CT slices](https://sebastienspiess.ch/reise/?lang=en#lung) in a browser demonstration using public example data. The Android app remains private.
 
 [Raumfenster](https://github.com/sebastiengeorgesspiess-source/raumfenster) explores offline spatial scenes. Display output is still experimental. [Eye Lab](https://github.com/sebastiengeorgesspiess-source/raumfenster/tree/main/EyeLab) is a separate Unity prototype for a movable display and an optional camera preview. Both include setup notes in German.
 
