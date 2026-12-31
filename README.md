@@ -4,6 +4,10 @@ I build data observatories and practical tools for research teams in Switzerland
 
 [Website](https://sebastienspiess.ch/) · [Research index](https://sebastienspiess.ch/research/) · [Methods & tools](https://sebastienspiess.ch/collections/methods/) · [Contact](https://sebastienspiess.ch/contact/)
 
+**Find a project** · [English](https://sebastienspiess.ch/projects/) · [Deutsch](https://sebastienspiess.ch/de/projekte/) · [Interactive experiments](https://sebastienspiess.ch/projects/#experiments)
+
+Browse 80 projects, articles and tools by topic. Pick a starting point or search for something specific, such as satellites, earthquakes or Riehen.
+
 ## From a Basel tram to a world of data
 
 [Watch the introduction](https://sebastienspiess.ch/?film=preview) · [Open the globe](https://sebastienspiess.ch/?film=0) · [Auf Deutsch](https://sebastienspiess.ch/de/?film=preview) · [How it works and source code](projects/homepage/)

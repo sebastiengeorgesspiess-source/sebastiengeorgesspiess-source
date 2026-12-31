@@ -45,3 +45,6 @@ checks = (
 if not all(checks):
     raise SystemExit("Inconsistent fallback data")
 print(f"Verified {len(paths)} source files, two languages, four video references and four datasets.")
+
+from verify_directory import verify_directory
+verify_directory(root, media)
