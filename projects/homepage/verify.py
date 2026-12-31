@@ -9,7 +9,9 @@ here = Path(__file__).resolve().parent
 root = here / "web"
 manifest = json.loads((here / "manifest.json").read_text(encoding="utf-8"))
 source = manifest["source"]
-media = manifest["media"]
+media = {entry["path"]: entry["sha256"] for entry in manifest["media"]}
+if len(media) != len(manifest["media"]) or not all(re.fullmatch(r"[a-f0-9]{64}", digest) for digest in media.values()):
+    raise SystemExit("Invalid or duplicate media entries")
 paths = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
 if paths != set(source) or paths & set(media):
     raise SystemExit("Unexpected file set")

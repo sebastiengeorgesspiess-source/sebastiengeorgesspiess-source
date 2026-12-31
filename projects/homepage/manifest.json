@@ -32,87 +32,330 @@
     "index.html": "639a050c11d8b0828c934a8682e836fe0c45f4cc199165d9fb6e4dcf36cdc637",
     "projects/index.html": "c9a4101f8cc61ff1b12e2ad511f7e9180552e06a1dea043799ff4d92b2304c85"
   },
-  "media": {
-    "aether/cover.webp": "113554c2f25ba11dae4df20653b23477cd0eaf9ea12e176303b0a65940d4de39",
-    "assets/basel-alps-123a3529c9c5.png": "123a3529c9c51c4468b6f5e4d963e6a6b605852312f2572f01bbd594f4bc8bdf",
-    "assets/basel-cloud-dcd39e88010a.webp": "dcd39e88010a2bf982bd81f732cc5ee93684c958578db9d2c3f914b9ff65e651",
-    "assets/basel-dawn-cc92dbef9f25.webp": "cc92dbef9f252b601b76697e8db3d25f7c64f3a0fba47f61fde0a569cf293483",
-    "assets/basel-day-94c33ab06cf4.webp": "94c33ab06cf43fc705d6445cfec46d9c8814e091a34f9e261a929fd301f9b5b3",
-    "assets/basel-hemisphere-2004319c0110.jpg": "2004319c0110a521510cf1b62aeca814a3acb487b7d772df983d41387d998cb1",
-    "assets/basel-night-3bb29a9ae733.webp": "3bb29a9ae73392702924c33aa9b667f778527bb58d9788041acae5fddad1563d",
-    "assets/basel-portrait-04ce9f19cbb4.mp4": "04ce9f19cbb4cbc1177c4d0c509ead3b9db65babff639a01fe0241f11be2002e",
-    "assets/basel-portrait-1379fd38e41d.webm": "1379fd38e41dfaed02127e25e10cd1fdbfb692d6dac21e75930bb6080bfc4494",
-    "assets/basel-portrait-klar-21f7960af39d.jpg": "21f7960af39dc1021684e9d0f3cd760744fc32abdab071e6ffb0a3b35e0c0ebb",
-    "assets/basel-portrait-klar-9cda90095429.mp4": "9cda90095429d50d33ee575abf1ab669de3105de68e3263fd75836c23cce5664",
-    "assets/basel-rhine-06f719c4d6a6.mp4": "06f719c4d6a6d7f7abaf465713fecc47735c998ee3ebcc9656fd14b2993260aa",
-    "assets/basel-rhine-a58823b8e7fb.webm": "a58823b8e7fbc6bdef8319a4be87d6d9f12841f8c76a6611693779d562433e7c",
-    "assets/basel-rhine-klar-671be0240617.mp4": "671be0240617676b67c896499c0db32e6ed693bf0963bfafb925dbd1a4cee1e8",
-    "assets/basel-rhine-klar-82c59c7c814b.jpg": "82c59c7c814b403ea36a8ff38b3a516497b892bfc6cc979ca5586ca4dcf97b1b",
-    "assets/beam-portrait-861435fa023c.mp4": "861435fa023cb4c3ea5a9ddb993fb5e0b1dcc22b0a45204ec4de6dae2308f68e",
-    "assets/beam-rhine-9eb02e237ab1.mp4": "9eb02e237ab1bb8d95c41c5ec624a65d06c931352bb08ae18c08fb67f239e086",
-    "assets/chronique-d62bb0560b14.webp": "d62bb0560b14b70b28a69499197eeb311dd38238edfa039ff223a6d3234c99c3",
-    "assets/cormorant-garamond-600-italic-0b6719b25266.woff2": "0b6719b25266b8f7f0b48e84eb8094db8d243c5b089a5fa48d350bc93f57127b",
-    "assets/cormorant-garamond-600-normal-ae062b6d5ae3.woff2": "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea",
-    "assets/echo38/strings.jpg": "ea04fc3e250d6ca7e489e06f7339ed28f38828d4ee629beb05d1fcb2b68cef7c",
-    "assets/lab-forest-5549f9aa77df.jpg": "5549f9aa77df7322c9fd0f552537102ff0458e8dbbbf068dbcecc8747e5b2457",
-    "assets/lab-hologram-19828e31a75b.jpg": "19828e31a75b727eda447586dcf4f9bf3a1afa84b6e6fd04e2bdf3a0e5835ccd",
-    "assets/lab-letztes-licht-4f0de92d9cd3.jpg": "4f0de92d9cd35b317186adba2262ccbed785f30a9cebee05045176d87bc44d41",
-    "assets/lab-zero-g-glass-museum-38ac67305f8b.jpg": "38ac67305f8b1e76cc3fb54af6c12249774e235442ba9289c8f20c724f3f046f",
-    "assets/literata-400-normal-a60c193b5576.woff2": "a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18",
-    "assets/project-art/home-network-hero-v1.webp": "d5ea5f16e2e02b59cd03d629cfa62cdb7b93c128b3be62130c4bab06ff23d32f",
-    "assets/project-art/intelligence-dimensions-v2.webp": "d001c3a812ef37cabc23d164360b62bc23110c6e1cf0053fffebe9c688a93238",
-    "assets/project-art/loop-v1-640.webp": "33e6c01dfce560230ccd8d0268802213c0c1ddb383be628a7bb7daa709a37207",
-    "assets/project-art/post-01-data-observatories.webp": "5ee40943c9f69f3d70e9f6ab59419d09c64b02745a2a513445fa13847c44ed2a",
-    "assets/project-art/post-02-machine-room.webp": "fc6cf012328b180ab3e62a18281d04718733cf313e7911b37a3a655ffc08f0b1",
-    "assets/project-art/post-03-fragile-internet-earth.webp": "2112c2a1f807679e4e3c531b0c2c9d7f4cbcb733bb94849f3f858c6624e496bf",
-    "assets/project-art/post-04-climate-planetary-change.webp": "5ce84b8c37eb6d7bf552af53889acadf66ae0d605d4832a15a43b7d958a6c37e",
-    "assets/project-art/post-05-mauritius-observatory.webp": "56554bcf9ae486b8bd0c0d74f8f2da29ab835760eafe723bf72a086d9d3e0004",
-    "assets/project-art/post-06-global-command-monitor.webp": "01a0f9b636276d345a1526f7046a73e1300de5a7f1f531a0a450ace4f3a59e56",
-    "assets/project-art/post-07-global-conflict-nexus.webp": "d90f282df127c3d38162a752e21a8a57a4a54eab1299e996d246d7cb21b89046",
-    "assets/project-art/post-08-humanity-futures.webp": "81cb643ce1891b4989426a2fe418b28c95305c1962e07bd3ef6c612966c00c0b",
-    "assets/project-art/post-09-global-health-security.webp": "9ec01c5665128e2090e534cdb3a4d072127cabc47e6ca73df814623cf348fed8",
-    "assets/project-art/post-10-bristol-climate.webp": "24a5735e71def34dfd338194060e2543715b879685487cea3d3053f51648bdc3",
-    "assets/project-art/post-11-cyber-observatory.2e0a6a6f8a.jpg": "2e0a6a6f8a69715b1374102ac0bfb7be5a30f478dbad9e5e11bc284d1cbda7e8",
-    "assets/project-art/power-energy-v1.png": "a3f20f82748668ca51844b0be84a418b6c25fabe6b73852abdf1e9b8f25362e0",
-    "assets/project-art/profile-data-observatories.webp": "1a907939250a6986a6f414c690b86e935d399a98269bd2445bceba0c15dbf80f",
-    "assets/project-nav/16-3c5711778524.webp": "3c5711778524e829a51184ca40490b989a3baa1ba17996b9973c7129f9ba6cfd",
-    "assets/project-nav/27-c31d0df25139.webp": "c31d0df25139028ee3be2ff741913df30cf458de64ac77280b39d47876f24190",
-    "assets/project-nav/29-4aa3a9dacdd7.webp": "4aa3a9dacdd70b0262cc4544056f5f83651794da84ebcb7c71109aa26cf3bdce",
-    "assets/project-nav/38-859beef40412.webp": "859beef40412dd94c19a6eb3b668ea6c05b15ec27927b79384abdbe15e7ad974",
-    "assets/project-nav/8-33242ccf42ae.webp": "33242ccf42ae89018416c3d23127e4fccd573d4b819d77f5eaf180ab99e74437",
-    "assets/share-belal-4002173ed7ad.jpg": "4002173ed7ad876b59c5fe3a1b538010143347d33ee2b75be83c8167dab79787",
-    "assets/share-cohort-14accb23d89d.jpg": "14accb23d89d3835580cdf543be34fad3adf1a5e90c8a190c5e4649e039bd3ec",
-    "assets/share-earth-795c32d79426.jpg": "795c32d794262ba2d795310889d0d4b785b510375dc79dc7b27363c3ef21c09e",
-    "assets/share-lung-14d8f5780cc1.jpg": "14d8f5780cc122ff97fb8134930a2bf364d6b4a0d9b00151e6bb1b69f3372490",
-    "blind-rave/cover.jpg": "d4dd11dd76f1fc0ddd53d2d1629709258a245f30e3a521437b70a2e9d0e3205d",
-    "hochwasser/island.jpg": "904ce488bc3aeb0f1f785d4a1f8444096c802c4dbcf4056ae3247f2b447fdf52",
-    "labor/aperture.webp": "d8379dc715570bcf59af91d35e13dd9ae4ce31194bccaad50c069e5d23862f3b",
-    "labor/flow.webp": "9ba56f021ec1076742d8271d804406125d480736ef4c2aa3652c8adba6444f73",
-    "labor/hopf.webp": "74ed4d12df171ea605d5a37e315a508d4e2196412057714c4ddfc6772bba5a4a",
-    "labor/path.webp": "fc98a92ad13b1592f314cc5a7e3fca8c7fa12842bafff294d382f83fc8d7c7fc",
-    "labor/second.webp": "5a9938847fbfd8e70384e41f545b19cef220b9ee373a76a0625cce16acd5145e",
-    "labor/traffic.webp": "731aa67f80c4358cdf29a6e0bed502a700f01ce9bfe9b1350b00443f82261fb8",
-    "medusa/cover.jpg": "bb9eaf54ef8cb6953ee69756efd7e3b68f9b14ed9ea37b0c3faa9ff9b5b3e894",
-    "orbit-studio/covers/bruch.webp": "3177b3157a131cf07945737bca0f856d27c3a14d95a7c17cfd54223be7bf8d24",
-    "orbit-studio/covers/ct.webp": "5d82356dcb464a0777a1388af12ca57a23f109c73bef0e927188dd7deb7e30ec",
-    "orbit-studio/covers/druck.webp": "66c3a5096ba6c816d947515243367500a712a99acc1abf611a7de39e5104af38",
-    "orbit-studio/covers/faden.webp": "7a49b5ce59232a9451c125412d2268da388da13a1da0047f28dfd55a6e5a0286",
-    "orbit-studio/covers/pfalz.webp": "afad006fa76e5587d4631b982d9fd4a669e184b9b67c1c11a0ef0c7ffaf8f2d3",
-    "orbit-studio/covers/rhy.webp": "659504d86143230209f877c36a9e27efbfc245072a57da9980223e2c09f65fcc",
-    "orbit-studio/covers/sog.webp": "a07b31cdf527660d117c454260b1be61eb4b23eb76eb0e2121238870e8924345",
-    "orbit-studio/covers/unwatched.webp": "0b72f5b187c3d80ae33e820ecf79e2d711b2d7b054674a69d9f451aca2b9f487",
-    "regions/riehen/field-atlas/now.webp": "1f7940fd6cae810879edf41621e8630162c7cfdb3020ab7f7ab8b49176b08d5e",
-    "regions/spitzbergen/ice.jpg": "07d1f4a6127fde7d345cf8b445b6466d893f8cae91d40167c35cfd1cabb3e78b",
-    "regions/spitzbergen/lights.jpg": "84173d086c3aef8370675accfecbfbb05945d470aa1d1f079a8e5e6522609d6a",
-    "riehen-2200/riehen-2100-tram-6-a402adef48e6.jpg": "a402adef48e654daeeba508c8d09e559a03faa1d639a9d9ae88f35c8fd1354ba",
-    "tools/klangpause/cover.jpg": "646ff2246175c80f290a0582fd4fd297ccb6584948e8fba487df9aa61c9e1b6b",
-    "xreal/media/forest.webp": "5d14d3a3f7af769ad6d074e55fdffdee3639e71f67972dfb793a242f7de81218",
-    "xreal/media/glass.webp": "eebc89743c522ca191ae7faeffef68bab72511bd065a04b5c2b5afba5930e05b",
-    "xreal/media/nova.webp": "5e2455f5684f193efe3f789c0245672c5cdd6c23fc42cc0111df29e80a65f655",
-    "xreal/media/one.webp": "87ad237033084e2294caa0836812e9df4d82456e90eff324ad1dfec9e29f5053",
-    "xreal/media/phantom2.webp": "07569a7c1580e63943a07500b74d4990f206d728c3d4ea404a212190add80020",
-    "xreal/media/silicon.webp": "e90b5187ff14b6304b4deca1be4887beae78fe0759989e4a2022c47e3fb6450d",
-    "xreal/media/world.webp": "3345af35eea681329ade6942702e8d0ee8915f81753736e48c0c2f07d1704659",
-    "xreal/media/xray.webp": "0d5df9950ec0b7c6e194d81f7c691fcc892767ca8a0834da93ae38bbf82e034e"
-  }
+  "media": [
+    {
+      "path": "aether/cover.webp",
+      "sha256": "113554c2f25ba11dae4df20653b23477cd0eaf9ea12e176303b0a65940d4de39"
+    },
+    {
+      "path": "assets/basel-alps-123a3529c9c5.png",
+      "sha256": "123a3529c9c51c4468b6f5e4d963e6a6b605852312f2572f01bbd594f4bc8bdf"
+    },
+    {
+      "path": "assets/basel-cloud-dcd39e88010a.webp",
+      "sha256": "dcd39e88010a2bf982bd81f732cc5ee93684c958578db9d2c3f914b9ff65e651"
+    },
+    {
+      "path": "assets/basel-dawn-cc92dbef9f25.webp",
+      "sha256": "cc92dbef9f252b601b76697e8db3d25f7c64f3a0fba47f61fde0a569cf293483"
+    },
+    {
+      "path": "assets/basel-day-94c33ab06cf4.webp",
+      "sha256": "94c33ab06cf43fc705d6445cfec46d9c8814e091a34f9e261a929fd301f9b5b3"
+    },
+    {
+      "path": "assets/basel-hemisphere-2004319c0110.jpg",
+      "sha256": "2004319c0110a521510cf1b62aeca814a3acb487b7d772df983d41387d998cb1"
+    },
+    {
+      "path": "assets/basel-night-3bb29a9ae733.webp",
+      "sha256": "3bb29a9ae73392702924c33aa9b667f778527bb58d9788041acae5fddad1563d"
+    },
+    {
+      "path": "assets/basel-portrait-04ce9f19cbb4.mp4",
+      "sha256": "04ce9f19cbb4cbc1177c4d0c509ead3b9db65babff639a01fe0241f11be2002e"
+    },
+    {
+      "path": "assets/basel-portrait-1379fd38e41d.webm",
+      "sha256": "1379fd38e41dfaed02127e25e10cd1fdbfb692d6dac21e75930bb6080bfc4494"
+    },
+    {
+      "path": "assets/basel-portrait-klar-21f7960af39d.jpg",
+      "sha256": "21f7960af39dc1021684e9d0f3cd760744fc32abdab071e6ffb0a3b35e0c0ebb"
+    },
+    {
+      "path": "assets/basel-portrait-klar-9cda90095429.mp4",
+      "sha256": "9cda90095429d50d33ee575abf1ab669de3105de68e3263fd75836c23cce5664"
+    },
+    {
+      "path": "assets/basel-rhine-06f719c4d6a6.mp4",
+      "sha256": "06f719c4d6a6d7f7abaf465713fecc47735c998ee3ebcc9656fd14b2993260aa"
+    },
+    {
+      "path": "assets/basel-rhine-a58823b8e7fb.webm",
+      "sha256": "a58823b8e7fbc6bdef8319a4be87d6d9f12841f8c76a6611693779d562433e7c"
+    },
+    {
+      "path": "assets/basel-rhine-klar-671be0240617.mp4",
+      "sha256": "671be0240617676b67c896499c0db32e6ed693bf0963bfafb925dbd1a4cee1e8"
+    },
+    {
+      "path": "assets/basel-rhine-klar-82c59c7c814b.jpg",
+      "sha256": "82c59c7c814b403ea36a8ff38b3a516497b892bfc6cc979ca5586ca4dcf97b1b"
+    },
+    {
+      "path": "assets/beam-portrait-861435fa023c.mp4",
+      "sha256": "861435fa023cb4c3ea5a9ddb993fb5e0b1dcc22b0a45204ec4de6dae2308f68e"
+    },
+    {
+      "path": "assets/beam-rhine-9eb02e237ab1.mp4",
+      "sha256": "9eb02e237ab1bb8d95c41c5ec624a65d06c931352bb08ae18c08fb67f239e086"
+    },
+    {
+      "path": "assets/chronique-d62bb0560b14.webp",
+      "sha256": "d62bb0560b14b70b28a69499197eeb311dd38238edfa039ff223a6d3234c99c3"
+    },
+    {
+      "path": "assets/cormorant-garamond-600-italic-0b6719b25266.woff2",
+      "sha256": "0b6719b25266b8f7f0b48e84eb8094db8d243c5b089a5fa48d350bc93f57127b"
+    },
+    {
+      "path": "assets/cormorant-garamond-600-normal-ae062b6d5ae3.woff2",
+      "sha256": "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea"
+    },
+    {
+      "path": "assets/echo38/strings.jpg",
+      "sha256": "ea04fc3e250d6ca7e489e06f7339ed28f38828d4ee629beb05d1fcb2b68cef7c"
+    },
+    {
+      "path": "assets/lab-forest-5549f9aa77df.jpg",
+      "sha256": "5549f9aa77df7322c9fd0f552537102ff0458e8dbbbf068dbcecc8747e5b2457"
+    },
+    {
+      "path": "assets/lab-hologram-19828e31a75b.jpg",
+      "sha256": "19828e31a75b727eda447586dcf4f9bf3a1afa84b6e6fd04e2bdf3a0e5835ccd"
+    },
+    {
+      "path": "assets/lab-letztes-licht-4f0de92d9cd3.jpg",
+      "sha256": "4f0de92d9cd35b317186adba2262ccbed785f30a9cebee05045176d87bc44d41"
+    },
+    {
+      "path": "assets/lab-zero-g-glass-museum-38ac67305f8b.jpg",
+      "sha256": "38ac67305f8b1e76cc3fb54af6c12249774e235442ba9289c8f20c724f3f046f"
+    },
+    {
+      "path": "assets/literata-400-normal-a60c193b5576.woff2",
+      "sha256": "a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18"
+    },
+    {
+      "path": "assets/project-art/home-network-hero-v1.webp",
+      "sha256": "d5ea5f16e2e02b59cd03d629cfa62cdb7b93c128b3be62130c4bab06ff23d32f"
+    },
+    {
+      "path": "assets/project-art/intelligence-dimensions-v2.webp",
+      "sha256": "d001c3a812ef37cabc23d164360b62bc23110c6e1cf0053fffebe9c688a93238"
+    },
+    {
+      "path": "assets/project-art/loop-v1-640.webp",
+      "sha256": "33e6c01dfce560230ccd8d0268802213c0c1ddb383be628a7bb7daa709a37207"
+    },
+    {
+      "path": "assets/project-art/post-01-data-observatories.webp",
+      "sha256": "5ee40943c9f69f3d70e9f6ab59419d09c64b02745a2a513445fa13847c44ed2a"
+    },
+    {
+      "path": "assets/project-art/post-02-machine-room.webp",
+      "sha256": "fc6cf012328b180ab3e62a18281d04718733cf313e7911b37a3a655ffc08f0b1"
+    },
+    {
+      "path": "assets/project-art/post-03-fragile-internet-earth.webp",
+      "sha256": "2112c2a1f807679e4e3c531b0c2c9d7f4cbcb733bb94849f3f858c6624e496bf"
+    },
+    {
+      "path": "assets/project-art/post-04-climate-planetary-change.webp",
+      "sha256": "5ce84b8c37eb6d7bf552af53889acadf66ae0d605d4832a15a43b7d958a6c37e"
+    },
+    {
+      "path": "assets/project-art/post-05-mauritius-observatory.webp",
+      "sha256": "56554bcf9ae486b8bd0c0d74f8f2da29ab835760eafe723bf72a086d9d3e0004"
+    },
+    {
+      "path": "assets/project-art/post-06-global-command-monitor.webp",
+      "sha256": "01a0f9b636276d345a1526f7046a73e1300de5a7f1f531a0a450ace4f3a59e56"
+    },
+    {
+      "path": "assets/project-art/post-07-global-conflict-nexus.webp",
+      "sha256": "d90f282df127c3d38162a752e21a8a57a4a54eab1299e996d246d7cb21b89046"
+    },
+    {
+      "path": "assets/project-art/post-08-humanity-futures.webp",
+      "sha256": "81cb643ce1891b4989426a2fe418b28c95305c1962e07bd3ef6c612966c00c0b"
+    },
+    {
+      "path": "assets/project-art/post-09-global-health-security.webp",
+      "sha256": "9ec01c5665128e2090e534cdb3a4d072127cabc47e6ca73df814623cf348fed8"
+    },
+    {
+      "path": "assets/project-art/post-10-bristol-climate.webp",
+      "sha256": "24a5735e71def34dfd338194060e2543715b879685487cea3d3053f51648bdc3"
+    },
+    {
+      "path": "assets/project-art/post-11-cyber-observatory.2e0a6a6f8a.jpg",
+      "sha256": "2e0a6a6f8a69715b1374102ac0bfb7be5a30f478dbad9e5e11bc284d1cbda7e8"
+    },
+    {
+      "path": "assets/project-art/power-energy-v1.png",
+      "sha256": "a3f20f82748668ca51844b0be84a418b6c25fabe6b73852abdf1e9b8f25362e0"
+    },
+    {
+      "path": "assets/project-art/profile-data-observatories.webp",
+      "sha256": "1a907939250a6986a6f414c690b86e935d399a98269bd2445bceba0c15dbf80f"
+    },
+    {
+      "path": "assets/project-nav/16-3c5711778524.webp",
+      "sha256": "3c5711778524e829a51184ca40490b989a3baa1ba17996b9973c7129f9ba6cfd"
+    },
+    {
+      "path": "assets/project-nav/27-c31d0df25139.webp",
+      "sha256": "c31d0df25139028ee3be2ff741913df30cf458de64ac77280b39d47876f24190"
+    },
+    {
+      "path": "assets/project-nav/29-4aa3a9dacdd7.webp",
+      "sha256": "4aa3a9dacdd70b0262cc4544056f5f83651794da84ebcb7c71109aa26cf3bdce"
+    },
+    {
+      "path": "assets/project-nav/38-859beef40412.webp",
+      "sha256": "859beef40412dd94c19a6eb3b668ea6c05b15ec27927b79384abdbe15e7ad974"
+    },
+    {
+      "path": "assets/project-nav/8-33242ccf42ae.webp",
+      "sha256": "33242ccf42ae89018416c3d23127e4fccd573d4b819d77f5eaf180ab99e74437"
+    },
+    {
+      "path": "assets/share-belal-4002173ed7ad.jpg",
+      "sha256": "4002173ed7ad876b59c5fe3a1b538010143347d33ee2b75be83c8167dab79787"
+    },
+    {
+      "path": "assets/share-cohort-14accb23d89d.jpg",
+      "sha256": "14accb23d89d3835580cdf543be34fad3adf1a5e90c8a190c5e4649e039bd3ec"
+    },
+    {
+      "path": "assets/share-earth-795c32d79426.jpg",
+      "sha256": "795c32d794262ba2d795310889d0d4b785b510375dc79dc7b27363c3ef21c09e"
+    },
+    {
+      "path": "assets/share-lung-14d8f5780cc1.jpg",
+      "sha256": "14d8f5780cc122ff97fb8134930a2bf364d6b4a0d9b00151e6bb1b69f3372490"
+    },
+    {
+      "path": "blind-rave/cover.jpg",
+      "sha256": "d4dd11dd76f1fc0ddd53d2d1629709258a245f30e3a521437b70a2e9d0e3205d"
+    },
+    {
+      "path": "hochwasser/island.jpg",
+      "sha256": "904ce488bc3aeb0f1f785d4a1f8444096c802c4dbcf4056ae3247f2b447fdf52"
+    },
+    {
+      "path": "labor/aperture.webp",
+      "sha256": "d8379dc715570bcf59af91d35e13dd9ae4ce31194bccaad50c069e5d23862f3b"
+    },
+    {
+      "path": "labor/flow.webp",
+      "sha256": "9ba56f021ec1076742d8271d804406125d480736ef4c2aa3652c8adba6444f73"
+    },
+    {
+      "path": "labor/hopf.webp",
+      "sha256": "74ed4d12df171ea605d5a37e315a508d4e2196412057714c4ddfc6772bba5a4a"
+    },
+    {
+      "path": "labor/path.webp",
+      "sha256": "fc98a92ad13b1592f314cc5a7e3fca8c7fa12842bafff294d382f83fc8d7c7fc"
+    },
+    {
+      "path": "labor/second.webp",
+      "sha256": "5a9938847fbfd8e70384e41f545b19cef220b9ee373a76a0625cce16acd5145e"
+    },
+    {
+      "path": "labor/traffic.webp",
+      "sha256": "731aa67f80c4358cdf29a6e0bed502a700f01ce9bfe9b1350b00443f82261fb8"
+    },
+    {
+      "path": "medusa/cover.jpg",
+      "sha256": "bb9eaf54ef8cb6953ee69756efd7e3b68f9b14ed9ea37b0c3faa9ff9b5b3e894"
+    },
+    {
+      "path": "orbit-studio/covers/bruch.webp",
+      "sha256": "3177b3157a131cf07945737bca0f856d27c3a14d95a7c17cfd54223be7bf8d24"
+    },
+    {
+      "path": "orbit-studio/covers/ct.webp",
+      "sha256": "5d82356dcb464a0777a1388af12ca57a23f109c73bef0e927188dd7deb7e30ec"
+    },
+    {
+      "path": "orbit-studio/covers/druck.webp",
+      "sha256": "66c3a5096ba6c816d947515243367500a712a99acc1abf611a7de39e5104af38"
+    },
+    {
+      "path": "orbit-studio/covers/faden.webp",
+      "sha256": "7a49b5ce59232a9451c125412d2268da388da13a1da0047f28dfd55a6e5a0286"
+    },
+    {
+      "path": "orbit-studio/covers/pfalz.webp",
+      "sha256": "afad006fa76e5587d4631b982d9fd4a669e184b9b67c1c11a0ef0c7ffaf8f2d3"
+    },
+    {
+      "path": "orbit-studio/covers/rhy.webp",
+      "sha256": "659504d86143230209f877c36a9e27efbfc245072a57da9980223e2c09f65fcc"
+    },
+    {
+      "path": "orbit-studio/covers/sog.webp",
+      "sha256": "a07b31cdf527660d117c454260b1be61eb4b23eb76eb0e2121238870e8924345"
+    },
+    {
+      "path": "orbit-studio/covers/unwatched.webp",
+      "sha256": "0b72f5b187c3d80ae33e820ecf79e2d711b2d7b054674a69d9f451aca2b9f487"
+    },
+    {
+      "path": "regions/riehen/field-atlas/now.webp",
+      "sha256": "1f7940fd6cae810879edf41621e8630162c7cfdb3020ab7f7ab8b49176b08d5e"
+    },
+    {
+      "path": "regions/spitzbergen/ice.jpg",
+      "sha256": "07d1f4a6127fde7d345cf8b445b6466d893f8cae91d40167c35cfd1cabb3e78b"
+    },
+    {
+      "path": "regions/spitzbergen/lights.jpg",
+      "sha256": "84173d086c3aef8370675accfecbfbb05945d470aa1d1f079a8e5e6522609d6a"
+    },
+    {
+      "path": "riehen-2200/riehen-2100-tram-6-a402adef48e6.jpg",
+      "sha256": "a402adef48e654daeeba508c8d09e559a03faa1d639a9d9ae88f35c8fd1354ba"
+    },
+    {
+      "path": "tools/klangpause/cover.jpg",
+      "sha256": "646ff2246175c80f290a0582fd4fd297ccb6584948e8fba487df9aa61c9e1b6b"
+    },
+    {
+      "path": "xreal/media/forest.webp",
+      "sha256": "5d14d3a3f7af769ad6d074e55fdffdee3639e71f67972dfb793a242f7de81218"
+    },
+    {
+      "path": "xreal/media/glass.webp",
+      "sha256": "eebc89743c522ca191ae7faeffef68bab72511bd065a04b5c2b5afba5930e05b"
+    },
+    {
+      "path": "xreal/media/nova.webp",
+      "sha256": "5e2455f5684f193efe3f789c0245672c5cdd6c23fc42cc0111df29e80a65f655"
+    },
+    {
+      "path": "xreal/media/one.webp",
+      "sha256": "87ad237033084e2294caa0836812e9df4d82456e90eff324ad1dfec9e29f5053"
+    },
+    {
+      "path": "xreal/media/phantom2.webp",
+      "sha256": "07569a7c1580e63943a07500b74d4990f206d728c3d4ea404a212190add80020"
+    },
+    {
+      "path": "xreal/media/silicon.webp",
+      "sha256": "e90b5187ff14b6304b4deca1be4887beae78fe0759989e4a2022c47e3fb6450d"
+    },
+    {
+      "path": "xreal/media/world.webp",
+      "sha256": "3345af35eea681329ade6942702e8d0ee8915f81753736e48c0c2f07d1704659"
+    },
+    {
+      "path": "xreal/media/xray.webp",
+      "sha256": "0d5df9950ec0b7c6e194d81f7c691fcc892767ca8a0834da93ae38bbf82e034e"
+    }
+  ]
 }
